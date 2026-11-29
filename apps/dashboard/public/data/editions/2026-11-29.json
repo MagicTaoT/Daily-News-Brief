@@ -1,0 +1,211 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-11-29-daniel-default-v1",
+    "edition_date": "2026-11-29",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-11-28T15:00:00.000Z",
+      "end": "2026-11-29T15:00:00.000Z",
+      "catchup_start": "2026-11-22T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-11-29T14:33:19Z",
+    "published_at": "2026-11-29T14:35:51.724Z",
+    "run_id": "candidates-2026-11-29-cf32d99b-14eb-4a9e-953f-b3e5cd7f45ca",
+    "executive_summary": "今天没有证据充分、值得升级为当前核心或风险警报的新事件。Solana MEV、DeFi 与网络/客户端来源均已检查，但没有新的主网机制、协议执行、安全事故或采用数据跨过门槛；当前唯一候选关于伊朗军方使用 Starlink 的报道依赖匿名信源，且描述的是更早的战争活动，因此只保留为弱信号。补录窗口内有两项结构性变化值得回看：Aave App 已从早期访问转为公开上线，把多链稳定币和银行入金包装成单一收益账户，但利率浮动、资金不是银行存款，Balance Protection 也不是用户直接持有的保险；Kalshi 则在州级执法压力下停止犹他州新交易，州检方随后申请无偏见撤销 14 项刑事指控，表明联邦 DCM 身份并未在实践中消除州级准入碎片化。未来一周重点是英国信贷与实际融资成本、欧元区 11 月通胀初值，以及美国 JOLTS 与非农就业。",
+    "risk_alerts": [],
+    "must_read": [],
+    "catch_up": [
+      {
+        "id": "aave-app-public-launch-stable-vaults",
+        "event_id": "event-f09684146f64b70c0b605cbc",
+        "topic": "defi",
+        "headline": "Aave App 公开上线，把 DeFi 借贷包装成收益账户但不提供存款保险",
+        "what_happened": "Aave Labs 11 月 25 日将 Aave App 从早期访问转为公开上线，支持 iOS 与 Android，并允许合格用户通过银行连接或从八条网络存入 USDC、USDT、GHO。资金由 Stable Vaults 按预设规则分配到 Aave lending markets，用户看到单一余额而无需手动管理链、钱包或借贷仓位。Aave Labs 向媒体称早期访问余额超过 6,300 万美元；公开说明宣传最高 7.25% APY，但利率会变化并受地区、余额和促销资格限制。",
+        "why_it_matters": "这把链上借贷的复杂性移到应用与受控分配层，可能扩大稳定币借贷的非原生用户入口，也把用户对底层市场、跨链入金、账户恢复和服务商的风险集中到一个类似储蓄产品的界面。Aave 明确披露资金不是银行存款，不受 FDIC 或 SIPC 保障；Balance Protection 只是在满足条件时可能补偿特定事件，用户并不直接持有保险，不能等同于存款保险或本金保证。",
+        "new_since_last_summary": "该产品此前已处于早期访问，今天补录的是等待名单取消、iOS/Android 面向公众开放及多地区银行连接的正式阶段变化。6,300 万美元余额、用户覆盖和最高利率仍主要是公司披露，不能视为独立核验的持续采用或稳定收益。",
+        "what_to_watch": "观察 Stable Vaults 的链上地址、资产与市场分配是否可审计，公开余额能否与公司口径对齐，以及压力期提现、利率下调、坏账或跨链故障如何传导。还需关注 Balance Protection 的实际索赔、排除项与赔付记录，以及银行连接和 KYC 覆盖能否在不同司法辖区持续扩展。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-11-25T11:00:00-05:00",
+        "last_updated_at": "2026-11-25T11:00:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "Aave Labs publicly launches savings app as balances top $63 million",
+            "url": "https://www.theblock.co/news/defi/2026-11-25-aave-labs-publicly-launches-savings-app-as-balances-top-63-million-446674",
+            "publisher": "The Block",
+            "published_at": "2026-11-25T11:00:00-05:00",
+            "retrieved_at": "2026-11-26T14:02:23Z",
+            "tier": 2
+          },
+          {
+            "source_id": "aave-app-launch",
+            "title": "Aave App Fully Launches on iOS and Android",
+            "url": "https://aave.com/blog/aave-app-launch",
+            "publisher": "Aave Labs",
+            "published_at": "2026-11-25T00:00:00Z",
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          },
+          {
+            "source_id": "aave-app-balance-protection-terms",
+            "title": "Aave App Balance Protection Program Terms",
+            "url": "https://www.aave.com/legal/app/balance-protection-program-terms",
+            "publisher": "Aave Labs",
+            "published_at": null,
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-11-25",
+        "catchup_reason": "previously_missed"
+      },
+      {
+        "id": "kalshi-utah-exit-charges-dismissal",
+        "event_id": "event-c22dae3aabf8e5e69b6f02bb",
+        "topic": "regulation",
+        "headline": "Kalshi 退出犹他州换来刑事指控拟撤销，预测市场准入继续州际分裂",
+        "what_happened": "Kalshi 在联邦法院拒绝阻止犹他州执法、上诉期间也未获暂停令后，停止犹他州用户开立新仓位；公司称现有仓位仍可平仓、资金可提取。犹他州总检察长办公室随后申请无偏见撤销针对 Kalshi 及两名高管的 14 项刑事指控，并明确若平台恢复当地业务可重新起诉。州政府称 Kalshi 已实施地理围栏和 Utah IP 监控，但相关民事争议与联邦上诉并未因此终结。",
+        "why_it_matters": "Kalshi 是 CFTC 指定合约市场，但此次退出显示联邦监管身份尚不能为预测市场提供统一的全国准入。对平台而言，按州 geofencing、诉讼和合规会直接影响流动性网络效应与产品可达性；对用户和做市商而言，同一 event contract 可能因所在地而拥有不同的交易、平仓与救济路径。指控拟撤销是运营退出后的条件性结果，不是法院确认 Kalshi 的全国合法性。",
+        "new_since_last_summary": "该事件发生在 11 月 23 至 24 日并被候选包标记为 previously_missed。相较最初媒体报道，犹他州总检察长的正式说明确认了地理围栏、14 项指控的无偏见撤销申请及可重新起诉条件；纽约临时限制令争议仍不足以改变全国监管尚未定案的结论。",
+        "what_to_watch": "关注犹他州法院是否正式批准撤销、民事追缴案和第十巡回上诉的进展，以及纽约等州能否取得州内或全国性限制。还需观察 Kalshi 是否扩大 geofencing、如何处理跨州用户与开放仓位，以及 CFTC 或联邦法院是否给出可统一适用的 preemption 边界。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-11-23T23:28:00-05:00",
+        "last_updated_at": "2026-11-23T23:28:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "Kalshi halts operations in Utah while dodging immediate ban in New York",
+            "url": "https://www.theblock.co/news/regulation/2026-11-23-kalshi-pauses-operations-utah-dodging-ban-new-york-445456",
+            "publisher": "The Block",
+            "published_at": "2026-11-23T23:28:00-05:00",
+            "retrieved_at": "2026-11-24T14:01:28Z",
+            "tier": 2
+          },
+          {
+            "source_id": "utah-ag-kalshi-dismissal",
+            "title": "Utah moves to dismiss Kalshi criminal case after company blocks Utah users",
+            "url": "https://attorneygeneral.utah.gov/utah-dismiss-kalshi-criminal-case/",
+            "publisher": "Utah Attorney General",
+            "published_at": "2026-11-24T00:00:00Z",
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-11-23",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-11-30",
+        "title": "Bank of England 发布 10 月 Money and Credit 与 effective interest rates",
+        "topic": "英国信贷、按揭审批、企业借款与实际融资成本",
+        "why_watch": "两组数据将在 09:30 GMT 发布，检验 11 月加息前家庭与企业融资是否已进一步收紧。重点看按揭审批、消费信贷、企业净借款、新发贷款利率和存款利率，而不是只看 Bank Rate。",
+        "citations": [
+          {
+            "source_id": "boe-upcoming-events",
+            "title": "Upcoming events - w/b 30 November and 7 December 2026",
+            "url": "https://www.bankofengland.co.uk/events/upcoming-events",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Eurostat 发布 11 月 euro-area HICP flash estimate",
+        "topic": "欧元区总体、核心与服务通胀",
+        "why_watch": "11 月初值将检验能源冲击是否继续扩散。重点比较 headline、excluding energy and food 与 services，判断 12 月 ECB 进一步加息的条件是否强化，还是融资条件收紧与需求放缓开始抵消能源传导。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-calendar",
+            "title": "Release calendar for Euro indicators: 30 November - 4 December 2026",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar?start=1795993200000&type=dayGridWeek",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "title": "美国公布 10 月 JOLTS",
+        "topic": "职位空缺、招聘、离职与劳动力需求",
+        "why_watch": "BLS 将在 10:00 ET 发布。职位空缺、招聘率与 voluntary quits 将检验企业劳动力需求是否继续降温，并影响市场对 Fed 紧缩路径持续时间的判断。",
+        "citations": [
+          {
+            "source_id": "bls-2026-release-calendar",
+            "title": "Schedule of Selected Releases 2026",
+            "url": "https://www.bls.gov/schedule/2026/",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "title": "美国公布 11 月 Employment Situation",
+        "topic": "非农就业、失业率、工时与工资",
+        "why_watch": "BLS 将在 08:30 ET 发布。这是 12 月 Fed 决策前最关键的全国劳动力数据之一，需要同时观察岗位增量、失业率、平均时薪与工时，避免用单一 headline 判断需求。",
+        "citations": [
+          {
+            "source_id": "bls-2026-release-calendar",
+            "title": "Schedule of Selected Releases 2026",
+            "url": "https://www.bls.gov/schedule/2026/",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-11-29T14:33:19Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "匿名信源称伊朗军方曾借 Starlink 支持对美攻击，官方尚未确认",
+        "evidence": "《华盛顿邮报》引述两名知情人士称，SpaceX 团队判断伊朗在今年 3 月战争初期未经授权使用 Starlink 支持军队指挥控制和单向攻击无人机行动；报道还称一份给美国国防部长的机密更新曾简述相关用途。候选包只有这一家媒体来源。",
+        "uncertainty": "美国中央司令部拒绝回应细节，报道依赖匿名信源，未提供终端标识、网络遥测、军事调查或独立取证。它描述的是更早活动的新披露，不足以证明当前仍在使用、具体攻击由 Starlink 促成，或系统控制已被攻破。",
+        "what_would_confirm": "等待美国国防部、中央司令部、SpaceX 或国会监督文件给出可核实的时间线与技术证据，以及独立卫星通信或战场取证对终端来源、地理位置和实际用途的交叉验证。",
+        "citations": [
+          {
+            "source_id": "discovery-washingtonpost-com",
+            "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+            "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+            "publisher": "The Washington Post",
+            "published_at": "2026-11-28T16:00:00-05:00",
+            "retrieved_at": "2026-11-29T14:04:23Z",
+            "tier": 2
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 9 个成功、8 个返回 304，0 个失败；本次采集新增 15 份文档，全部来自 GDACS。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条记录为重复项，覆盖 1 个来源组。当前唯一候选是《华盛顿邮报》关于伊朗使用 Starlink 的单源报道；因匿名信源、缺少官方确认且描述较早活动，只列弱信号，不制造风险警报。",
+        "Solana MEV：Jito governance 与 release 来源已检查，Agave/Jito release feeds 返回 304；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、执行质量、stake adoption 或验证者收入证据。11 月 28 日已发布的 v4.4.2-jito/BAM discovery 事件没有新的执行结果，未重复收录。",
+        "Solana DeFi：Jupiter research 没有窗口内文档，Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格当前事件。Aave App 是非 Solana、此前遗漏的公开上线阶段变化，保留候选 citation 并补查官方发布与 Balance Protection 条款后列入 catch_up；余额和持续采用仍缺独立核验。",
+        "Solana 网络/客户端：Solana Status 没有窗口内事件，Agave、Jito-Solana、Firedancer feeds 均无新版本内容；未发现 outage、feature activation、新的主网 version floor 或升级采用数据，因此没有把旧 RC/tag 重复写入日报。",
+        "监管补录：Kalshi 事件保留候选包内 The Block citation，并由犹他州总检察长说明确认地理围栏和无偏见撤销 14 项刑事指控的申请。由于法院是否批准、联邦上诉、民事追缴和纽约诉讼均未终结，保持 unverified，并按候选的 previously_missed 放入 catch_up。",
+        "宏观没有新的当前候选达到重复报道门槛；已用当前网页检索复核 Bank of England、Eurostat、BLS 与 ECB 官方日历。未来七天保留 11 月 30 日英国 Money and Credit/effective rates 与 euro-area HICP flash estimate、12 月 1 日美国 JOLTS、12 月 4 日美国 Employment Situation；ECB 与 BoE 均无同期政策利率决定。",
+        "GDACS 本次 RSS 共 170 条记录：166 条 Green、4 条 Orange、0 条 Red。4 条 Orange 均为旱情，全部标记 iscurrent=false，终止于 11 月 25 日或 27 日；当前没有 Orange 或 Red 事件，因此没有制造高等级突发警报。",
+        "总体覆盖标记为 partial：所有配置源均成功或 304，但当前窗口只有一条匿名信源的跨领域候选；Solana 三个重点覆盖面均没有合格新事件，Aave App 的采用数据与 Kalshi 的最终司法结果也仍不足。这是领域与证据结果不足，不是抓取失败。"
+      ]
+    },
+    "revision": null
+  }
+}
