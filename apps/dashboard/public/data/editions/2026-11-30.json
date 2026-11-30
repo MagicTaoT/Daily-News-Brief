@@ -1,0 +1,192 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-11-30-daniel-default-v1",
+    "edition_date": "2026-11-30",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-11-29T15:00:00.000Z",
+      "end": "2026-11-30T15:00:00.000Z",
+      "catchup_start": "2026-11-23T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-11-30T14:36:42Z",
+    "published_at": "2026-11-30T14:39:26.457Z",
+    "run_id": "candidates-2026-11-30-ed377109-37df-4f29-bce4-43bca92ede4a",
+    "executive_summary": "今天唯一需要即时关注的是墨西哥 Chiapas 的 M6.8 深源地震：震感覆盖人口较多，墨西哥城触发警报，但 GDACS 仍为 Green，NOAA 明确没有海啸威胁，现阶段重点是等待地方损失评估而不是预设严重后果。Solana MEV、DeFi 与网络/客户端来源均已检查，没有新的主网机制、协议执行、安全事故或采用数据跨过核心门槛；Aave 当天三项论坛内容中，App 功能建议和个人误转资产请求不具日报价值，代码许可记录对齐仍只是早期 ARFC，保留为弱信号。宏观上，英国 10 月按揭与消费信贷保持韧性，但企业净融资回落、新发按揭和个人贷款利率上升，货币传导呈现存款增加、借款成本走高与信贷分化并存。未来一周重点是欧元区 11 月通胀初值、美国 10 月 JOLTS 和 11 月就业报告。",
+    "risk_alerts": [
+      {
+        "id": "mexico-chiapas-m68-earthquake",
+        "event_id": "event-7deac1635090f2735b9ad151",
+        "topic": "black_swan",
+        "headline": "墨西哥 Chiapas 发生 M6.8 深源地震，暂无海啸威胁",
+        "what_happened": "11 月 30 日 13:36 UTC，墨西哥南部 Chiapas 发生 M6.8 地震，墨西哥城触发地震警报。GDACS 将事件列为 Green，记录深度约 145.1 公里，并估计约 136.9 万人处于 MMI V 震感区；NOAA 太平洋海啸预警中心称依据现有数据不存在海啸威胁，且无需采取海啸行动。候选报道与官方源尚未确认人员伤亡、关键基础设施破坏或供应链中断。",
+        "why_it_matters": "虽然深源事件通常比同震级浅源事件的地表破坏更受限制，但震感覆盖人口多、跨越 Chiapas 与墨西哥城，早期 Green 分级也不能替代地方逐项排查。对读者真正重要的是后续是否出现通信、电力、道路、港口或工业设施中断，而不是仅凭震级制造更广泛的经济冲击推断。",
+        "new_since_last_summary": "这是当前 24 小时窗口内的新事件。相较最初单一媒体线索，GDACS 已给出 Green 分级、深度与暴露人口估算，NOAA 也排除了海啸威胁；但地方损失评估仍处于早期，因此保持 unverified，而不把“暂无报告”写成最终无损。",
+        "what_to_watch": "关注墨西哥国家与 Chiapas 民防部门的最终伤亡和结构检查、余震序列，以及电力、通信、道路和跨境物流是否出现可核实中断。若 GDACS 分级上调、地方进入应急响应或出现独立损失报告，再重新评估严重度。",
+        "impact_label": "uncertain",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-11-30T08:51:00-05:00",
+        "last_updated_at": "2026-11-30T08:51:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-streetinsider-com",
+            "title": "Magnitude 6.8 quake hits southern Mexico, triggering seismic alarm in capital",
+            "url": "https://www.streetinsider.com/Reuters/Magnitude%2B6.8%2Bquake%2Bhits%2Bsouthern%2BMexico,%2Btriggering%2Bseismic%2Balarm%2Bin%2Bcapital/27411573.html",
+            "publisher": "Reuters via StreetInsider",
+            "published_at": "2026-11-30T08:51:00-05:00",
+            "retrieved_at": "2026-11-30T14:01:20Z",
+            "tier": 2
+          },
+          {
+            "source_id": "gdacs-alerts",
+            "title": "Green earthquake (Magnitude 6.8M, Depth:145.107km) in Mexico 30/11/2026 13:36 UTC, 1.4 million in MMI V.",
+            "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128",
+            "publisher": "Global Disaster Alert and Coordination System",
+            "published_at": "2026-11-30T13:46:55Z",
+            "retrieved_at": "2026-11-30T14:33:47.797Z",
+            "tier": 1
+          },
+          {
+            "source_id": "noaa-pacific-tsunami-warning-center",
+            "title": "Tsunami Information Statement: M6.8 Chiapas, Mexico",
+            "url": "https://marine.weather.gov/product.php?format=CI&glossary=0&issuedby=PAC&product=TIB&site=OHX&version=1",
+            "publisher": "NOAA National Weather Service",
+            "published_at": "2026-11-30T13:36:00Z",
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          }
+        ],
+        "severity": "high"
+      }
+    ],
+    "must_read": [],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "英国 10 月信贷与实际融资成本",
+        "direction": "mixed",
+        "explanation": "Bank of England 数据显示，10 月按揭净借款由 38 亿英镑升至 40 亿英镑，购房按揭审批由 53,700 宗升至 54,400 宗，消费信贷净借款维持 19 亿英镑；但私人非金融企业净融资由 31 亿英镑降至 17 亿英镑，M4Lex 私营部门净贷款流量由 171 亿英镑降至 40 亿英镑。融资价格继续上行：新发按揭实际利率由 4.63% 升至 4.70%，新个人贷款由 9.85% 升至 10.08%；同时家庭存款净流入增至 94 亿英镑。组合信号不是单向繁荣或收缩，而是家庭借款量尚有韧性、企业融资放缓、存款增加且边际借款成本继续收紧。",
+        "citations": [
+          {
+            "source_id": "boe-money-and-credit-october-2026",
+            "title": "Money and Credit - October 2026",
+            "url": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026",
+            "publisher": "Bank of England",
+            "published_at": "2026-11-30T00:00:00Z",
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          },
+          {
+            "source_id": "boe-effective-rates-october-2026",
+            "title": "Effective interest rates - October 2026",
+            "url": "https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/october-2026",
+            "publisher": "Bank of England",
+            "published_at": "2026-11-30T00:00:00Z",
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-01",
+        "title": "Eurostat 发布 11 月 euro-area HICP flash estimate",
+        "topic": "欧元区总体、核心与服务通胀",
+        "why_watch": "10 月欧元区总体通胀初值为 4.0%，能源同比增速仍高。11 月初值将检验能源冲击是否继续扩散到核心与服务项目，并影响市场对 ECB 后续紧缩持续时间的判断。",
+        "citations": [
+          {
+            "source_id": "eurostat-december-2026-release-calendar",
+            "title": "Release calendar: December 2026",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar?start=1796079600000&theme=2&type=listMonth",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "title": "美国公布 10 月 JOLTS",
+        "topic": "职位空缺、招聘、离职与劳动力需求",
+        "why_watch": "BLS 将在 10:00 ET 发布。职位空缺、招聘率与 voluntary quits 将检验企业劳动力需求是否继续降温，并为 12 月 4 日就业报告提供交叉验证。",
+        "citations": [
+          {
+            "source_id": "bls-jolts-release-schedule",
+            "title": "Schedule of Releases for the Job Openings and Labor Turnover Survey",
+            "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "title": "美国公布 11 月 Employment Situation",
+        "topic": "非农就业、失业率、工时与工资",
+        "why_watch": "BLS 将在 08:30 ET 发布。这是 12 月 Fed 决策前最关键的全国劳动力数据之一，需要同时观察岗位增量、失业率、平均时薪与工时，避免用单一 headline 判断需求。",
+        "citations": [
+          {
+            "source_id": "bls-employment-situation-release-schedule",
+            "title": "Schedule of Releases for the Employment Situation",
+            "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave 拟对齐 V3.1-V3.7 及其他代码库的许可记录，仍处 ARFC 讨论阶段",
+        "evidence": "Aave Governance 新发布的 ARFC 提议确认或重申 Aave DAO 代码库的许可方式，为 V3.1 至 V3.7 建立由 DAO 控制的权威链上记录，并把同一方法扩展到 Umbrella、Governance V3、Aave Delivery Infrastructure 等代码库。提案称这些记录将服务于另一项 Aave Foundation IP 转移流程；候选包只有论坛提案本身。",
+        "uncertainty": "ARFC 尚未经过 Snapshot 或 AIP，也没有证明任何 IP 已转移、许可权已改变或现有部署的运行权限受到影响。许可记录对齐的法律效果、历史记录冲突如何处理，以及 Foundation 后续实际持有范围仍需单独治理和法律文件确认。",
+        "what_would_confirm": "等待 ARFC 正式进入并通过 Snapshot、出现可核验的链上许可记录、AIP 或法律执行文件，以及后续 Foundation 提案明确代码库 IP 的转移范围、控制权与报告义务。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "[ARFC] Aave Codebase Licence Records Alignment",
+            "url": "https://governance.aave.com/t/arfc-aave-codebase-licence-records-alignment/26571",
+            "publisher": "Aave Governance",
+            "published_at": "2026-11-30T12:28:36.000Z",
+            "retrieved_at": "2026-11-30T14:33:44.922Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-foundation-phase-1",
+            "title": "[ARFC] The Aave Foundation, Phase 1",
+            "url": "https://governance.aave.com/t/arfc-the-aave-foundation-phase-1/25756",
+            "publisher": "Aave Governance",
+            "published_at": "2026-10-02T16:10:00Z",
+            "retrieved_at": "2026-11-30T14:36:42Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304，0 个失败；本次采集新增 25 份文档、73 份重复文档。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：3 条记录均为重复项，覆盖 1 个来源组。两个地震候选均由当前网页与官方灾害来源补查；三项 Aave 当前候选则区分为早期治理提案、产品建议和个人资产恢复请求，没有机械搬入核心。",
+        "Solana MEV：Jito governance 已检查，Jito-Solana release feed 返回 304；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、执行质量、stake adoption 或验证者收入证据。补录窗口内的 v4.5.0 RC/Jito tags 已在先前日报评估，且没有新的主网激活或采用证据，不重复收录。",
+        "Solana DeFi：Jupiter research 没有窗口内文档，Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格当前事件。Aave App 的仓位跟踪/锁定内容只是论坛产品建议，个人误转 352.236463 USDC 的恢复请求也不构成协议级安全事故，均未收录。",
+        "Solana 网络/客户端：Solana Status 与 Agave/Firedancer release sources 没有窗口内新文档，Jito-Solana release feed 返回 304；未发现 outage、feature activation、新的主网 version floor、升级采用或费用/调度机制变化。",
+        "墨西哥 Chiapas M6.8 地震保留候选包内 Reuters citation，并由 GDACS 与 NOAA 补查。由于 GDACS 为 Green、NOAA 明确无海啸威胁且地方损失评估尚未完成，仅列 watch 级风险并保持 unverified。阿拉斯加 Rat Islands M7.4 地震同为 GDACS Green，USGS 判断损失概率低，海啸警报已解除，因此没有升级为风险警报。",
+        "GDACS 本次 RSS 共 172 条记录：171 条 Green、1 条 Orange、0 条 Red。唯一 Orange 为 2022 年开始、11 月 28 日结束的北南美洲旱情，标记 iscurrent=false；当前没有 Orange 或 Red 高等级事件。",
+        "宏观用当前网页检索复核 Bank of England、Eurostat 与 BLS 官方来源。英国 10 月 Money and Credit 与 effective rates 已发布并列入 macro pulse；未来七天保留 12 月 1 日 euro-area HICP flash estimate 与美国 JOLTS、12 月 4 日美国 Employment Situation。",
+        "总体覆盖标记为 partial：所有配置源均成功或 304，但 Solana 三个重点覆盖面没有合格新事件；墨西哥地震损失评估尚未完成，Aave 许可记录 ARFC 也缺少投票与执行证据。这是领域与证据结果不足，不是抓取失败。"
+      ]
+    },
+    "revision": null
+  }
+}
