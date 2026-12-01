@@ -1,0 +1,327 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-01-daniel-default-v1",
+    "edition_date": "2026-12-01",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-11-30T15:00:00.000Z",
+      "end": "2026-12-01T15:00:00.000Z",
+      "catchup_start": "2026-11-24T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-01T14:31:07Z",
+    "published_at": "2026-12-01T14:34:38.360Z",
+    "run_id": "candidates-2026-12-01-4f34fa21-fa63-4608-ad43-f38831ab8003",
+    "executive_summary": "今天最重要的结构性变化集中在执行层基础设施，而不是资产价格：Solana 的 SIMD-0449 据 Anza 公告已在 epoch 1102 激活，为采用新 Pinocchio 入口宏的程序消除随账户数增长的解析成本；Asymmetric Research 同时公开可执行 Lean 4 Solana 运行时模型，为程序证明与二进制等价验证提供共同语义，但当前重放与测试数字仍主要来自项目自身。Ethereum 侧，Flashbots 宣布把 MEV-Boost 的长期维护交给 PBS Foundation，12 月 7 日才迁移仓库，因此这是维护权与发布链路的变化，不是当天的拍卖协议或验证者配置变更。宏观上，欧元区 11 月通胀初值从 4.0% 回落至 3.7%，但能源同比仍达 18.1%；纽约联储 repo 操作在月末连续出现数百亿美元用量，显示短期融资需求偏紧，但尚不能单凭工具使用量推断系统性流动性危机。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "solana-simd-0449-mainnet-activation",
+        "event_id": "event-05e96723901233f69d6acbb4",
+        "topic": "market_structure",
+        "headline": "Solana SIMD-0449 据报已在 epoch 1102 激活，程序可直接读取账户指针",
+        "what_happened": "Solana Compass 引述 Anza 12 月 1 日公告称，SIMD-0449 已在 mainnet epoch 1102 激活。该功能让运行时在程序输入末尾序列化每个 instruction account 的直接指针；采用 Pinocchio v0.12 的 `entrypoint_with_r2` 或 `program_entrypoint_with_r2` 宏后，程序入口无需逐项解析可变长度账户区。Anza 11 月 30 日的 Activation Update 已说明该机制与最低 Agave 版本，并把它列为即将激活项目；候选报道提供激活时点，但原始 X 公告在补查环境中不可直接读取，因此保持 unverified。",
+        "why_it_matters": "这是实际执行成本路径的改变：账户较多的 DeFi 指令可以减少入口解析 CU，从而把更多预算留给业务逻辑。不过节省只对重编译并采用新入口宏的程序生效；SIMD 中 11 CU 的数字是入口基准估计，不是主网全交易实测。p-ATA 虽已使用这些宏，其自身 feature gate 仍未激活，不能把基础能力上线写成 ATA 流量已经迁移。",
+        "new_since_last_summary": "这是当前 24 小时窗口内的新主网激活信号。上一期没有该功能已启用的证据；现在候选报道给出 epoch 1102 和 Anza 公告时间，官方 Anza 文档则确认机制、工具链与 p-ATA 的依赖关系。",
+        "what_to_watch": "观察 Anza Feature Gate Tracker 是否补录 epoch 1102、SIMD 文档状态是否从 Review 更新，以及哪些高账户数程序重新发布并采用 r2 宏。还要等待 p-ATA 独立功能门激活与主网 CU/失败率数据，才能量化对 DeFi 路由、交易落地和验证者资源使用的影响。",
+        "impact_label": "positive",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-01T07:26:00Z",
+        "last_updated_at": "2026-12-01T07:26:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "SIMD-0449 Is Live on Solana Mainnet, Giving Programs Direct Account Pointers From Epoch 1102",
+            "url": "https://solanacompass.com/news/simd-0449-is-live-on-solana-mainnet-giving-programs-direct-account-pointers-from-epoch-1102",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-01T07:26:00Z",
+            "retrieved_at": "2026-12-01T14:00:36Z",
+            "tier": 2
+          },
+          {
+            "source_id": "anza-mainnet-activation-update-v4-5",
+            "title": "Solana Mainnet Activation Update: Agave v4.5",
+            "url": "https://www.anza.xyz/blog/solana-mainnet-activation-update-agave-v4-5",
+            "publisher": "Anza",
+            "published_at": "2026-11-30T00:00:00Z",
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          },
+          {
+            "source_id": "solana-simd-0449",
+            "title": "SIMD-0449: Direct Account Pointers in Program Input",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0449-direct-account-pointers-in-program-input.md",
+            "publisher": "Solana Foundation",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "asymmetric-research-lean-svm-runtime-model",
+        "event_id": "event-0c9d38a1c6a4e36f8b684c9a",
+        "topic": "ai_finance_crypto",
+        "headline": "Asymmetric Research 公开 Lean 4 Solana 运行时模型，瞄准程序证明与二进制等价",
+        "what_happened": "Asymmetric Research 公开 `lean-svm`，这是一个用 Lean 4 编写的可执行 Solana runtime 模型，区分用于定理陈述的纯语义层与经证明等价、用于重放的执行层。项目文档称，其测试覆盖 sBPF、syscall、CPI、系统与投票程序、交易和区块等路径，并在一段 562 个 mainnet blocks 的链式重放中匹配全部 bank hashes；项目也列出 V5 vote state、部分 loader/CPI 覆盖与稀疏 epoch 数据等缺口。所有数字目前仍由项目仓库与其使用的 Firedancer fixtures 自报，尚无外部团队复现。",
+        "why_it_matters": "如果同一套语义既能重放网络结果，又能承载程序性质证明，开发者将有机会证明升级前后二进制等价、lamport 守恒或权限不升级，而不只依赖单元测试和审计抽样。这对高频升级的 Solana DeFi 程序与运行时安全具有长期价值；但模型匹配已测试案例不等于覆盖整个主网状态空间，也不等于任何现有协议已经通过形式化验证。",
+        "new_since_last_summary": "这是当前窗口内首次进入候选包的开源运行时模型。新增的是公开代码、可执行重放路径、状态报告与明确的覆盖边界；没有新增独立复现、第三方审计或使用该模型完成的生产协议证明。",
+        "what_to_watch": "关注独立团队能否从公开 fixtures 与 Firedancer dumps 复现实验、项目是否补齐 V5 vote state 和薄弱的 CPI/loader 案例，以及是否有 Solana 程序团队发布可审查的性质证明或升级等价证明。",
+        "impact_label": "positive",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-11-30T19:33:00Z",
+        "last_updated_at": "2026-11-30T19:33:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Asymmetric Research Publishes lean-svm, a Lean 4 Model of the Solana Runtime Built to Replay Mainnet Blocks",
+            "url": "https://solanacompass.com/news/asymmetric-research-publishes-lean-svm-a-lean-4-model-of-the-solana-runtime-built-to-replay-mainnet-blocks",
+            "publisher": "Solana Compass",
+            "published_at": "2026-11-30T19:33:00Z",
+            "retrieved_at": "2026-12-01T14:00:36Z",
+            "tier": 2
+          },
+          {
+            "source_id": "asymmetric-research-lean-svm",
+            "title": "asymmetric-research/lean-svm",
+            "url": "https://github.com/asymmetric-research/lean-svm",
+            "publisher": "Asymmetric Research",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          },
+          {
+            "source_id": "asymmetric-research-lean-svm-status",
+            "title": "lean-svm Status",
+            "url": "https://github.com/asymmetric-research/lean-svm/blob/main/docs/STATUS.md",
+            "publisher": "Asymmetric Research",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "mev-boost-pbs-foundation-stewardship",
+        "event_id": "event-73912f7b9bfc3428112d43a8",
+        "topic": "mev",
+        "headline": "Flashbots 宣布将 MEV-Boost 长期维护交给 PBS Foundation",
+        "what_happened": "Flashbots Collective 公告称，MEV-Boost 的 stewardship 将转移给 PBS Foundation；该团队过去一年已承担相关技术工作。仓库计划于 12 月 7 日迁至 `github.com/PBS-Foundation/mev-boost`，旧链接将重定向，后续 releases 与 Docker images 也将由 PBS Foundation 发布，并从 Gloas 版本开始承接。当前仓库仍在 Flashbots 名下，因此这是已宣布但尚未完成的维护与发布链路迁移。",
+        "why_it_matters": "MEV-Boost 是 Ethereum 外置 PBS 与 builder/relay 市场的关键 validator sidecar。把维护集中到专门的非营利 PBS 机构，可能让 Gloas/ePBS 过渡、relay 接口与 sidecar 实验拥有更明确的长期责任主体；同时，供应链、签名发布与安全响应的信任边界也会变化。公告没有改变当天的 auction 规则、relay 集合或 validator 配置。",
+        "new_since_last_summary": "这是当前 24 小时窗口内的新组织与供应链变化。此前 PBS Foundation 已参与 MEV-Boost 开发，但本次首次给出仓库迁移日期和后续镜像、release 的发布主体。",
+        "what_to_watch": "12 月 7 日核对仓库所有权、release signing、Docker image 来源、旧链接重定向和安全披露渠道；随后观察 Gloas 支持的正式 release、客户端兼容说明，以及 validators 或 relays 是否需要采取任何配置行动。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-11-30T20:48:29.000Z",
+        "last_updated_at": "2026-11-30T20:48:29.000Z",
+        "citations": [
+          {
+            "source_id": "flashbots-collective",
+            "title": "MEV-Boost is moving to the PBS Foundation",
+            "url": "https://collective.flashbots.net/t/mev-boost-is-moving-to-the-pbs-foundation/6151",
+            "publisher": "Flashbots Collective",
+            "published_at": "2026-11-30T20:48:29.000Z",
+            "retrieved_at": "2026-12-01T14:28:05.255Z",
+            "tier": 3
+          },
+          {
+            "source_id": "flashbots-mev-boost-repository",
+            "title": "flashbots/mev-boost",
+            "url": "https://github.com/flashbots/mev-boost",
+            "publisher": "Flashbots",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "欧元区 11 月 HICP 初值",
+        "direction": "falling",
+        "explanation": "Eurostat 初值显示，欧元区 11 月 HICP 同比由 10 月的 4.0% 降至 3.7%，环比为 -0.6%；剔除能源、食品、酒精和烟草的核心指标由 2.6% 降至 2.4%，服务由 3.3% 降至 3.1%。但能源同比仍为 18.1%，只是低于 10 月的 21.0%。因此，广义和核心通胀都有边际降温，但能源冲击仍显著，不能把单月回落等同于价格压力已经回到目标。",
+        "citations": [
+          {
+            "source_id": "eurostat-hicp-flash-november-2026",
+            "title": "Euro area annual inflation down to 3.7%",
+            "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+            "publisher": "Eurostat",
+            "published_at": "2026-12-01T10:00:00Z",
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "name": "美国 Standing Repo Facility 月末用量",
+        "direction": "tightening",
+        "explanation": "纽约联储官方操作结果显示，11 月 27 日 repo 接受 231.50 亿美元，11 月 30 日两场合计接受 416.68 亿美元，12 月 1 日上午场又接受 340.09 亿美元，利率均为 4.00%。Reuters 将前两日合计约 650 亿美元与月末和国债结算融资需求联系起来；12 月 1 日数据表明需求在月初仍未立即归零。该工具的作用是限制短期市场利率上行，使用量上升说明有抵押融资需求，但没有对手方身份与更广泛利率失序证据，不能据此单独判定系统性流动性危机。",
+        "citations": [
+          {
+            "source_id": "ny-fed-repo-operations-api",
+            "title": "Repo Operations Results: Last Two Weeks",
+            "url": "https://markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          },
+          {
+            "source_id": "discovery-streetinsider-com",
+            "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs",
+            "url": "https://www.streetinsider.com/Reuters/US%2Bbanks%2Btap%2BFed%2Brepo%2Bfacility%2Bfor%2B%2465%2Bbillion%2Bas%2Bmonth-end%2Bfunding%2Bpressure%2Bweighs/27415887.html",
+            "publisher": "Reuters",
+            "published_at": "2026-11-30T17:49:00-05:00",
+            "retrieved_at": "2026-12-01T14:00:36Z",
+            "tier": 2
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-01",
+        "title": "美国公布 10 月 JOLTS",
+        "topic": "职位空缺、招聘、离职与劳动力需求",
+        "why_watch": "BLS 定于 10:00 ET 发布。职位空缺、招聘率和 voluntary quits 可检验企业劳动力需求是否继续降温，并为 12 月 4 日就业报告提供独立交叉验证；本晨报生成时数据尚未发布。",
+        "citations": [
+          {
+            "source_id": "bls-jolts-release-schedule",
+            "title": "Schedule of Releases for the Job Openings and Labor Turnover Survey",
+            "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "title": "美国公布 11 月 Employment Situation",
+        "topic": "非农就业、失业率、工时与工资",
+        "why_watch": "BLS 定于 08:30 ET 发布。这是 12 月 FOMC 决策前最关键的全国劳动力数据之一，需要同时观察岗位增量、失业率、平均时薪、工时与历史修订，避免用单一 headline 判断需求。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Eurostat 发布欧元区 Q3 GDP 与就业主要总量",
+        "topic": "增长构成、就业与生产率",
+        "why_watch": "详细主要总量将补充此前 Q3 flash estimate，帮助判断增长是否由内需、政府支出或净出口驱动，并把就业变化与产出结合起来评估生产率和 ECB 紧缩承受力。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-release-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Solana rent 第三步预计在下次月度更新前激活，但尚无 mainnet epoch",
+        "evidence": "Anza 的首期 Activation Update 把 SIMD-0437 第三步列为预计在下次更新前激活的 feature gate，参数将从每字节 5,080 降至 2,575 lamports；官方示例中，新建 token account 的可退还 rent-exempt deposit 约从 0.0015 SOL 降至 0.00075 SOL。",
+        "uncertainty": "Anza 明确说明 `Trending` 是预期而非承诺；Feature Gate Tracker 补查时仍没有 mainnet epoch。Agave v4.5 携带第四步代码也不等于第三或第四步已经激活，既有账户也不会自动释放原先锁定的 SOL。",
+        "what_would_confirm": "等待 Feature Gate Tracker 给出 mainnet epoch、链上 feature activation 可核验，以及激活后 RPC/Rent sysvar 和新建账户实际 deposit 与失败率数据一致。",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Anza Expects Solana Rent Step 3 Before Its Next Monthly Activation Update, Roughly Halving New Account Deposits",
+            "url": "https://solanacompass.com/news/anza-expects-solana-rent-step-3-before-its-next-monthly-activation-update-roughly-halving-new-account-deposits",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-01T07:26:00Z",
+            "retrieved_at": "2026-12-01T14:00:36Z",
+            "tier": 2
+          },
+          {
+            "source_id": "anza-mainnet-activation-update-v4-5",
+            "title": "Solana Mainnet Activation Update: Agave v4.5",
+            "url": "https://www.anza.xyz/blog/solana-mainnet-activation-update-agave-v4-5",
+            "publisher": "Anza",
+            "published_at": "2026-11-30T00:00:00Z",
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "title": "tokens.xyz Lists 把代币发现改为可选 curator 信任层，采用情况尚不清楚",
+        "evidence": "tokens.xyz 已上线 Lists，允许 API key 持有者发布具名、有序的 Solana mint 列表，应用可一次选择最多 10 个列表并收到 token 的列表归属与 verified/advisory 标志；官方页面和文档均可访问。",
+        "uncertainty": "任何项目都可发布 community list，安全性取决于 curator 与应用选择。当前未点名采用 community lists 的钱包或 DeFi 应用，也没有误报率、阻止 scam/honeypot 的效果数据；verified 或 warning 标志不是资产安全保证。",
+        "what_would_confirm": "等待主流钱包、DEX 或路由器公开集成具体列表与 curator policy，并发布列表更新、申诉、误报处理和实际拦截效果。",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Solana Foundation Launches tokens.xyz Lists, Letting Apps Choose Whose Solana Token List to Trust",
+            "url": "https://solanacompass.com/news/solana-foundation-launches-tokensxyz-lists-letting-apps-choose-whose-solana-token-list-to-trust",
+            "publisher": "Solana Compass",
+            "published_at": "2026-11-30T15:29:00Z",
+            "retrieved_at": "2026-12-01T14:00:36Z",
+            "tier": 2
+          },
+          {
+            "source_id": "tokens-xyz-token-lists-docs",
+            "title": "Token lists",
+            "url": "https://docs.tokens.xyz/v2/concepts/token-lists",
+            "publisher": "tokens.xyz",
+            "published_at": null,
+            "retrieved_at": "2026-12-01T14:31:07Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "title": "Aave Risk Stewards 建议收紧部分 V3 caps 并调整 mUSD IRM，尚未确认执行",
+        "evidence": "LlamaRisk 在 Aave Governance 建议把 Core WBTC borrow cap 从 1,500 降至 1,000，把 Monad wstETH supply cap 从 9,200 降至 4,000、mUSD supply cap 从 1.5 亿降至 1 亿并把 optimalUsageRatio 从 86% 提至 89%，同时建议把 Horizon JAAA supply cap 从 8,000 万提至 1 亿。",
+        "uncertainty": "来源是 Risk Steward 建议帖；本次补查没有取得执行 transaction、最终 payload 或 post-change reserve snapshot。JAAA 的集中度、health factor 与供应量数字也来自同一风险服务方。",
+        "what_would_confirm": "等待 Risk Steward 链上执行记录、配置读取与执行后的 reserve/cap snapshot，并观察 JAAA 高集中借款仓位和 mUSD 利率曲线在压力下的变化。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01",
+            "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01/26594",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-01T12:02:47.000Z",
+            "retrieved_at": "2026-12-01T14:28:05.971Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304，0 个失败；本次采集新增 19 份文档、84 份重复文档。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：7 条记录均为重复项，覆盖 4 个来源组。拟入选的 SIMD-0449、lean-svm 与宏观 repo 线索均使用当前网页补查；核心条目至少保留一条候选包内 citation。",
+        "Solana MEV：Jito governance 与 Jito-Solana release feed 已检查，未发现新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、执行质量、stake adoption 或验证者收入证据。MEV-Boost 维护权迁移属于 Ethereum PBS 基础设施变化，不被写成 Solana 机制或当日拍卖参数变化。",
+        "Solana DeFi：Jupiter research、Syndica research 及配置源未产生合格当前协议事件；tokens.xyz Lists 已核对官方页面与文档，但没有钱包或 DeFi 应用采用 community lists 的证据，因此只列弱信号。Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格当前事件。",
+        "Solana 网络/客户端：SIMD-0449 是唯一跨过核心门槛的当前主网机制变化，但原始 Anza X 激活公告不可直接读取，故保持 unverified；Anza 官方 Activation Update 与 SIMD 文档确认机制和依赖边界。Rent step 3 只有趋势预期、没有 mainnet epoch，保留为弱信号；未发现 outage、新稳定版 floor 或独立采用数据。",
+        "GDACS 本次 RSS 共 172 条记录：171 条 Green、1 条 Orange、0 条 Red。唯一 Orange 为 2022 年开始、2026 年 11 月 29 日结束的 Northern South America/Panama Isthmus 长期旱情，标记 iscurrent=false；当前没有 Orange 或 Red 高等级事件，因此 risk_alerts 为空。",
+        "宏观用当前网页检索复核 Eurostat、BLS、Federal Reserve 与 New York Fed 官方来源。欧元区 11 月 HICP 初值和截至 12 月 1 日上午的 repo operations 已列入 macro pulse；未来七天保留 12 月 1 日 JOLTS、12 月 4 日 Employment Situation 与 12 月 7 日欧元区 Q3 GDP/就业主要总量。",
+        "补录窗口内的 Agave/Jito releases、Aave 历史参数帖、Aave App、Jupiter Offerbook、OPEC+ 与其他候选已在先前日报评估或没有新增确认、影响升级和来源质量改善，不重复收录。Aave 12 月 1 日参数建议因缺少链上执行证据仅列弱信号。",
+        "总体覆盖标记为 partial：所有配置源均成功或 304，但 Solana MEV 与 DeFi 没有新的合格协议执行或采用数据；SIMD-0449 激活缺少可直接访问的原始公告，lean-svm 缺少外部复现，MEV-Boost 仓库迁移要到 12 月 7 日才执行。这是领域与证据结果不足，不是抓取失败。"
+      ]
+    },
+    "revision": null
+  }
+}
