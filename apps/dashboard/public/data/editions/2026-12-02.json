@@ -1,0 +1,369 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-02-daniel-default-v1",
+    "edition_date": "2026-12-02",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-01T15:00:00.000Z",
+      "end": "2026-12-02T15:00:00.000Z",
+      "catchup_start": "2026-11-25T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-02T14:33:37Z",
+    "published_at": "2026-12-02T14:37:36.708Z",
+    "run_id": "candidates-2026-12-02-948e6eae-40d7-4b0c-ab5a-8ebcc4f3dec7",
+    "executive_summary": "今天最值得关注的不是价格，而是自动执行与低延迟基础设施的信任边界：Helius 为 Solana preconfirmations 增加 leader bank 创建/冻结信号，让交易策略能更精确地判断 slot 阶段，但覆盖仍取决于 Helius/BAM 验证者，预确认也不保证最终上链；OpenAI Agents SDK v0.26.2 修复了审批默认值变化后可能运行先前被拒绝 tool call 的风险，对接触钱包、支付或交易工具的 agent 尤其重要。Solana 客户端多样性出现早期信号：Lean Client 项目称其 Lean 4 客户端已用少量 stake 在主网运行并投票，但投票积分、稳定性和性能仍缺少独立复核。监管侧，OCC 表示将查看 USD1 的短暂脱锚与发行安排；这是一项计划中的监管审查，不是违规认定，且 World Liberty 对 Dolomite 债务的处理仍需和 USD1 储备、赎回能力分开判断。宏观上，10 月 JOLTS 的职位空缺、招聘和离职总体变化不大，劳动力需求没有给出单向转折信号。",
+    "risk_alerts": [
+      {
+        "id": "usd1-occ-review-after-depeg",
+        "event_id": "event-3dedf87f2e137a9f2ff166e5",
+        "topic": "regulation",
+        "headline": "OCC 表示将查看 USD1 短暂脱锚及发行安排，Dolomite 关联风险仍待厘清",
+        "what_happened": "The Block 报道，美国货币监理署署长 Jonathan Gould 在 12 月 1 日众议院金融服务委员会听证会上表示，OCC 计划查看 World Liberty Financial 的 USD1 在周末短暂脱锚一事，并说明 USD1 目前通过受 OCC 监督实体的 white-label 安排发行。众议院听证会与 Gould 出席情况可由官方页面确认，但公开书面证词没有列出这段问答，脱锚幅度、审查范围和 Dolomite 头寸细节仍主要来自媒体报道。World Liberty 同日称已偿还以 WLFI 作抵押的债务；报道还称仍有以 USDC 抵押、借入 USD1 的头寸，不能把偿债公告等同于对稳定币储备、赎回或治理疑虑的完整解决。",
+        "why_it_matters": "USD1 同时连接受监管发行安排、项目关联的 DeFi 借贷与稳定币流动性。短暂脱锚和关联方借贷若暴露出赎回、抵押品或利益冲突问题，影响可能沿 Dolomite 流动性与 USD1 使用场景扩散；但目前没有官方违规认定，也没有足够证据证明储备缺口或系统性稳定币风险。",
+        "new_since_last_summary": "上一期未出现官方监管负责人将查看 USD1 事件的信号。本期新增的是 Gould 在公开听证会上的回应及 World Liberty 对 WLFI 抵押债务的偿还声明；尚未新增 OCC 调查文件、审查结论或独立储备核验。",
+        "what_to_watch": "等待 OCC 是否发布正式监督或执法文件，核对 USD1 最新 attestation、实际赎回和二级市场深度，并观察 Dolomite USD1 市场的可提款流动性、剩余借款和关联方治理披露。不要把议员类比、代币价格反弹或单次回到 1 美元附近当作风险已经消失的证据。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-02T07:05:00Z",
+        "last_updated_at": "2026-12-02T07:05:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "US OCC will examine World Liberty Financial's USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+            "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+            "publisher": "The Block",
+            "published_at": "2026-12-02T07:05:00Z",
+            "retrieved_at": "2026-12-02T14:03:00Z",
+            "tier": 2
+          },
+          {
+            "source_id": "house-financial-services-oversight-prudential-regulators-2026",
+            "title": "Hearing Entitled: Oversight of Prudential Regulators",
+            "url": "https://financialservices.house.gov/calendar/eventsingle.aspx?EventID=411254",
+            "publisher": "U.S. House Committee on Financial Services",
+            "published_at": "2026-12-01T15:00:00Z",
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ],
+        "severity": "critical"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "helius-preconfirmation-slot-lifecycle-events",
+        "event_id": "event-b9aebea4a4483fa2cbf711e9",
+        "topic": "mev",
+        "headline": "Helius 为 Solana preconfirmations 增加 slot 生命周期信号，交易策略可更早判断 leader bank 阶段",
+        "what_happened": "Helius 的 `preconfSubscribe` 现可通过 `includeSlotStatus: true` 接收 Helius validator 创建或冻结 leader bank 的 slot-status 通知，消息使用与 transaction preconfirmation 不同的 binary layout。官方文档确认该接口同时聚合 Helius 执行阶段信号与 Jito BAM 的预执行信号；slot-status 只来自 Helius validator，BAM 仅提供 transaction preconfirmations。候选报道给出 12 月 1 日上线时点，因此保持 unverified。",
+        "why_it_matters": "bank created/frozen 边界让 propAMM、liquidation bot 与 searcher 更清楚当前 slot 是否刚开始构建或已冻结，可能减少对固定 slot 时间的猜测并改善跨 slot 风险控制。它也进一步把低延迟交易优势集中到能接入特定 validator orderflow 的付费数据流；覆盖不连续、消息先后和延迟优势尚无独立测量。",
+        "new_since_last_summary": "此前 Helius preconfirmations 已能流式提供 Helius/BAM transaction signals；本期新增的是同一订阅中的 slot-status 消息，明确标记 Helius leader bank 创建与冻结。没有新增验证者覆盖率、用户采用或收益改善的独立数据。",
+        "what_to_watch": "观察 `getPreConfCoverage` 的 stake 覆盖、不同区域消息延迟、slot-status 与最终 block/transaction commitment 的一致性，以及 searcher 是否报告更低的误判或更高落地率。还要确认 decoder 是否正确区分 slot 与 transaction payload，并为覆盖空档和 reorg/drop 保留 fallback。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-01T19:25:00Z",
+        "last_updated_at": "2026-12-01T19:25:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Helius Adds Slot Lifecycle Events to Solana Preconfirmations, Marking When a Leader Starts and Finishes a Block",
+            "url": "https://solanacompass.com/news/helius-adds-slot-lifecycle-events-to-solana-preconfirmations-marking-when-a-leader-starts-and-finishes-a-block",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-01T19:25:00Z",
+            "retrieved_at": "2026-12-02T14:03:00Z",
+            "tier": 2
+          },
+          {
+            "source_id": "helius-preconfirmations-overview",
+            "title": "Preconfirmations: The Earliest Transaction Signal on Solana",
+            "url": "https://www.helius.dev/docs/pre-confirmations/overview",
+            "publisher": "Helius",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "lean-client-mainnet-staked-validator",
+        "event_id": "event-912babc35f599fd79cdfb2c2",
+        "topic": "market_structure",
+        "headline": "Lean Client 项目称 Lean 4 验证者已带少量 stake 在 Solana 主网运行，生产成熟度仍待验证",
+        "what_happened": "Lean Client 项目网站称，其以 Lean 4 编写的独立客户端已运行一个带 stake 的公开 mainnet validator，可从 snapshot 执行区块、核对 bank hashes，并按 Alpenglow 规则投票；网站列出 vote account、identity 与 stake account。候选报道把 stake 描述为约 1 SOL，并称第三方查询当时尚未显示 vote credits。项目 GitHub README 的部分段落仍保留“not a voting validator yet”等旧边界说明，与网站现状存在版本不一致，因此不能把项目自报状态视为独立确认。",
+        "why_it_matters": "Solana 客户端多样性长期受限于少数生产实现。若一个用 proof-oriented language 编写的独立客户端能持续跟随主网、正确投票并最终生产区块，它可降低共因 bug 风险，并让 runtime、网络与共识实现拥有更可审查的安全性质。但 1 SOL 级别节点不会实质改变 stake 集中度，运行一个公开节点也不等于广泛生产可用。",
+        "new_since_last_summary": "上一期关注的是 Asymmetric Research 的 `lean-svm` 可执行 runtime 模型；本期新增的是另一项目把更完整的 Lean 4 client 放到主网公开节点并声称开始带 stake 运行。新增证据仍由项目自身提供，没有第三方稳定性或性能复现。",
+        "what_to_watch": "核对 vote credits、delinquency、连续运行时间、bank hash mismatch 与 restart 记录；等待独立 operator 部署、外部代码审查、性能与资源基准，以及该客户端能否在主网稳定投票和生产非空 leader blocks。",
+        "impact_label": "positive",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-02T07:29:00Z",
+        "last_updated_at": "2026-12-02T07:29:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Lean Client, a Solana Validator Written in Lean 4, Starts Voting on Mainnet With 1 SOL of Stake",
+            "url": "https://solanacompass.com/news/lean-client-a-solana-validator-written-in-lean-4-starts-voting-on-mainnet-with-1-sol-of-stake",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-02T07:29:00Z",
+            "retrieved_at": "2026-12-02T14:03:00Z",
+            "tier": 2
+          },
+          {
+            "source_id": "lean-client-official-site",
+            "title": "Lean Client: the Solana client that comes with proofs",
+            "url": "https://leanclient.app/",
+            "publisher": "Lean Client",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          },
+          {
+            "source_id": "lean-client-github",
+            "title": "MidTermDev/lean-Solana-client",
+            "url": "https://github.com/MidTermDev/lean-Solana-client",
+            "publisher": "MidTermDev",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "openai-agents-sdk-tool-approval-fix",
+        "event_id": "event-85d3710638e4367be570ba0f",
+        "topic": "ai_finance_crypto",
+        "headline": "OpenAI Agents SDK v0.26.2 修复审批默认值变化后运行已拒绝 tool call 的风险",
+        "what_happened": "OpenAI Agents SDK 发布 v0.26.2。官方 release notes 特别感谢外部报告者披露一项风险：tool approval 的默认值变化后，先前被拒绝的 tool call 可能被运行；修复会在改变默认值时保留每次调用的审批决定。该版本还调整 session compaction、handoff guardrails、checkpoint schema 与 sandbox restore，但本条只聚焦已明确披露的 approval bug。",
+        "why_it_matters": "对能调用钱包、支付、交易、邮件或基础设施工具的 agent，单次审批决定是关键安全边界。若恢复 checkpoint 或改变默认 policy 后丢失“拒绝”状态，原本被阻止的外部操作可能在不同 worker 或后续 resume 中执行。升级降低这一路径风险，但不会替代应用自身的最小权限、幂等和高风险操作二次确认。",
+        "new_since_last_summary": "v0.26.1 之后首次公开披露并修复这一审批状态问题。新增的是 v0.26.2 release、修复 commit 与兼容性说明；没有证据表明所有下游部署都已升级，也没有披露已发生的实际资产损失。",
+        "what_to_watch": "使用 Python Agents SDK 且存在 human-in-the-loop/checkpoint resume 的系统应核对版本、先升级 reader/worker，并回归测试被拒绝 call 在 policy 变化、handoff、compaction 与恢复后的状态。对财务工具继续保留 allowlist、额度、模拟执行和不可逆操作审批。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-01T18:47:42.000Z",
+        "last_updated_at": "2026-12-01T18:47:42.000Z",
+        "citations": [
+          {
+            "source_id": "openai-agents-python-releases",
+            "title": "v0.26.2",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+            "publisher": "OpenAI Agents SDK Releases",
+            "published_at": "2026-12-01T18:47:42.000Z",
+            "retrieved_at": "2026-12-02T14:30:18.687Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "fednow-intermediary-final-rule",
+        "event_id": "event-c07d9a5a81a0408be49f6f96",
+        "topic": "macro",
+        "headline": "美联储敲定 FedNow 中介转账规则，参与机构可用 correspondent bank 扩展路由",
+        "what_happened": "美联储通过 Regulation J 最终规则，允许美国银行和信用合作社通过中介机构在 FedNow 上转移资金。官方示例是 FedNow participant 使用 correspondent bank 处理跨境支付的国际部分；修订前，一笔 FedNow 转账只能包含两家美国银行。规则将在 Federal Register 刊登 30 天后生效，不是公告当日立即生效。",
+        "why_it_matters": "这降低了小型机构直接建设每条支付路径的门槛，也让 instant payment 与 correspondent banking 更容易组合，可能扩大 FedNow 的可达范围和私营部门产品设计空间。它改变的是参与和路由安排，不代表 FedNow 已经提供端到端跨境结算、外汇兑换或消费者保护，也不直接改变货币政策。",
+        "new_since_last_summary": "此前 2026 年 4 月仍是 proposed rule；本期新增的是 Board 最终通过及生效条件。尚未新增中介服务商名单、使用量或跨境产品的正式上线数据。",
+        "what_to_watch": "关注 Federal Register 生效日、Reserve Bank operating circular 与技术规范更新、correspondent bank 产品、费用和风控安排，以及中小银行实际采用。还需观察消息/资金路由增加后，欺诈、制裁筛查、差错处理和流动性管理如何分配责任。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-01T21:00:00Z",
+        "last_updated_at": "2026-12-01T21:00:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-federalreserve-gov",
+            "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": "2026-12-01T21:00:00Z",
+            "retrieved_at": "2026-12-02T14:03:00Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "美国 10 月 JOLTS",
+        "direction": "stable",
+        "explanation": "BLS 报告 10 月职位空缺约 770 万、招聘约 540 万、总离职约 520 万，其中 voluntary quits 约 330 万、裁员和解雇约 160 万，均较上月变化不大。职位空缺、招聘与离职率也总体持平，说明劳动力需求没有出现清晰的单向拐点；JOLTS 是存量和流量调查且会修订，应与 12 月 4 日 Employment Situation 的岗位、失业率、工时和工资共同判断。",
+        "citations": [
+          {
+            "source_id": "bls-jolts-october-2026",
+            "title": "Job Openings and Labor Turnover Survey News Release - October 2026",
+            "url": "https://www.bls.gov/news.release/jolts.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": "2026-12-01T15:00:00Z",
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-04",
+        "title": "美国公布 11 月 Employment Situation",
+        "topic": "非农就业、失业率、工资与工时",
+        "why_watch": "BLS 定于 08:30 ET 发布。这是 12 月 FOMC 前最关键的全国劳动力数据之一；需同时观察岗位增量、失业率、平均时薪、工时、labor force participation 与历史修订，避免用单一 headline 判断需求。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Eurostat 发布欧元区 Q3 GDP 与就业主要总量",
+        "topic": "增长构成、就业与生产率",
+        "why_watch": "详细主要总量将补充 Q3 flash estimate，帮助判断增长由内需、政府支出还是净出口驱动，并把就业变化与产出结合起来评估生产率和 ECB 紧缩承受力。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-release-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "title": "美国公布 Q3 Productivity and Costs 修订值",
+        "topic": "劳动生产率与单位劳动力成本",
+        "why_watch": "BLS 定于 08:30 ET 发布修订值。生产率与单位劳动力成本共同决定工资增长对通胀的含义，也会影响企业利润率和 FOMC 对供给侧改善可持续性的判断。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定与 Summary of Economic Projections",
+        "topic": "政策利率、资产负债表与利率路径",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，并在第二日公布决定；本次带 SEP。重点不是只看当次利率动作，还要比较点阵图、通胀与失业预测、balance-sheet guidance 及主席对未来数据依赖的表述。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-fomc-calendar-2026",
+            "title": "Meeting calendars and information",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "SIMD-0512 据报在 epoch 1103 激活，但 Anza 官方 tracker 补查时仍列为待激活",
+        "evidence": "候选报道引述 Anza 称，`sol_sha512` syscall 已在 mainnet epoch 1103 上线；SIMD 原文确认它为 on-chain programs 提供与现有 hash syscalls 相同接口的 SHA-512，短消息的软件实现需数千 CU，而 syscall 成本低于 100 CU。",
+        "uncertainty": "Anza 官方 Feature Gate Tracker 在 12 月 1 日更新后、补查时仍把 SIMD-0512 列在 Pending Mainnet Beta Activation，Solana Explorer 的搜索快照也仍显示 Upcoming。候选报道解释为 tracker 尚未更新，但原始 Anza 社交确认不可直接读取，因此不把激活状态作为已确认核心事实。",
+        "what_would_confirm": "等待官方 tracker 或 machine-readable schedule 记录 mainnet epoch，或直接核验 feature account activation slot；随后观察 program SDK、审计与主网程序实际采用及 CU savings。",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "SIMD-0512 Is Live on Solana Mainnet, Giving Programs a Native SHA-512 Syscall From Epoch 1103",
+            "url": "https://solanacompass.com/news/simd-0512-is-live-on-solana-mainnet-giving-programs-a-native-sha-512-syscall-from-epoch-1103",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-02T08:25:00Z",
+            "retrieved_at": "2026-12-02T14:03:00Z",
+            "tier": 2
+          },
+          {
+            "source_id": "anza-feature-gate-tracker",
+            "title": "Feature Gate Tracker Schedule",
+            "url": "https://github.com/anza-xyz/agave/wiki/feature-gate-tracker-schedule",
+            "publisher": "Anza",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          },
+          {
+            "source_id": "solana-simd-0512",
+            "title": "SIMD-0512: SHA512 Syscall",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0512-sha512-syscall.md",
+            "publisher": "Solana Foundation",
+            "published_at": "2026-04-03T00:00:00Z",
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "title": "Aave Risk Stewards 建议调整 WBTC、cbBTC、USDe 与 sUSDe caps，尚未取得执行证据",
+        "evidence": "LlamaRisk 在 Aave Governance 建议 Core WBTC supply cap 从 39,000 提至 40,000，cbBTC borrow cap 从 500 降至 250，USDe supply cap 从 12 亿降至 10 亿，并把 Plasma sUSDe supply cap 从 1.4 亿降至 1.25 亿。",
+        "uncertainty": "来源是 Risk Steward 建议帖；本次补查没有取得最终 payload、执行 transaction 或 post-change reserve snapshot。利用率、持仓分布与 health factor 数字也来自同一风险服务方。",
+        "what_would_confirm": "等待 Risk Steward 链上执行记录与配置读取，核对执行后的 caps、reserve 状态和高集中借款仓位在价格压力下的健康度。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.02",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-02/26615",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-02T12:15:31.000Z",
+            "retrieved_at": "2026-12-02T14:30:18.798Z",
+            "tier": 3
+          }
+        ]
+      },
+      {
+        "title": "伊朗称油轮在霍尔木兹海峡触雷起火，事件原因与供应影响尚无独立确认",
+        "evidence": "Reuters 报道伊朗海军称一艘油轮在霍尔木兹海峡东部触雷并起火；这一航道此前已出现多起 UKMTO 记录的油轮遭不明弹体攻击事件，说明区域航运风险背景真实存在。",
+        "uncertainty": "本期线索只有单一媒体转述伊朗军方说法，补查未找到 UKMTO 对 12 月 2 日同一事件的当前编号或独立事故报告。触雷原因、船舶损伤、人员安全和任何原油供应损失均未确认。",
+        "what_would_confirm": "等待 UKMTO/JMIC、船旗国、船东或港口当局发布可对应的时间、位置、船名、损伤与航行状态，并观察是否出现航道关闭、保险费率或实际装运中断。",
+        "citations": [
+          {
+            "source_id": "discovery-new-streetinsider-com",
+            "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
+            "url": "https://new.streetinsider.com/Reuters/Iran%2Bsays%2Btanker%2Bcatches%2Bfire%2Bafter%2Bhitting%2Bsea%2Bmine%2Bin%2BStrait%2Bof%2BHormuz/27423590.html",
+            "publisher": "Reuters via StreetInsider",
+            "published_at": "2026-12-02T08:22:00Z",
+            "retrieved_at": "2026-12-02T14:03:00Z",
+            "tier": 2
+          },
+          {
+            "source_id": "ukmto-recent-incidents",
+            "title": "Recent Incidents",
+            "url": "https://www.ukmto.org/recent-incidents",
+            "publisher": "United Kingdom Maritime Trade Operations",
+            "published_at": null,
+            "retrieved_at": "2026-12-02T14:33:37Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 13 个成功、4 个返回 304、0 个失败；本次采集新增 25 份文档、74 份重复文档。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已成功幂等导入：9 条记录均为重复项，覆盖 4 个来源组。拟入选的 USD1、Helius、Lean Client、FedNow、Agents SDK 与宏观线索均使用当前网页检索补查；每条核心故事保留至少一条候选包内 citation。",
+        "Solana MEV：Jito governance、Jito-Solana release feed 与相关发现结果已检查；Helius slot lifecycle events 是唯一达到核心门槛的当前变化，但其覆盖只限参与的 Helius/BAM validator，尚无独立执行质量、landed transaction、validator revenue 或 adoption 量化。未发现新的 Jito bundle/tip、private orderflow、sandwich/backrunning 或 BAM 机制升级。",
+        "Solana DeFi：Jupiter research、Syndica research 与配置源未产生合格当前协议执行事件；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格新进展。Aave 12 月 2 日 cap 建议因缺少链上执行证据只列弱信号。",
+        "Solana 网络/客户端：Lean Client 的公开网站、仓库与 candidate citation 已核对，但项目资料之间对投票成熟度的描述不完全一致，且没有独立 vote credits/稳定性复核，因此保持 unverified。SIMD-0512 报道称 epoch 1103 激活，但 Anza tracker 补查时仍列 Pending Mainnet Beta Activation，只列弱信号；未发现 outage、新稳定版 floor 或广泛 client adoption 数据。",
+        "GDACS 本次 RSS 共 165 条记录：164 条 Green、1 条 Orange、0 条 Red。唯一 Orange 为 2022 年开始、2026 年 11 月 30 日结束的 Northern South America/Panama Isthmus 长期旱情，标记 iscurrent=false；当前没有 Orange 或 Red 高等级事件。伊朗油轮线索没有对应的当前 UKMTO 独立记录，因此只列弱信号。",
+        "宏观与未来日历使用当前网页检索复核 BLS、Federal Reserve、Eurostat 官方来源。10 月 JOLTS 已列入 macro pulse；未来七天保留 12 月 4 日 Employment Situation、12 月 7 日欧元区 Q3 GDP/就业主要总量、12 月 8 日美国 Productivity and Costs 修订值，以及 12 月 8–9 日 FOMC（决定日为 12 月 9 日）。",
+        "补录窗口内的 Agave/Jito 旧 releases、Glamsterdam Hoodi reschedule、Aave 历史参数帖、Aave App、Jupiter Offerbook、DFlow、Sky/stUSDS、OPEC+ 与其他候选已在先前日报评估、只有预发布状态、或没有新增确认与影响升级，因此不重复收录。"
+      ]
+    }
+  }
+}
