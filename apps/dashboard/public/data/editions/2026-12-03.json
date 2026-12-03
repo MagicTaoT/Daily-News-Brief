@@ -1,0 +1,258 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-03-daniel-default-v1",
+    "edition_date": "2026-12-03",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": "2026-12-03T15:00:00.000Z",
+      "catchup_start": "2026-11-26T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-03T14:37:15Z",
+    "published_at": "2026-12-03T14:40:19.909Z",
+    "run_id": "candidates-2026-12-03-c3ca3642-1af9-45ba-9ed0-45ae26e3e93c",
+    "executive_summary": "今天最重要的结构性变化来自 ApeChain：原生收益记账缺陷据报把 1 APE 余额放大至约 2.68 亿 APE，约 1.38 亿通过官方跨链路径释放到 Ethereum，网络随后停机。链上转账和当前停链可核对，但根因、冻结约 1.30 亿 APE、销毁计划与 Yuga treasury 补足仍缺少完整复盘和已执行的资产对账，因此不能把项目方处置承诺当作风险已经解决。监管侧，加州总检察长正式起诉 Kalshi，要求停止在州内提供体育事件合约并寻求返还、赔偿和罚款；这把 prediction market 的州赌博法与联邦商品监管边界再次推入实体诉讼，但目前只是原告主张，不是法院已经判定 Kalshi 违法。Solana MEV、DeFi 与客户端来源均已检查，本期没有达到核心门槛的新执行、采用或主网激活证据；不以旧版本、提案或单一项目更新凑数。",
+    "risk_alerts": [
+      {
+        "id": "apechain-native-yield-exploit-halt",
+        "event_id": "event-8d5f5b7106d9b333c4f3d238",
+        "topic": "crypto_security",
+        "headline": "ApeChain 因原生收益记账漏洞停机，1.38 亿 APE 已释放到 Ethereum",
+        "what_happened": "TokenPost 引述 Yuga Labs 区块链业务副总裁 Quit 称，攻击者利用 ApeChain native yield 代码，在同一笔交易中反复把收益接收合约创建后销毁，使 1 APE 余额经过 28 次复制扩增至约 2.68 亿 APE。约 1.38 亿 APE 随后通过官方 LayerZero OFT 路径释放到 Ethereum；对应 Ethereum 交易可核对 1.38 亿 APE 转入被识别的接收地址，ApeScan 补查时也将网络标为 halted。项目方称已冻结仍在 ApeChain 的约 1.30 亿 APE，并与 Caldera 等修补；完整技术复盘、最终损失和恢复交易尚未发布。",
+        "why_it_matters": "这是链级余额记账缺陷，而不是普通应用合约事故：不受支持的原生余额能够触发跨链适配器释放 Ethereum 上已有 APE，使链的供应约束、桥接信任与 sequencer 应急权限同时暴露。停链会冻结正常交易和提款；若补丁、供应冲销或 treasury 对账不完整，风险会继续体现在 APE 供应可信度和跨链资产负债表，而不只是一次价格冲击。",
+        "new_since_last_summary": "上一期未出现 ApeChain 安全事件。本期新增的是攻击交易、1.38 亿 APE 的 Ethereum 释放、网络停机及项目方冻结/修补声明；尚未新增独立审计的根因报告、恢复出块、已完成的 1.30 亿销毁或 1.38 亿 treasury 补足。",
+        "what_to_watch": "等待正式 post-mortem、补丁 diff 与第三方审计；核对 sequencer 重启条件、受影响区块和用户资产范围、攻击者最终所得与追回金额，以及项目方所称冻结代币移除和 treasury 补足是否以可验证交易完成。还要观察所有桥路由、交易所充提与 ApeChain NFT staking 何时恢复，不能把单纯恢复出块等同于资产对账完成。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-02T18:32:00-05:00",
+        "last_updated_at": "2026-12-02T18:32:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-tokenpost-com",
+            "title": "ApeChain Halts Network After Attack Creates 268 Million APE",
+            "url": "https://www.tokenpost.com/news/technology/67289",
+            "publisher": "TokenPost",
+            "published_at": "2026-12-02T18:32:00-05:00",
+            "retrieved_at": "2026-12-03T14:06:38Z",
+            "tier": 2
+          },
+          {
+            "source_id": "etherscan-apechain-exploit-release",
+            "title": "Ethereum transaction 0xc3b927a9aa06fb89b865edc21848f3bc9bab878a416326bb7d7c91dcec8de5f6",
+            "url": "https://etherscan.io/tx/0xc3b927a9aa06fb89b865edc21848f3bc9bab878a416326bb7d7c91dcec8de5f6",
+            "publisher": "Etherscan",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          },
+          {
+            "source_id": "apescan-network-status",
+            "title": "ApeChain transactions",
+            "url": "https://apescan.io/txs",
+            "publisher": "ApeScan",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "california-ag-kalshi-sports-contract-lawsuit",
+        "event_id": "event-47e5d749bf96759b35b6e3e2",
+        "topic": "regulation",
+        "headline": "加州总检察长起诉 Kalshi，州与联邦对体育事件合约的管辖冲突升级",
+        "what_happened": "California Department of Justice 在 Sacramento County Superior Court 起诉 KalshiEX，主张其向加州用户提供体育事件合约构成非法 bookmaking、betting pool 与 sports betting，并要求永久禁令、民事罚款、disgorgement、消费者赔偿及其他救济。官方 complaint 和新闻稿确认了诉讼与请求；Kalshi 把产品定位为受 CFTC 管辖的 event contracts，而加州明确否认这种联邦定位排除州赌博法。诉讼尚未产生实体判决，也未形成全美范围禁令。",
+        "why_it_matters": "Kalshi 的体育合约规模和跨州可用性取决于事件合约是否受 Commodity Exchange Act 排他性监管，还是仍可被各州按赌博法限制。加州是大型市场，这场诉讼若取得禁令或形成有约束力判例，可能迫使 prediction market 做州级 geofencing、产品拆分和消费者保护调整，并提高其他州跟进成本；反之，Kalshi 若胜诉，会强化联邦市场监管优先权。",
+        "new_since_last_summary": "近期已关注 Utah 对 Kalshi 的刑事程序与其他州/部落诉讼；本期新增的是 California Attorney General 以州政府原告身份直接提出全面民事诉讼和具体救济请求。没有新增法院临时禁令、Kalshi 停止加州业务或最终管辖裁定。",
+        "what_to_watch": "关注案件编号、Kalshi 的答辩和移送联邦法院尝试、临时禁令动议、CFTC 是否介入，以及 Ninth Circuit 相关案件如何被引用。业务层面观察加州 geofencing、体育合约成交与用户条款是否变化；不要把原告新闻稿中的违法表述当作已生效判决。",
+        "impact_label": "uncertain",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-02T15:58:00-05:00",
+        "last_updated_at": "2026-12-02T15:58:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "California AG sues Kalshi, accusing the prediction market of putting 'a casino inside consumers' pockets'",
+            "url": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+            "publisher": "The Block",
+            "published_at": "2026-12-02T15:58:00-05:00",
+            "retrieved_at": "2026-12-03T14:06:38Z",
+            "tier": 2
+          },
+          {
+            "source_id": "california-ag-kalshi-lawsuit-release",
+            "title": "Attorney General Bonta Files Lawsuit Against Kalshi for Operating an Illegal Sports Gambling Platform",
+            "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+            "publisher": "California Department of Justice",
+            "published_at": "2026-12-02T00:00:00-08:00",
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          },
+          {
+            "source_id": "california-ag-kalshi-complaint",
+            "title": "Complaint for Permanent Injunction, Civil Penalties, Restitution, and Other Equitable Relief",
+            "url": "https://oag.ca.gov/system/files/attachments/press-docs/kalshi.pdf",
+            "publisher": "California Department of Justice",
+            "published_at": "2026-12-02T00:00:00-08:00",
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-04",
+        "title": "美国公布 11 月 Employment Situation",
+        "topic": "非农就业、失业率、工资与工时",
+        "why_watch": "BLS 定于 08:30 ET 发布。它是 12 月 FOMC 前最重要的全国劳动力数据之一；需同时观察岗位增量、失业率、平均时薪、平均工时、参与率和前值修订，避免只用 headline payroll 判断需求。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Eurostat 发布欧元区 Q3 GDP、主要总量与就业",
+        "topic": "增长构成、就业与生产率",
+        "why_watch": "T+65 regular estimate 会补充先前 flash 数据，并提供支出、收入和生产法主要总量及就业信息。重点观察内需、政府支出和净出口贡献，以及就业与产出的组合是否暗示生产率变化。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-release-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "title": "美国公布 Q3 Productivity and Costs 修订值",
+        "topic": "劳动生产率与单位劳动力成本",
+        "why_watch": "BLS 定于 08:30 ET 发布修订值。生产率和单位劳动力成本共同决定工资增长对通胀与企业利润率的含义，也会影响 FOMC 对供给侧改善是否可持续的判断。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定与 Summary of Economic Projections",
+        "topic": "政策利率、资产负债表与利率路径",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，本次带 SEP。除了当次利率动作，还需比较点阵图、通胀和失业预测、balance-sheet guidance 及主席对就业与价格数据权重的表述。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-fomc-calendar-2026",
+            "title": "Meeting calendars and information",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 real earnings。需分开观察 headline、core、住房及服务分项，并把名义工资与物价变化结合，避免把单月通胀或实际工资读数机械外推为政策路径。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-03T14:37:15Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave Risk Stewards 建议收紧部分 BTC 与稳定币 caps，同时扩大 Avalanche 稳定币容量",
+        "evidence": "LlamaRisk 在 12 月 3 日两份 Aave Governance 帖中建议：V4 Ethereum Lombard BTC Spoke 将 WBTC 与 cbBTC draw cap 降至 0；V4 Avalanche 提高 USDt/USDe add 或 draw caps；V3 Core 下调 USDC、USDT borrow caps 与 sUSDe supply cap，并把 Monad mUSD optimalUsageRatio 从 89% 提至 90%。",
+        "uncertainty": "这些是 Risk Steward 建议和同一服务方提供的仓位/流动性分析。本次补查未取得最终 payload、链上执行 transaction 或执行后 reserve snapshot；不能把论坛帖直接写成参数已经生效。",
+        "what_would_confirm": "等待 Risk Steward 执行记录与各链配置读取，核对实际 caps、IRM、时间锁和执行后利用率；特别关注 Lombard BTC Spoke 既有债务能否正常退出，以及 Avalanche 单一集中 USDe 仓位的 health factor 与退出流动性。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Cap Changes on Aave V4 / 2026.12.03",
+            "url": "https://governance.aave.com/t/risk-stewards-cap-changes-on-aave-v4-2026-12-03/26642",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-03T11:32:48.000Z",
+            "retrieved_at": "2026-12-03T14:35:01.021Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.03",
+            "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-03/26641",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-03T11:30:56.000Z",
+            "retrieved_at": "2026-12-03T14:35:01.021Z",
+            "tier": 3
+          }
+        ]
+      },
+      {
+        "title": "LlamaRisk 称 Aave 自动化风险基础设施覆盖扩大，但采用与成效仍属服务方自报",
+        "evidence": "LlamaRisk 的 Epoch 4 mid-term update 称，LlamaGuard PT oracle 已在四个 Aave V3 市场运行并发布 3,580 次链上更新，LlamaGuard Caps 已通过 Snapshot 并在 Aave V3 Arbitrum 激活；其还称本任期执行 402 次更新、包含 1,021 项参数变化。",
+        "uncertainty": "数字来自风险服务提供方自己的阶段报告，候选包没有独立复核全部链上更新、覆盖资产峰值、故障率或风险损失改善。Snapshot 通过和进入 activation 也不等于所有市场已启用或控制在压力场景下有效。",
+        "what_would_confirm": "核对部署地址、治理执行、oracle 更新历史和 rate-limiter 参数；需要持续运行时间、异常/漏报、治理回滚、压力事件表现及外部审计，才能判断自动化是否实质降低 Aave 风险而非只扩大操作频率。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "LlamaRisk Mid-Term Update: Epoch 4",
+            "url": "https://governance.aave.com/t/llamarisk-mid-term-update-epoch-4/26630",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-02T23:55:25.000Z",
+            "retrieved_at": "2026-12-03T14:35:01.021Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 13 个成功、4 个返回 304、0 个失败；采集新增 18 份文档、77 份重复文档，882 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research 或 federal-reserve-press 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：4 条记录均为重复项，覆盖 3 个来源组。ApeChain 与 Kalshi 拟入选事件使用当前网页检索补查，并保留候选包内 citation；宏观日历使用 BLS、Federal Reserve 与 Eurostat 一手来源。",
+        "Solana MEV：Jito-Solana release feed 返回 304，Jito governance 与发现结果已检查；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 证据达到核心门槛。旧的 testnet RC、Glamsterdam 排期和项目自报 TDX builder 不作为当前核心进展。",
+        "Solana DeFi：Jupiter research、Syndica research 与配置源未产生合格当前执行事件；Jupiter Lend v2.5 只有补录窗口内的单一媒体报道，缺少一手发布、合约变化、采用或风险数据，因此未收录。Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格新进展。",
+        "Solana 网络/客户端：solana-status、Agave 与 Firedancer 在候选窗口没有新文档；Jito-Solana 无修改。近期 Agave/Jito stable 与 RC、SIMD-0512 激活说法已在前几期处理或仍缺一手激活证据，本期没有新的主网发布、feature gate、事故或独立采用数据。",
+        "GDACS 当前 feed 共 149 个 Green、1 个 Orange、0 个 Red；唯一 Orange 为 Northern South America/Panama Isthmus 长期干旱，iscurrent=false，结束于 12 月 1 日。118 个 current 记录均为 Green，因此没有制造新的高等级灾害警报。",
+        "覆盖维持 partial 而非 complete：Solana 重点来源在窗口内缺少新文档，ApeChain 根因与处置仍依赖项目方早期披露，Aave 自动化和参数更新也缺少独立链上复核；但没有配置源抓取失败。"
+      ]
+    }
+  }
+}
