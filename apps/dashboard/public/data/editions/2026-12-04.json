@@ -1,0 +1,196 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-04-daniel-default-v1",
+    "edition_date": "2026-12-04",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-03T15:00:00.000Z",
+      "end": "2026-12-04T15:00:00.000Z",
+      "catchup_start": "2026-11-27T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-04T14:31:29Z",
+    "published_at": "2026-12-04T14:33:49.713Z",
+    "run_id": "candidates-2026-12-04-a91759a1-cd35-4e07-b35a-8ef38e154bbf",
+    "executive_summary": "今天最重要的结构性变化有两条。第一，美国 NSA 要求国家安全系统立即加速 post-quantum cryptography 迁移，英国 NCSC 也要求金融与关键基础设施保持 crypto agility；但 NCSC 明确表示近期理论研究并未对已标准化、已部署的 ML-KEM 与 ML-DSA 构成现实攻击，因此不能把迁移加速写成现有公链或银行加密已经失效。第二，美国 11 月非农就业基本停滞（-6,000），失业率为 4.0%，9–10 月合计再下修 78,000；工资同比仍增 3.0%，显示劳动力需求降温但不是单一方向的衰退信号。Solana MEV、DeFi 与客户端来源均已检查，本期没有达到核心门槛的新主网执行、采用或 feature activation 证据；Aave 当日 cap 调整仍是待执行建议，不以论坛提案冒充链上变更。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "financial-infrastructure-pqc-migration-acceleration",
+        "event_id": "event-56585af0669466ea01913136",
+        "topic": "ai_finance_crypto",
+        "headline": "美英机构加速 PQC 迁移，但否认近期 AI 研究已构成即时普遍的密码威胁",
+        "what_happened": "Reuters 汇集政府、央行与监管机构回应：Bank of England 正与行业及 NCSC 推进 crypto agility 和 post-quantum cryptography 迁移；ECB 表示正从银行监管、金融基础设施 oversight 及 TARGET Services 运营角度监测 advanced AI 与 quantum-related technologies；FINMA 则称其对 60 家瑞士金融机构的调查显示，许多机构仍缺少具体迁移计划。NSA 12 月 2 日另行要求美国 National Security Systems 立即加速 CNSA 2.0 迁移、盘点量子脆弱依赖并优先处理 firmware signatures 与 hardware roots of trust。与此同时，英国 NCSC 明确表示相关近期理论工作不威胁已标准化并部署的 ML-KEM 或 ML-DSA，现实攻击所需资源远超可预见计算能力。",
+        "why_it_matters": "支付、银行结算、钱包签名、固件更新和区块链验证都依赖可长期维护的密码体系。真正的近中期风险不是已经发生的全面破解，而是大型机构无法盘点依赖、替换长期硬件信任根或在标准变化时快速切换算法；这会把技术迁移变成资本开支、供应链协调和运营连续性问题。对加密资产读者而言，PQC 准备度值得跟踪，但没有证据支持据此宣称 Bitcoin、Ethereum、Solana 或现行银行网络已经被攻破。",
+        "new_since_last_summary": "上一期未把密码迁移列为核心。本期新增的是 NSA 的立即加速指导，以及 Reuters 汇总的 BoE、ECB、FINMA 等金融部门具体回应；同一时间，NCSC 给出关键反证，说明近期理论研究没有改变其既定迁移时间表，也不构成对标准 PQC 算法的现实攻击。",
+        "what_to_watch": "关注银行、支付系统、托管机构与区块链客户端是否公布加密资产盘点、hybrid deployment、签名/密钥轮换和硬件更换计划；核对 NSA/NIST/NCSC 标准与供应商实现是否变化。任何声称经典或 PQC 算法已被实用破解的说法，都应要求可复现实验、资源估算和权威密码机构评估，而不是依据资产价格或社交媒体推断。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-03T17:30:00Z",
+        "last_updated_at": "2026-12-03T17:30:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-theprint-in",
+            "title": "Governments, central banks push for encryption upgrade plans as AI risks mount",
+            "url": "https://theprint.in/world/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount/3117155/",
+            "publisher": "Reuters (via ThePrint)",
+            "published_at": "2026-12-03T17:30:00Z",
+            "retrieved_at": "2026-12-04T14:00:15Z",
+            "tier": 2
+          },
+          {
+            "source_id": "nsa-pqc-transition-2026-12-02",
+            "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+            "publisher": "National Security Agency",
+            "published_at": "2026-12-02T00:00:00-05:00",
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          },
+          {
+            "source_id": "ncsc-recent-pqc-research-statement",
+            "title": "NCSC statement on recent post-quantum cryptography research",
+            "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research.pdf",
+            "publisher": "UK National Cyber Security Centre",
+            "published_at": "2026-12-01T00:00:00Z",
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "美国 11 月就业增长停滞，前值再下修",
+        "direction": "falling",
+        "explanation": "BLS 报告 11 月非农就业基本不变（-6,000），显著低于此前 12 个月平均每月增加 67,000；失业率小幅变动至 4.0%，劳动参与率为 61.8%。平均时薪环比增 0.2%、同比增 3.0%，平均工时维持 34.4 小时。9 月与 10 月就业增量合计下修 78,000。组合信号指向劳动力需求降温，但失业率未明显恶化、工资仍增长，不宜仅凭 headline payroll 推断衰退或单一政策动作。",
+        "citations": [
+          {
+            "source_id": "bls-employment-situation-2026-11",
+            "title": "The Employment Situation — November 2026",
+            "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": "2026-12-04T08:30:00-05:00",
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-07",
+        "title": "Eurostat 发布欧元区 Q3 GDP、主要总量与就业",
+        "topic": "增长构成、就业与生产率",
+        "why_watch": "Regular estimate 将补充此前 flash 数据，并提供 GDP 支出构成和就业信息。重点观察内需、政府支出与净出口贡献，以及就业与产出的组合是否改变对生产率和 ECB 政策空间的判断。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-release-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "title": "美国公布 Q3 Productivity and Costs 修订值",
+        "topic": "劳动生产率与单位劳动力成本",
+        "why_watch": "BLS 定于 08:30 ET 发布修订值。生产率与单位劳动力成本决定工资增长对通胀和利润率的含义，也为次日 FOMC 评估供给侧改善是否持续提供最后一批官方数据。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定并举行记者会",
+        "topic": "政策利率、资产负债表与利率路径",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，9 日 14:00 ET 公布决定、14:30 ET 举行记者会。需结合本次就业降温、通胀数据、SEP 与主席表述判断委员会对增长和价格风险的权重，避免把单月非农机械映射为确定的利率动作。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-december-2026-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 Real Earnings。需分开观察 headline、core、住房和服务分项，并把名义工资与物价变化结合，判断就业降温是否伴随通胀缓解。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave Risk Stewards 建议收紧多项 V3 caps，但尚未证明链上生效",
+        "evidence": "LlamaRisk 在 12 月 4 日 Aave Governance 帖中建议：Core 将 cbBTC supply cap 从 32,000 提至 34,000、wstETH supply cap 从 1,150,000 提至 1,190,000，同时把 wstETH borrow cap 从 10,000 降至 6,000，并下调 USDe supply/borrow caps；还建议在 Base、X Layer 与 Mantle 收紧 weETH、wstETH、PT-USDG-25FEB2027 和 USDT0 caps。其分析称 Core cbBTC 和 wstETH supply cap 利用率分别为 97.4% 与 97.6%。",
+        "uncertainty": "这是风险服务方的建议与自有仓位/流动性分析，候选包没有最终 payload、timelock 状态、链上执行 transaction 或执行后 reserve snapshot。提高高利用率资产的 supply cap 与收紧高风险稳定币/衍生品暴露方向不同，不能合并表述为 Aave 整体风险单向上升或下降。",
+        "what_would_confirm": "等待 Risk Steward 执行记录并读取各链 reserve 配置，核对实际 caps、时间锁、执行时间及执行后利用率；同时观察集中借款人的 health factor、USDe/USDT0 退出流动性和 cbBTC/wstETH 新增容量是否被少数账户快速占用。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.04",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-04/26657",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-04T13:34:21.000Z",
+            "retrieved_at": "2026-12-04T14:29:25.481Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-risk-stewards-docs",
+            "title": "Aave Governance — Risk Stewards",
+            "url": "https://aave.com/docs/ecosystem/governance",
+            "publisher": "Aave",
+            "published_at": null,
+            "retrieved_at": "2026-12-04T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304、0 个失败；采集新增 26 份文档、65 份重复文档，227 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research 或 federal-reserve-press 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条记录为重复项，覆盖 1 个来源组。PQC 核心事件使用当前网页检索补查 NSA 与 NCSC 一手来源，并保留候选包内 Reuters citation；美国就业与未来七天日历使用 BLS、Federal Reserve 与 Eurostat 一手来源。",
+        "Solana MEV：Jito-Solana、Agave 与 Firedancer release feeds 未产生新版本，Jito governance 与发现结果已检查；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 证据达到核心门槛。旧的 testnet RC、Glamsterdam 排期和项目自报 TDX builder 不作为当前核心进展。",
+        "Solana DeFi：Jupiter research、Syndica research 与配置源未产生合格当前执行事件；Jupiter Lend v2.5 仍只有补录窗口内的单一媒体报道，缺少一手发布、合约变化、采用与风险数据。Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格新进展。",
+        "Solana 网络/客户端：solana-status、Agave 与 Firedancer 在候选窗口没有新文档，Jito-Solana 返回 304。SIMD-0512 主网激活说法仍缺可访问的一手 feature-status 证据，rent step 3 仍是预期而非已验证激活；本期没有新的主网发布、feature gate、事故或独立采用数据。",
+        "GDACS 当前 feed 共 152 个 Green、1 个 Orange、0 个 Red；唯一 Orange 为 Northern South America/Panama Isthmus 长期干旱，iscurrent=false，结束于 12 月 2 日。130 个 current 记录均为 Green，因此没有制造新的高等级灾害警报。",
+        "覆盖维持 partial 而非 complete：Solana 重点来源在窗口内缺少新文档，PQC 金融机构迁移进展部分依赖 Reuters 汇总，Aave 参数建议也缺少链上执行复核；但没有配置源抓取失败。"
+      ]
+    }
+  }
+}
