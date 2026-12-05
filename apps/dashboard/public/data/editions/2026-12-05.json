@@ -1,0 +1,179 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-05-daniel-default-v1",
+    "edition_date": "2026-12-05",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-04T15:00:00.000Z",
+      "end": "2026-12-05T15:00:00.000Z",
+      "catchup_start": "2026-11-28T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-05T14:37:27Z",
+    "published_at": "2026-12-05T14:39:47.697Z",
+    "run_id": "candidates-2026-12-05-d0331005-3638-4f83-b6cf-ebf8db963635",
+    "executive_summary": "今天最重要的结构性变化来自 Aave 的极端压力测试。LlamaRisk 称 Aave V3/V4 在 12 小时内清算 3.991 亿美元债务且新增实际缺口不足 1 美元；独立链上事件计数也确认 Ethereum Core 出现数千笔、数亿美元规模的清算。协议偿付能力经受住冲击，但大额仓位并非依靠 DEX 深度快速消化：报告称所有超过 1,000 万美元的清算都把抵押品卖给 RFQ 做市商，且单一做市商承接 96% 的 RFQ 流量，其链上稳定币补充速度成为大额清算的实际瓶颈。这是韧性与集中依赖同时暴露，完整跨版本口径仍待独立复核。Solana MEV、DeFi 与网络/客户端配置源均已检查，本期没有达到核心门槛的新主网发布、feature activation、采用或执行质量证据；HeyOpen 的 x402 仍只有能力声明，尚无结算网络、资产或真实付款记录。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "aave-record-liquidations-rfq-concentration",
+        "event_id": "event-dfd97ab7060bf0814741b763",
+        "topic": "defi",
+        "headline": "Aave 经受创纪录清算，但大额退出高度依赖单一 RFQ 做市商",
+        "what_happened": "LlamaRisk 对 12 月 4 日 18:00 至 5 日 06:00 UTC 的复盘称，Aave V3 与 V4 清算共偿还 3.991 亿美元债务，其中 V3 为 3.885 亿美元、V4 为 1,060 万美元；新增实际缺口合计不足 1 美元，清算协议费与 Aave 获得的 SVR 分成合计约 630 万美元。其逐笔路径分析称，所有超过 1,000 万美元的清算都通过 RFQ 把抵押品卖给做市商，单一做市商承接 96% 的 RFQ 流量；Ethereum Core 待清算债务峰值一度达到 2.72 亿美元，约 30 分钟后清空。独立媒体按 Aave V3 Ethereum Core 的 LiquidationCall 事件计数，在略有不同的 12 月 4 日 12:00 至 5 日 03:53 UTC 窗口内发现 3,249 笔事件，仅 USDT/USDC 偿债就约 3.445 亿美元，并核对到单笔约 4,692 万 USDT 的最大清算。这支持事件规模，但没有独立覆盖 LlamaRisk 的全部链、V4、坏账与收入口径。",
+        "why_it_matters": "结果说明 Aave 的清算阈值、permissionless liquidators、oracle 与 SVR 在急跌中维持了偿付能力，但也暴露出清算容量与 DEX 深度并非一回事。大额仓位能否及时消化，取决于专业做市商能否在中心化交易所卖出或对冲抵押品，再把稳定币带回链上；这把链上借贷的尾部风险部分转化为少数 RFQ 对手方、交易所通道与跨场所资金循环的集中风险。协议没有产生显著坏账不等于所有依赖都已去中心化，也不等于下一次更快或更持久的下跌会得到同样结果。",
+        "new_since_last_summary": "上一期只记录了 Aave Risk Stewards 的 caps 调整建议，且没有链上执行证明。本期新增的是一次真实极端行情后的逐仓位、逐清算路径复盘，以及独立链上事件计数；它把关注点从参数提案推进到实际偿付能力、清算延迟、RFQ 集中度和稳定币库存循环。",
+        "what_to_watch": "关注 LlamaRisk 提议的 Ethereum Core WETH 与 Mantle USDT0 Slope 2 调整是否经 Risk Steward 真正执行；核对 Core WETH 利用率是否从报告所称 95% 回落、USDT0 退出流动性是否恢复、冻结 rETH 仓位是否继续有序缩减。还应等待其他风险服务商或可复现查询独立核对 V3/V4 的完整 3.991 亿美元偿债、低于 1 美元的新增缺口、SVR 收入和单一做市商 96% RFQ 占比，并观察下一次压力期是否有更多 RFQ 做市商参与。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-05T12:36:04.000Z",
+        "last_updated_at": "2026-12-05T12:36:04.000Z",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Market Report: Aave During the 4-5 December Crash",
+            "url": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-05T12:36:04.000Z",
+            "retrieved_at": "2026-12-05T14:35:10.054Z",
+            "tier": 3
+          },
+          {
+            "source_id": "altcoinreporter-aave-liquidations-2026-12-05",
+            "title": "Aave Liquidators Repaid $344.5 Million of USDT and USDC Debt as Ether Fell; Big Loans Remain Open",
+            "url": "https://altcoinreporter.com/aave-liquidations-344-million-usdt-usdc-ether-fall/",
+            "publisher": "AltcoinReporter",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 2
+          },
+          {
+            "source_id": "llamarisk-aave-liquidations-dashboard",
+            "title": "Aave Liquidations Dashboard",
+            "url": "https://portal.llamarisk.com/protocols/aave/v4/liquidations",
+            "publisher": "LlamaRisk",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-07",
+        "title": "Eurostat 发布欧元区 Q3 GDP、主要总量与就业",
+        "topic": "增长构成、就业与生产率",
+        "why_watch": "Regular estimate 将补充此前 flash 数据，并提供 GDP 支出构成和就业信息。重点观察内需、政府支出与净出口贡献，以及就业与产出的组合是否改变对生产率和 ECB 政策空间的判断。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-release-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "title": "美国公布 Q3 Productivity and Costs 修订值",
+        "topic": "劳动生产率与单位劳动力成本",
+        "why_watch": "BLS 定于 08:30 ET 发布修订值。生产率与单位劳动力成本决定工资增长对通胀和利润率的含义，也为次日 FOMC 评估供给侧改善是否持续提供最后一批官方数据。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定与 SEP 并举行记者会",
+        "topic": "政策利率、资产负债表与利率路径",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，且本次会议附 Summary of Economic Projections。需结合就业降温、通胀数据、SEP 与主席表述判断委员会对增长和价格风险的权重，避免把单月就业或加密市场急跌机械映射为确定的利率动作。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-fomc-calendar-2026",
+            "title": "FOMC Meeting Calendars and Information: 2026",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 Real Earnings。需分开观察 headline、core、住房和服务分项，并把名义工资与物价变化结合，判断就业降温是否伴随通胀缓解。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "HeyOpen 宣称 API 原生支持 x402，但尚无可核对的实际结算",
+        "evidence": "HeyOpen 官网把开发者 API 描述为连接 100 多个模型、x402 native 与 x402-ready，并提供 OpenAI-compatible endpoint 示例；候选报道也称该能力面向 agent 按请求购买模型或数据服务。官网同时仍显示 early-access waitlist，并把 agent platform 标记为 coming soon。",
+        "uncertainty": "公开材料没有说明哪些服务实际收费、接受何种资产与网络、由哪个 facilitator 验证和结算，也没有提供成功的 402 challenge、支付签名、交易记录或客户使用数据。官网展示的 100 万次日 API 调用不能证明其中存在 x402 付款；单一 API key 示例也不足以说明支付证明如何与鉴权结合。",
+        "what_would_confirm": "等待公开可测试的付费 endpoint、402 响应与支付 schema、支持资产和链、facilitator 身份、结算交易以及失败/退款流程；再观察是否有独立开发者复现真实 agent-to-service 付款，而不是仅有产品文案或候补名单。",
+        "citations": [
+          {
+            "source_id": "discovery-crypto-news",
+            "title": "OpenLedger’s HeyOpen takes x402 beyond the chatbot",
+            "url": "https://crypto.news/openledger-heyopen-x402-ai-agent-payments/",
+            "publisher": "crypto.news",
+            "published_at": "2026-12-04T19:28:00Z",
+            "retrieved_at": "2026-12-05T14:01:39Z",
+            "tier": 2
+          },
+          {
+            "source_id": "heyopen-official-site",
+            "title": "HeyOpen: Every AI Model in One Private App",
+            "url": "https://www.heyopen.ai/",
+            "publisher": "HeyOpen",
+            "published_at": null,
+            "retrieved_at": "2026-12-05T14:37:27Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304、0 个失败；采集新增 17 份文档、73 份重复文档，887 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research 或 syndica-research 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条记录为重复项，覆盖 1 个来源组。Aave 核心事件使用当前网页检索补查独立链上事件计数与 LlamaRisk dashboard，并保留候选包内 Aave Governance citation；HeyOpen 弱信号补查其官方站点；未来七天日历使用 BLS、Federal Reserve 与 Eurostat 一手来源。",
+        "Solana MEV：Jito-Solana、Agave 与 Firedancer release feeds 均返回 304，Jito governance 与配置发现结果已检查；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 证据达到核心门槛。Glamsterdam Hoodi 排期属于 Ethereum testnet 补录候选，不当作 Solana 或当前主网进展。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档，其他配置源和发现结果也未产生合格当前执行事件。Jupiter Lend v2.5 仍只有补录窗口内的单一媒体报道，缺少一手发布、合约变化、采用与风险数据；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格新进展。",
+        "Solana 网络/客户端：solana-status 在窗口内无新事故文档，Agave、Jito-Solana 与 Firedancer 均无新 release。SIMD-0512 主网激活说法和 rent step 3 仍处补录窗口且缺少新的可访问 feature-status 证据；本期没有新的主网发布、feature gate、事故或独立采用数据。",
+        "GDACS 当前 feed 共 151 个 Green、1 个 Orange、0 个 Red；117 个 current 记录全部为 Green。唯一 Orange 为 Northern South America/Panama Isthmus 长期干旱，iscurrent=false，结束于 12 月 3 日，因此没有制造新的高等级灾害警报。",
+        "覆盖维持 partial 而非 complete：Solana 三个重点领域的配置源在窗口内缺少新文档；Aave 的完整跨版本偿债、坏账、收入与 RFQ 集中度仍主要来自 LlamaRisk 自身复盘，独立链上计数只覆盖 Ethereum Core 的部分资产和不同时间窗；HeyOpen 也未公开可复现的 x402 结算。"
+      ]
+    }
+  }
+}
