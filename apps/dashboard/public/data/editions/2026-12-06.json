@@ -1,0 +1,222 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-06-daniel-default-v1",
+    "edition_date": "2026-12-06",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-05T15:00:00.000Z",
+      "end": "2026-12-06T15:00:00.000Z",
+      "catchup_start": "2026-11-29T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-06T14:36:48Z",
+    "published_at": "2026-12-06T14:39:21.567Z",
+    "run_id": "candidates-2026-12-06-3db3dd2e-0e9c-4104-87d3-c7ca848dd441",
+    "executive_summary": "今天最重要的结构性变化是 Ethereum Foundation 将 BN254 明确视为已不安全，且风险包括经典、非量子攻击。公告同时划清了影响边界：Ethereum L1、普通钱包中的 ETH 和代币不受影响；直接依赖 BN254 证明安全性的 Tornado Cash、RAILGUN、Privacy Pools，以及部分 rollup、bridge 和应用才需要迁移或重新检查 defence in depth。Tornado Cash 用户被建议在未来数周有序提款，不要恐慌抢跑，也绝不能交出 deposit note。公告没有公开攻击方法、成本、时间线或已知利用证据，因此不能把它扩写为 Ethereum 被攻破或资金已经失窃。Solana MEV、DeFi 与网络/客户端配置源均已检查，本期没有达到核心门槛的新主网发布、feature activation 或执行质量证据；Jupiter 清算集中度、Aave 新 borrow-cap 建议与霍尔木兹袭击归因仍缺少可复现或已执行的独立证据。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "bn254-security-warning",
+        "event_id": "event-a96b655f68c0508731fc70cd",
+        "topic": "crypto_security",
+        "headline": "BN254 被判定不再安全，受影响证明系统需迁移而非全链恐慌",
+        "what_happened": "Ethereum Foundation 发布安全公告，称 BN254 现在应被视为不安全，风险包括经典、非量子攻击。公告明确 Ethereum L1 不在风险范围，普通钱包里的 ETH 与代币无需采取行动；直接依赖 BN254 的 Tornado Cash 和其他 SNARK 系统才是重点。EF 建议 Tornado Cash 用户在未来数周冷静、有序地把每笔 deposit 分别提至自己控制的钱包，最好每次使用新地址，绝不能向任何人透露 deposit note，并警惕假网站和所谓恢复服务。RAILGUN、Privacy Pools 以及使用 BN254 proof 的 rollup、bridge 与应用也被要求查看各自项目指引并重新检查 defence in depth。公告没有披露攻击算法、现实成本、利用时间线或已发生攻击的证据。",
+        "why_it_matters": "BN254 是许多 EVM 零知识证明系统长期依赖的 pairing-friendly curve。若证明安全假设失效，风险集中在依赖这条曲线保证 soundness、所有权或提款有效性的应用，而不是以太坊共识或普通钱包签名本身。对不可升级或迁移成本高的隐私池、bridge 和 rollup，问题不只是一项库升级，还可能涉及暂停新存款、迁移 verifier、重新部署合约、为存量资产设计退出路径以及防范借安全事件实施的钓鱼。EF 的行动建议说明应把系统依赖和迁移准备当作现实风险管理，但在技术细节公开前不能推断攻击已经可低成本实施。",
+        "new_since_last_summary": "上一期讨论的是后量子迁移的一般性加速，同时保留 NCSC 对已部署 ML-KEM 与 ML-DSA 没有现实攻击的判断。本期新增的是一个针对 BN254 的具体、经典攻击安全警告，以及 Tornado Cash 用户应在数周内提款的明确行动建议；它与量子计算传闻不同，也没有扩展到 Ethereum L1 或普通钱包。",
+        "what_to_watch": "等待 EF 或密码学研究者公开攻击模型、复杂度、可复现证据和负责任披露范围；跟踪 Tornado Cash、RAILGUN、Privacy Pools、主要 rollup 与 bridge 是否暂停新存款、发布提款窗口、迁移 verifier 或启用替代 proof system。还要核对是否出现链上异常提款或已证实利用，并只信任项目官方界面与公告，避免把紧急迁移变成 phishing 和 note 窃取入口。",
+        "impact_label": "negative",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-06T00:00:00.000Z",
+        "last_updated_at": "2026-12-06T00:00:00.000Z",
+        "citations": [
+          {
+            "source_id": "ethereum-foundation-blog",
+            "title": "A security warning about the BN254 curve",
+            "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+            "publisher": "Ethereum Foundation Blog",
+            "published_at": "2026-12-06T00:00:00.000Z",
+            "retrieved_at": "2026-12-06T14:33:51.917Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-07",
+        "title": "Eurostat 发布欧元区 Q3 GDP、主要总量与就业",
+        "topic": "增长构成、就业与生产率",
+        "why_watch": "Regular estimate 将补充此前 flash 数据，并提供 GDP 支出构成和就业信息。重点观察内需、政府支出与净出口贡献，以及就业与产出的组合是否改变对生产率和 ECB 政策空间的判断。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-release-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "title": "美国公布 Q3 Productivity and Costs 修订值",
+        "topic": "劳动生产率与单位劳动力成本",
+        "why_watch": "BLS 定于 08:30 ET 发布修订值。生产率与单位劳动力成本决定工资增长对通胀和利润率的含义，也为次日 FOMC 评估供给侧改善是否持续提供最后一批官方数据。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定与 SEP 并举行记者会",
+        "topic": "政策利率、资产负债表与利率路径",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，本次会议附 Summary of Economic Projections。需结合就业降温、通胀数据、SEP 与主席表述判断委员会对增长和价格风险的权重，避免把单月就业或加密市场急跌机械映射为确定的利率动作。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-fomc-calendar-2026",
+            "title": "FOMC Meeting Calendars and Information: 2026",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 Real Earnings。需分开观察 headline、core、住房和服务分项，并把名义工资与物价变化结合，判断就业降温是否伴随通胀缓解。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Jupiter 占 Solana perp 清算 81% 的说法仍缺底层数据",
+        "evidence": "Crypto Briefing 报道 Solana perp DEX 在 12 月 5 日行情中清算 1.178 亿美元仓位，其中 Jupiter 占 81%；报道可追溯到 SolanaFloor 的社交媒体图表，但没有给出统计起止时间、协议清单、查询代码或交易级明细。Jupiter 官方统计页显示其 perps 产品年内成交量约 792 亿美元，DeFiLlama 显示 12 月 5 日 Solana perp 24 小时成交量约 15.3 亿美元、Jupiter 约 5.2 亿至 5.57 亿美元，但两者都没有提供能复算 1.178 亿美元清算或 81% 占比的字段。",
+        "uncertainty": "该数字仍是单一媒体与同源转载口径；成交量和 open interest 不能替代 liquidation volume，也不能证明平台出现坏账或协议故障。报道没有说明是否把 Jupiter Perps 与 YOLO 分开、是否包含借贷清算、如何处理多腿或部分平仓，因此不能把 81% 解释为 Solana 衍生品长期市场份额。",
+        "what_would_confirm": "等待 Jupiter 或各 perp venue 发布分协议清算明细，或由可复现的 Solana 交易查询给出时间窗、program IDs、事件去重、资产和美元换算方法；再核对清算手续费、JLP 盈亏、坏账和 open interest 是否真实变化。",
+        "citations": [
+          {
+            "source_id": "discovery-cryptobriefing-com",
+            "title": "Jupiter accounts for 81% of $117.8 million in Solana perp DEX liquidations",
+            "url": "https://cryptobriefing.com/jupiter-81-percent-solana-perp-liquidations/",
+            "publisher": "Crypto Briefing",
+            "published_at": "2026-12-05T15:56:00-05:00",
+            "retrieved_at": "2026-12-06T13:58:10Z",
+            "tier": 2
+          },
+          {
+            "source_id": "jupiter-stats",
+            "title": "Jupiter Onchain Statistics",
+            "url": "https://stats.jup.ag/index.action",
+            "publisher": "Jupiter",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          },
+          {
+            "source_id": "defillama-solana-perps",
+            "title": "Solana Perp DEX & Futures Volume",
+            "url": "https://defillama.com/perps/chain/solana",
+            "publisher": "DefiLlama",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "title": "Aave 建议把 Core WETH borrow cap 降到未偿借款以下，链上执行尚未确认",
+        "evidence": "LlamaRisk 在 Aave Governance 建议把 Aave V3 Core 的 WETH borrow cap 从 205 万降至 150 万；其称当前借款为 1,952,656 WETH、cap 使用率 95.3%，reserve utilization 在 12 月 4–5 日急跌后达到 99.3%。由于建议 cap 约为当前未偿借款的 0.77 倍，若执行将暂停新增 WETH 借款，直到债务降到新 cap 以下，现有仓位本身不受影响。帖子称将通过 Risk Steward 流程实施，但 LlamaRisk dashboard 的公开页面在核查时没有展示可确认该项更新的交易记录。",
+        "uncertainty": "这是风险服务商提出的参数动作，不是已执行事实；利用率、借款量和预期流动性改善主要来自 LlamaRisk 自身口径。把 cap 降到现有借款以下会限制新增杠杆，但不自动降低既有债务，也不保证供应者立即恢复提款流动性。",
+        "what_would_confirm": "等待 Risk Steward 交易哈希、链上 PoolConfigurator 事件与执行后 reserve configuration；随后核对 WETH borrow cap、outstanding borrows、利用率、withdrawal liquidity 和利率曲线是否按预期变化。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Borrow Cap Reductions on Aave V3 / 2026.12.05",
+            "url": "https://governance.aave.com/t/risk-stewards-borrow-cap-reductions-on-aave-v3-2026-12-05/26676",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-05T15:19:25.000Z",
+            "retrieved_at": "2026-12-06T14:33:53.471Z",
+            "tier": 3
+          },
+          {
+            "source_id": "llamarisk-aave-risk-parameter-updates",
+            "title": "Aave V3 Risk Parameter Updates",
+            "url": "https://dashboard.llamarisk.com/protocols/aave/risk-parameter-updates/v3",
+            "publisher": "LlamaRisk",
+            "published_at": null,
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "title": "霍尔木兹船舶受损更像导弹或无人机的判断仍属归因分析",
+        "evidence": "Le Monde 根据受损影像和海事分析人士采访，认为近期部分船舶受损更符合无人机或导弹袭击，而非水雷。UKMTO 12 月 4 日周报确认截至 12 月 2 日的一周有 5 起事件，其中 2 起在霍尔木兹海峡，并把该海峡威胁等级列为 Severe；12 月 2 日 LNG tanker 事件仅被官方描述为遭未知 projectile 击中，船员安全，损害和环境影响待评估。",
+        "uncertainty": "媒体归因没有得到官方事故调查确认，且候选报道主要重新解释此前袭击，不是覆盖窗口内新增的一起攻击。官方材料支持航运威胁持续和 projectile 事件，但不能确认每起事故是导弹、无人机还是水雷，也不能把伊朗方面或媒体的责任判断写成定论。",
+        "what_would_confirm": "等待 UKMTO、JMIC、船旗国或运营商发布残骸、弹道、雷达或损伤分析，并区分不同日期和船只；同时观察威胁等级、通行量、保险条件及是否出现新的已核实攻击。",
+        "citations": [
+          {
+            "source_id": "discovery-lemonde-fr",
+            "title": "Missiles, not mines: Why more and more ships are being attacked in the Strait of Hormuz",
+            "url": "https://www.lemonde.fr/en/international/article/2026/12/05/missiles-not-mines-why-more-and-more-ships-are-being-attacked-in-the-strait-of-hormuz_6796006_4.html",
+            "publisher": "Le Monde",
+            "published_at": "2026-12-05T16:30:00+01:00",
+            "retrieved_at": "2026-12-06T13:58:10Z",
+            "tier": 2
+          },
+          {
+            "source_id": "ukmto-weekly-overview-2026-12-04",
+            "title": "Voluntary Reporting Area Weekly Overview No. 18",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_vra_overview_u.pdf",
+            "publisher": "UK Maritime Trade Operations",
+            "published_at": "2026-12-04T00:00:00Z",
+            "retrieved_at": "2026-12-06T14:36:48Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304、0 个失败；采集新增 19 份文档、67 份重复文档，860 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research 或 syndica-research 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：2 条记录均为重复项，覆盖 2 个来源组。核心 BN254 事件完整读取 Ethereum Foundation 公告；Jupiter、Aave 与霍尔木兹弱信号分别补查 Jupiter/DeFiLlama、LlamaRisk dashboard 和 UKMTO；未来七天日历使用 BLS、Federal Reserve 与 Eurostat 一手来源。",
+        "Solana MEV：Jito-Solana、Agave 与 Firedancer release feeds 均为 304，Jito governance 与配置发现结果已检查；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 证据达到核心门槛。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档。Jupiter 清算候选仍没有底层数据或协议确认，不能复算 1.178 亿美元和 81% 占比；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行事件。",
+        "Solana 网络/客户端：solana-status 在窗口内无新事故文档，Agave、Jito-Solana 与 Firedancer 均无新 release。SIMD-0512 主网激活和 rent step 3 仍处补录窗口且缺少新的可访问 feature-status 证据；本期没有新的主网发布、feature gate、事故或独立采用数据。",
+        "GDACS feed 共 143 个 Green、1 个 Orange、0 个 Red；119 个 current 记录全部为 Green。唯一 Orange 为 Aruba、南美北部与巴拿马地峡长期干旱，iscurrent=false，结束于 12 月 4 日，因此没有制造新的高等级灾害警报。UKMTO 的霍尔木兹 Severe 评估属于持续航运安全风险，已单独核对且没有把媒体归因写成新事故。",
+        "覆盖维持 partial 而非 complete：Solana 三个重点领域的配置源在窗口内缺少新文档；BN254 公告没有公开攻击方法、成本或已知利用证据；Jupiter 清算、Aave 参数执行和霍尔木兹具体武器归因仍分别缺少可复现数据、链上交易或官方调查结论。"
+      ]
+    }
+  }
+}
