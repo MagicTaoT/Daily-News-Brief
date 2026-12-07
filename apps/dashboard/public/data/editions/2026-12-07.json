@@ -1,0 +1,188 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-07-daniel-default-v1",
+    "edition_date": "2026-12-07",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-06T15:00:00.000Z",
+      "end": "2026-12-07T15:00:00.000Z",
+      "catchup_start": "2026-11-30T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-07T14:35:00Z",
+    "published_at": "2026-12-07T14:35:20.988Z",
+    "run_id": "candidates-2026-12-07-19356d93-d9b1-4e91-a226-63bd884afb34",
+    "executive_summary": "今天最需要行动的变化是 Hegic 在 Arbitrum 上的管理员权限被用于从多个资金池转出约 188 万美元稳定币。候选报道与链上交易记录支持角色授予、强制 payout 和资金跨链换成 DAI 的路径，但 Hegic 尚未发布事故报告；私钥如何失陷、受影响合约范围、剩余权限是否已撤销、损失与补偿安排都未确认，因此本期保持 high、unverified，而不把二手归因写成定论。宏观上，Eurostat 的 Q3 regular estimate 显示欧元区 GDP 环比增长 0.4%、就业持平，增长贡献主要来自库存，净出口拖累且固定资本形成环比下降，说明总量增长仍不足以证明内需和生产率同步走强。Solana MEV、DeFi 与网络/客户端配置源均已检查，本期没有达到核心门槛的新执行、主网激活或安全事件；Aave 的 Certora 续约和 Base/Morpho 清算研究仍只是待治理或待复现的弱信号。",
+    "risk_alerts": [
+      {
+        "id": "hegic-admin-access-drain",
+        "event_id": "event-8e78126d6bd22f2c76d24275",
+        "topic": "crypto_security",
+        "headline": "Hegic 管理员权限被用于转出约 188 万美元，私钥失陷归因仍待官方确认",
+        "what_happened": "OnchainBeat 根据 Arbitrum 事件日志和交易记录称，Hegic 长期使用的管理员 EOA 在 12 月 6 日 14:28 UTC 左右把 DEFAULT_ADMIN_ROLE 授予攻击者部署的合约，随后该合约通过 OperationalTreasury 与 CoverPool 的管理函数触发 payout。14:31 UTC 的交易向攻击者地址转出约 1,577,304 USDC.e 和 300,725 USDC；报道还追踪到约 1,875,951 USDC 经 Circle CCTP 跨链至 Ethereum，并通过 Sky PSM 换成 DAI。Defimon Alerts 将事件归因为 access control/private key compromise，但截至核查时 Hegic 没有发布官方事故报告，因此私钥确实泄露、完整损失范围和协议当前状态仍不能视为已确认事实。",
+        "why_it_matters": "这不是普通期权定价偏差，而是最高权限集中在长期管理员 EOA 时的控制面风险：一旦该权限被接管，攻击者可以绕过正常业务流程，直接改变 treasury 与 cover pool 的角色并强制付款。资金迅速从可冻结的 USDC 转成 DAI，也缩短了发行方或协议拦截的窗口。对使用 Hegic 合约、为 cover/staking/hedging pools 提供资金或依赖其 treasury 偿付能力的参与者，关键风险是剩余 privileged roles 是否仍可用、是否还有未触发的提款路径，以及协议能否在恢复前证明权限已经轮换和合约状态安全。",
+        "new_since_last_summary": "上一期没有 Hegic 事件。本期新增的是覆盖窗口内的一笔可定位 Arbitrum 交易、管理员角色授予后的资金转出，以及稳定币跨链换成 DAI 的资金路径；新增证据仍没有补足 Hegic 官方确认、根因分析或补偿方案。",
+        "what_to_watch": "等待 Hegic 公布受影响合约清单、管理员密钥或签名环境的根因、角色撤销与迁移交易、暂停或恢复范围、最终损失和用户补偿安排；核对攻击者地址后续是否分拆、混币或进入中心化出口。恢复服务前应看到 admin EOA 被替换为更强的 multisig/timelock、全部 privileged roles 与 upgrade 权限复核，以及独立安全团队对 treasury、cover、hedging 和 staking pools 的状态确认。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-06T16:59:00Z",
+        "last_updated_at": "2026-12-06T16:59:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-onchainbeat-com",
+            "title": "Hegic exploit: attacker turns $1.88M into DAI on Ethereum",
+            "url": "https://onchainbeat.com/news/2026/12/hegic-exploit-attacker-turns-1-88m-into-dai-on-ethereum/",
+            "publisher": "OnchainBeat",
+            "published_at": "2026-12-06T16:59:00Z",
+            "retrieved_at": "2026-12-07T14:03:59Z",
+            "tier": 2
+          },
+          {
+            "source_id": "arbitrum-arbiscan-hegic-drain",
+            "title": "Arbitrum transaction 0xe6e46bf88ed3f03d39a8848a2af4e976840ee35d778f7488eebb238cad48bd49",
+            "url": "https://arbiscan.io/tx/0xe6e46bf88ed3f03d39a8848a2af4e976840ee35d778f7488eebb238cad48bd49",
+            "publisher": "Arbiscan",
+            "published_at": null,
+            "retrieved_at": "2026-12-07T14:35:00Z",
+            "tier": 1
+          },
+          {
+            "source_id": "tozvan-hegic-incident",
+            "title": "Hegic takes $1.9M loss in Arbitrum pool payouts, Defimon Alerts (Decurity) says",
+            "url": "https://tozvan.com/hacks/hegic-arbitrum-loss-pool-payouts",
+            "publisher": "Tozvan",
+            "published_at": "2026-12-06T16:37:00Z",
+            "retrieved_at": "2026-12-07T14:35:00Z",
+            "tier": 2
+          }
+        ],
+        "severity": "high"
+      }
+    ],
+    "must_read": [],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "欧元区 Q3 GDP 与就业：增长放缓且主要由库存贡献",
+        "direction": "mixed",
+        "explanation": "Eurostat regular estimate 显示，2026 年 Q3 欧元区 GDP 环比增长 0.4%、同比增长 1.3%，低于 Q2 的 0.7% 环比增速；就业人数环比持平、同比增长 0.4%，工时环比仅增 0.1%。支出贡献中，家庭消费和政府消费各贡献 0.1 个百分点，库存贡献 0.4 个百分点，净出口拖累 0.2 个百分点，gross fixed capital formation 环比下降 0.2%。这意味着 headline 增长仍为正，但主要由库存而非投资或外需驱动；在就业不增的同时，不能仅凭 GDP 总量推断内需、生产率或企业盈利已经全面改善。",
+        "citations": [
+          {
+            "source_id": "eurostat-q3-2026-gdp-employment-regular-estimate",
+            "title": "GDP up by 0.4% and employment stable in the euro area",
+            "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap",
+            "publisher": "Eurostat",
+            "published_at": "2026-12-07T00:00:00Z",
+            "retrieved_at": "2026-12-07T14:35:00Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-08",
+        "title": "美国公布 Q3 Productivity and Costs 修订值",
+        "topic": "劳动生产率与单位劳动力成本",
+        "why_watch": "BLS 定于 08:30 ET 发布修订值。生产率与单位劳动力成本决定工资增长对通胀、利润率和潜在产出的含义，也是 FOMC 会前最后一批供给侧官方数据之一。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-07T14:35:00Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定、SEP 并举行记者会",
+        "topic": "政策利率、风险权重与利率路径",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，本次会议附 Summary of Economic Projections。应同时观察政策决定、SEP、实施说明与主席记者会，判断委员会如何权衡就业降温、通胀、增长和金融条件，而不是把单一数据机械映射为确定动作。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-fomc-calendar-2026",
+            "title": "FOMC Meeting Calendars and Information: 2026",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-07T14:35:00Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 Real Earnings。需分开观察 headline、core、住房与服务分项，并把名义工资和物价变化合并判断实际购买力；该数据在 FOMC 决议次日发布，不能倒推为已被会议完整吸收。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-07T14:35:00Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Certora 提议以 210 万美元 GHO 续任 Aave 安全服务商，尚未进入执行事实",
+        "evidence": "Certora 在 Aave Governance 发布 ARFC，提议把安全合作续期 12 个月，期限追溯衔接至 2026 年 11 月 9 日至 2027 年 11 月 8 日，提供 4.25 FTE，覆盖 smart contract review、formal verification、前端和 offchain audit、AIP review、incident response 与 emergency guardian 席位；预算为 210 万美元，以 aLidoGHO 从 Aave Collector 线性 stream。提案方称其自 2022 年起已完成 100 多次安全审查，并为 Aave v4 core 与 Stable Vaults 做了 formal verification。",
+        "uncertainty": "这是服务商提出的 ARFC，不是已通过 snapshot、已成为 AIP 或已创建付款 stream 的链上执行。审查数量、响应表现和证明覆盖范围主要来自提案方自述；预算、追溯起始日、人员配置和 guardian 权限仍可能在治理过程中变化。",
+        "what_would_confirm": "观察论坛反馈、ARFC snapshot、AIP payload、最终付款 stream 和执行交易；同时要求可核对的审计清单、formal specifications/proofs、AIP review verdict、incident response 记录，以及与上一期 239 万美元/4.5 FTE 合同的同口径成本和范围比较。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "[ARFC] Certora Aave Security Partnership 2026–2027",
+            "url": "https://governance.aave.com/t/arfc-certora-aave-security-partnership-2026-2027/26691",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-07T12:05:49.000Z",
+            "retrieved_at": "2026-12-07T14:30:18.381Z",
+            "tier": 3
+          }
+        ]
+      },
+      {
+        "title": "Base Denim 后 Morpho 小额清算的 sequencer gas share 约升至 35%，样本与可复现性仍不足",
+        "evidence": "Flashbots Collective 的研究帖称，在一组小样本中，Base 于 11 月 5 日 Denim 升级后，Morpho 获胜清算者在 5–25 美元 gross-profit 档位支付给 gas/sequencer 的份额，从升级前约 4% 上升到升级后约 35%；竞争者 revert burn 相对获胜利润约为 97.4%，但置信区间很宽。帖子还称多数延迟清算利润来自 private in-house vault，而不是公开池的普遍 latency gap。",
+        "uncertainty": "这是单一研究者在论坛发布的经验分析，候选本身为 unverified；升级前样本小，5–25 美元档位不能外推到大额清算、全市场或长期 sequencer 收入。97.4% 估计的宽置信区间也不足以证明搜索者竞争已经稳定达到盈亏平衡，private vault 分类和数据清洗尚未由独立研究复现。",
+        "what_would_confirm": "需要公开交易集合、合约与 vault 分类、gas/revert 成本计算、Denim 前后等长窗口和统计置信区间，并由 Morpho、Base 或独立研究者复算；随后观察不同利润档位、波动状态和更长窗口中 sequencer take、失败交易烧费与清算集中度是否持续。",
+        "citations": [
+          {
+            "source_id": "flashbots-collective",
+            "title": "Base Morpho liquidations after Denim — sequencer take jumped to ~35%",
+            "url": "https://collective.flashbots.net/t/base-morpho-liquidations-after-denim-sequencer-take-jumped-to-35/6167",
+            "publisher": "Flashbots Collective",
+            "published_at": "2026-12-07T09:55:10.000Z",
+            "retrieved_at": "2026-12-07T14:30:17.614Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 10 个成功、7 个返回 304、0 个失败；采集新增 17 份文档、67 份重复文档，216 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research 或 syndica-research 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条 Hegic 记录为重复项，0 条新插入，覆盖 1 个来源组。Hegic 候选完整读取 OnchainBeat，并补查直接 Arbiscan 交易与另一安全报道；协议官方事故报告仍缺失。宏观脉搏和未来七天日历使用 Eurostat、BLS 与 Federal Reserve 一手来源。",
+        "Solana MEV：Jito-Solana、Agave 与 Firedancer release feeds 均为 304，Jito governance 和配置发现结果已检查；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 证据达到核心门槛。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地或安全事件。Jupiter 清算集中度旧候选仍缺底层可复现数据，本期不重复扩写。",
+        "Solana 网络/客户端：solana-status 在窗口内无新事故文档，Agave、Jito-Solana 与 Firedancer 均无新 release；没有新的主网发布、feature activation、事故或能改变交易落地、MEV 分配和验证者经济判断的独立数据。",
+        "GDACS feed 共 144 个 Green、1 个 Orange、0 个 Red；121 个 current 记录全部为 Green。唯一 Orange 为 Aruba、南美北部与巴拿马地峡长期干旱，iscurrent=false，结束于 12 月 5 日，因此没有制造新的高等级灾害警报。",
+        "覆盖维持 partial 而非 complete：Solana 三个重点领域的配置源在窗口内缺少新文档；Hegic 尚无协议官方确认或 post-mortem，Aave 续约仍是 ARFC，Base/Morpho 研究尚未独立复现。"
+      ]
+    }
+  }
+}
