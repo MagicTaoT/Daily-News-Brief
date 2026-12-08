@@ -1,0 +1,188 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-08-daniel-default-v1",
+    "edition_date": "2026-12-08",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-07T15:00:00.000Z",
+      "end": "2026-12-08T15:00:00.000Z",
+      "catchup_start": "2026-12-01T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-08T14:33:00Z",
+    "published_at": "2026-12-08T14:35:37.979Z",
+    "run_id": "candidates-2026-12-08-7728009d-8f15-4c4d-97c8-ccf533dd63af",
+    "executive_summary": "今天最需要行动的变化是 BNB Chain 上 MSTFinance 的 subscription flow 疑似被闪电贷利用，相关 PancakeSwap MST/USDT 池的稳定币侧流动性几乎耗尽。Blockaid 对首笔交易给出的约 260 万美元估值，与报道核算的 137 万 BSC-USD 和约 6.86 亿 MST 净流出并非同一口径；后续两笔稳定币流出是否属于同一攻击者、攻击者最终收益、根因与补偿安排都未确认，因此本期保持 high、unverified。宏观上，美国 Q3 非农商业生产率修订为年化增长 4.9%，单位劳动力成本修订为下降 2.0%，缓解了总量工资成本压力，但制造业生产率下降、单位劳动力成本上升，且劳动收入份额降至序列低点，不能把 headline 数据解读为全行业改善。Solana MEV、DeFi 与网络/客户端配置源均已检查，本期没有达到核心门槛的新执行、主网激活或安全事件；Aave 的跨版本 cap 建议和 OpenAI Agents SDK 的环境变量继承选项保留为弱信号。",
+    "risk_alerts": [
+      {
+        "id": "mstfinance-subscribe-flow-pool-drain",
+        "event_id": "event-5e5a744a20048a6a29f3162f",
+        "topic": "crypto_security",
+        "headline": "MSTFinance 疑似遭闪电贷利用，PancakeSwap 池稳定币流动性近乎耗尽",
+        "what_happened": "crypto.news 引述 Blockaid 与 The Defiant 称，12 月 7 日一笔闪电贷交易触发 MSTFinance 的 subscription flow，从 PancakeSwap MST/USDT 池移出 MST、重置储备后再对失真的池价格执行 swap。Blockaid 估计首笔交易提取约 260 万美元；报道按转账核算该笔交易的净流出约为 137 万 BSC-USD 与 6.86 亿 MST，强调两种口径不能等同于攻击者最终收益。随后两笔交易又合计流出约 18.4 万 BSC-USD，但是否由同一攻击者执行未获确认。中间快照显示池内约余 4,176 BSC-USD，较晚报道则称 12 月 8 日 01:02 UTC 时仅余约 79 BSC-USD 和 4.4 MST。两份报道都依赖 Blockaid 告警，MSTFinance 尚无公开事故报告，因此根因、完整损失和责任归属仍属待核实信息。",
+        "why_it_matters": "风险集中在协议自定义的 subscription 逻辑与 AMM 储备交互，而不是 BNB Chain 或 PancakeSwap 整体失效。即使攻击者最终收益低于 260 万美元估值，稳定币侧储备被抽空仍会直接破坏 MST 的卖出深度、价格发现与 LP 可赎回资产构成；若同类合约或升级后的 MST 仍保留相同权限路径，未撤销的调用面可能继续暴露资金。",
+        "new_since_last_summary": "上一期没有 MSTFinance 事件。本期新增的是覆盖窗口内的 Blockaid 告警、首笔交易的不同损失口径、两笔后续流出以及池储备进一步下降；新增报道仍未补足项目方确认、可复现根因、完整地址归属或赔付方案。",
+        "what_to_watch": "等待 MSTFinance 公布受影响合约、暂停或迁移范围、完整交易与地址对账、根因、修复、审计和 LP/用户补偿安排；核对相关 subscription 合约是否仍可从交易池移出 MST 或改变储备，并观察攻击地址是否继续分拆、跨链或进入可识别出口。恢复流动性前应看到旧调用面被禁用、修复代码与独立复核，而不只是重新注资。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-07T16:24:00Z",
+        "last_updated_at": "2026-12-07T16:24:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-crypto-news",
+            "title": "MSTFinance exploit leaves PancakeSwap pool with just 4,176 stablecoins",
+            "url": "https://crypto.news/mstfinance-pancakeswap-exploit/",
+            "publisher": "crypto.news",
+            "published_at": "2026-12-07T16:24:00Z",
+            "retrieved_at": "2026-12-08T14:04:49Z",
+            "tier": 2
+          },
+          {
+            "source_id": "cropty-mstfinance-blockaid-update",
+            "title": "Blockaid flags flash loan exploit at MSTFinance on BNB Chain",
+            "url": "https://www.cropty.io/wallets/news/blockaid-flags-flash-loan-exploit-at-mstfinance-on-bnb-chain",
+            "publisher": "Cropty",
+            "published_at": "2026-12-08T06:47:00Z",
+            "retrieved_at": "2026-12-08T14:32:00Z",
+            "tier": 2
+          }
+        ],
+        "severity": "high"
+      }
+    ],
+    "must_read": [],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "美国 Q3 生产率上修、单位劳动力成本下修，但制造业逆向分化",
+        "direction": "mixed",
+        "explanation": "BLS 修订数据显示，2026 年 Q3 美国非农商业部门劳动生产率按季年化增长 4.9%，为 2020 年 Q3 以来最高，较初值 3.6% 上修 1.3 个百分点；产出增长 4.9%、工时持平。单位劳动力成本按季年化下降 2.0%，较初值下降 0.7% 再下修 1.3 个百分点；同比仍增长 1.8%。但制造业生产率按季年化下降 0.5%，单位劳动力成本上升 4.1%、同比上升 5.2%。实际时薪按季年化增长 1.0%，劳动收入份额降至 52.7%，为 1947 年有记录以来最低。总量数据有利于缓解工资成本通胀压力，却同时显示生产率收益、制造业成本和劳动收入分配明显分化。",
+        "citations": [
+          {
+            "source_id": "bls-productivity-costs-2026-q3-revised",
+            "title": "Productivity and Costs, Third Quarter 2026, Revised",
+            "url": "https://www.bls.gov/news.release/prod2.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": "2026-12-08T13:30:00Z",
+            "retrieved_at": "2026-12-08T14:32:00Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定、SEP 并举行记者会",
+        "topic": "政策利率、经济预测与风险权重",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，9 日 14:00 ET 公布决定，14:30 ET 举行记者会，本次会议附 Summary of Economic Projections。应同时观察政策决定、SEP、实施说明与记者会如何权衡就业降温、通胀、生产率和金融条件，而不是把单一数据机械映射为确定动作。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-december-2026-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-08T14:32:00Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 Real Earnings。需分开观察 headline、core、住房与服务分项，并把名义工资和物价变化合并判断实际购买力；该数据在 FOMC 决议次日发布，不能倒推为已被会议完整吸收。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-08T14:32:00Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。需观察最终需求商品、服务与贸易服务分项，判断生产端价格压力是否与 CPI、单位劳动力成本和企业利润率信号一致；单月 PPI 不应直接等同于消费者通胀路径。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-08T14:32:00Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave V3/V4 cap 调整同时收紧稳定币与扩大蓝筹资产容量，尚未证明已执行",
+        "evidence": "LlamaRisk 在 12 月 8 日分别建议调整 Aave V3 与 V4 caps。V3 建议把 Core 的 USDC borrow cap 从 35 亿降至 29 亿、USDT 从 27 亿降至 21 亿、USDe supply cap 从 9 亿降至 7.5 亿，并下调 Avalanche、BNB 与 Plasma 的部分 supply caps；同时把 Base 的 WETH borrow cap 从 90,000 提至 95,000。V4 建议把 Ethereum Core Hub Main Spoke 的 WBTC add cap 从 1,800 提至 3,600，并提高 Prime Hub Bluechip Spoke 的 WETH 与 wstETH add caps。提案方给出的理由包括利用率、头部仓位集中度与健康因子分布。",
+        "uncertainty": "候选只确认治理论坛建议，未提供已执行 payload、链上交易或执行后 reserve/config 读取。V3 Base 的 WETH top-20 借款人健康因子与 V4 仓位集中度来自 LlamaRisk 自身分析；同一风险服务商控制的两份帖子不构成独立验证，也不能把建议值写成当前有效参数。",
+        "what_would_confirm": "核对 Risk Council 或治理 payload、目标链交易哈希、执行区块与执行后的 cap/config 读取；随后观察利用率、借款集中度、LST/LRT 对 ETH 偏离、稳定币赎回压力和新容量是否改变清算风险，而不是只看名义上限。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.08",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-08/26696",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-08T11:00:55.000Z",
+            "retrieved_at": "2026-12-08T14:31:00.943Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Add Cap Increases on Aave V4 / 2026.12.08",
+            "url": "https://governance.aave.com/t/risk-stewards-add-cap-increases-on-aave-v4-2026-12-08/26697",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-08T11:03:12.000Z",
+            "retrieved_at": "2026-12-08T14:31:00.943Z",
+            "tier": 3
+          }
+        ]
+      },
+      {
+        "title": "OpenAI Agents SDK alpha.5 增加可选的完整环境变量继承，便利性同时扩大凭证暴露面",
+        "evidence": "OpenAI Agents SDK v1.0.0-alpha.5 允许 Sandbox commands 与 command hooks 在创建或恢复 session 时通过 inherit_env=\"all\" 读取 executor 环境变量，例如 DOCKER_HOST；默认值仍为 \"core\"，继续限制继承范围。官方 release 明确警告，只有在模型执行的命令可以读取 executor tool credentials 时才应使用 \"all\"，并称 SDK 会排除保留的 SDK 与 runtime variables。版本还加入 typed output、native subagent roles、guardrails、RunHooks、主动 steering 与恢复 pending local tool approval 等能力。",
+        "uncertainty": "这是 pre-release，尚无证据表明金融或链上执行系统已经广泛部署，也没有候选内的真实凭证泄露事件。排除保留变量不等于业务自定义密钥、钱包权限或第三方 tool credentials 自动安全；实际风险取决于 executor 环境、命令允许范围、日志与审批边界。",
+        "what_would_confirm": "等待稳定版文档与迁移指南、明确的环境变量 allowlist/denylist 行为、secret-redaction 和审计测试；对金融或链上 agent，需要看到最小权限 executor、隔离的钱包与 API credentials、命令审批和凭证不可读的可重复验证，再评估是否适合生产。",
+        "citations": [
+          {
+            "source_id": "openai-agents-python-releases",
+            "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+            "publisher": "OpenAI Agents SDK Releases",
+            "published_at": "2026-12-07T19:05:24.000Z",
+            "retrieved_at": "2026-12-08T14:31:00.709Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304、0 个失败；采集新增 27 份文档、68 份重复文档，872 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research 或 syndica-research 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条 MSTFinance 记录为重复项，0 条新插入，覆盖 1 个来源组。核心风险保留候选包内 crypto.news citation，并补查 Cropty 的较晚池余额报道；两者仍共同依赖 Blockaid，MSTFinance 官方事故报告、完整链上对账与根因缺失。宏观脉搏和未来七天日历使用 BLS 与 Federal Reserve 一手来源。",
+        "Solana MEV：Jito-Solana、Agave 与 Firedancer release feeds 均为 304，Jito governance 与配置发现结果已检查；没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 证据达到核心门槛。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地或安全事件。Jupiter 清算集中度旧候选仍缺底层可复现数据，本期不重复扩写。",
+        "Solana 网络/客户端：solana-status 在窗口内无新事故文档，Agave、Jito-Solana 与 Firedancer 均无新 release；没有新的主网发布、feature activation、事故或能改变交易落地、MEV 分配和验证者经济判断的独立数据。",
+        "GDACS feed 共 151 个 Green、1 个 Orange、0 个 Red；135 个 current 记录全部为 Green。唯一 Orange 为 Northern South America, Panama Isthmus 长期干旱，iscurrent=false，结束于 12 月 6 日，因此没有制造新的高等级灾害警报。",
+        "覆盖维持 partial 而非 complete：Solana 三个重点领域的配置源在窗口内缺少新文档；MSTFinance 尚无协议官方确认或 post-mortem，Aave cap 建议尚未以链上执行确认，Agents SDK 仍为 pre-release。"
+      ]
+    }
+  }
+}
