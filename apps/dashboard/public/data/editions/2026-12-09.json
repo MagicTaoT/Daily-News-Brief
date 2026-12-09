@@ -1,0 +1,225 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-09-daniel-default-v1",
+    "edition_date": "2026-12-09",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-08T15:00:00.000Z",
+      "end": "2026-12-09T15:00:00.000Z",
+      "catchup_start": "2026-12-02T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-09T14:34:40Z",
+    "published_at": "2026-12-09T14:38:18.254Z",
+    "run_id": "candidates-2026-12-09-c17381dd-6d1a-43c8-a5bc-0d0865e9041c",
+    "executive_summary": "今天最重要的结构性变化来自 SEC：一份仍处于征求意见阶段的提案试图把传统证券、代币化证券与非证券加密资产纳入同一券商实体的资本、托管、隔离和报告框架，并对符合 GENIUS Act 的支付稳定币提出 2% haircut、对不符合者提出 100% haircut。它可能降低合规券商进入链上资产服务的制度摩擦，但不是生效规则，非证券加密资产也不因此获得 SIPA 保护。Solana 方面，Agave v4.5.0 稳定版与 Firedancer v26.11.3 Mainnet-ready 版同步更新 feature-set 多签密钥，Agave 还加入拒绝远超本地 root slot 的 shred 防护；这代表客户端准备度和防御边界前移，不代表验证者已普遍升级或任何 feature 已完成主网激活。补录的 Ethereum Foundation PQAI 更新把 post-quantum/post-AI 提升为全组织最高优先级，并提出 Hegotá 在 2027 年第一季度上主网的目标；当前没有量子计算机能攻破 Ethereum，执行层目标、共识层方案、钱包迁移和 devnet 结果仍需逐项验证。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "solana-client-v45-feature-key-readiness",
+        "event_id": "event-baaca02876f3894f9aaf5447",
+        "topic": "market_structure",
+        "headline": "Agave v4.5.0 与 Firedancer v26.11.3 同步推进 Solana 特性激活准备",
+        "what_happened": "Anza 将 Agave v4.5.0 标为推荐一般采用、Testnet 与 Devnet 使用的稳定版。相对 rc.1，版本加入 turbine 防护，拒绝时间上领先本地 root slot 超过约 100 分钟的 shreds，并更新 feature-set 的多签密钥。Firedancer v26.11.3 同日标为 Mainnet ready，同样更新 Solana feature keys 以支持多签激活；Jito-Solana 随后发布 v4.5.0-jito 标签，但 release 页面没有提供额外变更说明。这里确认的是软件发布与兼容性准备，不是验证者部署比例、feature activation 或全网行为已经改变。",
+        "why_it_matters": "Agave 的 shred 时间边界可减少明显超前数据进入处理路径的机会，而多客户端同步 feature keys 有助于后续特性激活时避免实现间配置不一致。对 DeFi 与 MEV 而言，真正重要的是这些版本是否被有质押权重的验证者采用，以及激活后是否改变交易落地、分叉处理、排序或延迟；单凭 release 标签不能推出执行质量或验证者收入已经改善。",
+        "new_since_last_summary": "上一期没有新的 Solana 主网客户端发布。本期新增 Agave v4.5.0 稳定版、Firedancer v26.11.3 Mainnet-ready 版和 Jito-Solana v4.5.0-jito 标签，其中可核实的新行为是 Agave 的超前 shred 拒绝规则与 Agave/Firedancer 的 feature key 更新。",
+        "what_to_watch": "观察主网验证者版本分布及质押权重、Anza/Jito/Firedancer 是否发布兼容性或回滚说明、相关 feature gate 的正式激活公告与链上状态，以及升级后 shred 丢弃、slot 落地、分叉率和延迟指标。若没有部署和激活证据，不应把 Mainnet ready 或 stable 等同于网络层完成升级。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-08T21:55:58Z",
+        "last_updated_at": "2026-12-08T21:55:58Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Release v4.5.0",
+            "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0",
+            "publisher": "Anza",
+            "published_at": "2026-12-08T21:55:58Z",
+            "retrieved_at": "2026-12-09T14:05:30Z",
+            "tier": 1
+          },
+          {
+            "source_id": "discovery-github-com",
+            "title": "Firedancer Mainnet Release v26.11.3",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3",
+            "publisher": "Anza",
+            "published_at": "2026-12-08T20:18:33Z",
+            "retrieved_at": "2026-12-09T14:05:30Z",
+            "tier": 1
+          },
+          {
+            "source_id": "jito-solana-releases",
+            "title": "v4.5.0-jito",
+            "url": "https://github.com/jito-foundation/jito-solana/releases/tag/v4.5.0-jito",
+            "publisher": "Jito-Solana Releases",
+            "published_at": "2026-12-08T23:53:04.000Z",
+            "retrieved_at": "2026-12-09T14:31:51.632Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "sec-broker-dealer-crypto-financial-responsibility-proposal",
+        "event_id": "event-1199468dba907070a544589e",
+        "topic": "regulation",
+        "headline": "SEC 提议为券商托管非证券加密资产建立资本与客户保护框架",
+        "what_happened": "SEC 于 12 月 8 日提出修改券商净资本、客户保护、账簿记录、报告、通知与资产盘点规则，并新增 Rule 15c3-6，允许符合条件的券商在同一注册实体内承载传统证券、代币化证券与非证券加密资产。提案拟对符合 GENIUS Act 的支付稳定币采用 2% proprietary-position haircut，对不符合者采用 100% haircut；符合客观流动性测试的部分非证券加密资产可适用现有 readily marketable spot commodity 的 20% haircut。非证券加密资产不受 SIPA 保护，提案改以 possession and control、单独储备和 UCC Article 8 安排提供保护。意见期为 Federal Register 刊登后 60 天；这不是已生效规则。",
+        "why_it_matters": "这把合规券商进入加密托管和交易支持的主要障碍，从是否可以做进一步转向资本占用、资产隔离和操作合规如何做。2% 与 100% 的稳定币 haircut 分叉会强烈影响券商愿意持有和用于结算的稳定币集合，而同一实体承载传统与链上资产可减少客户和流动性在不同牌照实体间切割；反面是非证券加密资产仍没有 SIPA 兜底，链上控制、破产隔离和私钥操作风险不会因规则提案自动消失。",
+        "new_since_last_summary": "上一期没有这项 SEC 提案。本期新增官方 proposed rule、Rule 15c3-6 的客户保护路径、稳定币 2%/100% haircut 分层、部分非证券加密资产的 20% 流动性测试，以及 60 天意见期。候选由窗口内二级报道进入，提案本身已用 SEC 原文核对，但按候选规则保留 unverified 标签。",
+        "what_to_watch": "等待 Federal Register 刊登与意见截止日，重点核对最终的 readily marketable 测试、稳定币资格、私钥与第三方托管控制要求、链上转账失败或分叉时的记录义务、客户资产破产隔离，以及 SEC 是否在最终文本中调整 2%、20% 或 100% haircut。还需观察 GENIUS Act 实施规则与 2027 年 1 月 18 日法定生效节点如何衔接。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-08T16:18:00Z",
+        "last_updated_at": "2026-12-08T16:18:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+            "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+            "publisher": "The Block",
+            "published_at": "2026-12-08T16:18:00Z",
+            "retrieved_at": "2026-12-09T14:05:30Z",
+            "tier": 2
+          },
+          {
+            "source_id": "sec-press",
+            "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+            "publisher": "U.S. SEC Press Releases",
+            "published_at": "2026-12-08T14:06:33.000Z",
+            "retrieved_at": "2026-12-09T14:31:53.778Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [
+      {
+        "id": "ethereum-pqai-cryptographic-war-mode",
+        "event_id": "event-ca037e9359e0f5f04f660298",
+        "topic": "crypto_security",
+        "headline": "Ethereum Foundation 将 PQAI 提升为全组织最高优先级",
+        "what_happened": "Ethereum Foundation 宣布在 Ethereum 主网达到 post-quantum/post-AI 安全前进入“cryptographic war mode”，把 PQAI 从 Protocol cluster 的重点提升为全组织最高优先级，即使需要推迟其他 roadmap。EF 支持以 2027 年第一季度把 Hegotá 发布到主网作为执行层目标，并称共识层同季度的 PQAI 路径仍在探索、完整提案将提交 All Core Devs；leanSPHINCS 与 leanXMSS 参数预计近期冻结，hegota-devnet-0、Daisugi 和 pq-devnet-1 已分别测试执行层、用户交易与基于 XMSS/leanVM 的验证者签名路径。这些都是目标、原型与 devnet 进展，不是主网已完成升级。",
+        "why_it_matters": "组织资源与时间表突然前移，意味着钱包、multisig、staking pool、rollup、客户端和硬件运营者需要更早为签名、密钥轮换、聚合证明与更大数据开销做准备。快速压缩路线图也会增加实现、互操作和治理协调风险；目前没有量子计算机能攻破 Ethereum，风险在于迁移窗口与协议复杂度，而不是已发生的链上密钥失窃。",
+        "new_since_last_summary": "12 月 6 日晨报只覆盖了 BN254 应按不安全处理及相关应用迁移风险。本次新增的是 EF 全组织资源重排、Hegotá 2027 年第一季度执行层主网目标、共识层同季度方案探索、签名参数冻结和三类 devnet 进展；它把单一曲线告警升级为协议级迁移计划。",
+        "what_to_watch": "等待 All Core Devs 的共识层完整提案、Hegotá scope 与正式 fork schedule、leanSPHINCS/leanXMSS 参数冻结记录、跨客户端 devnet 互操作和性能数据、wallet 与 ERC-4337 smart account 迁移工具，以及对 validator、rollup、bridge 和硬件门槛的审计。任何主网日期都应以治理与客户端发布证据为准。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-08T00:00:00.000Z",
+        "last_updated_at": "2026-12-08T00:00:00.000Z",
+        "citations": [
+          {
+            "source_id": "ethereum-foundation-blog",
+            "title": "PQAI #2: Cryptographic War Mode",
+            "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+            "publisher": "Ethereum Foundation Blog",
+            "published_at": "2026-12-08T00:00:00.000Z",
+            "retrieved_at": "2026-12-09T14:31:52.580Z",
+            "tier": 1
+          },
+          {
+            "source_id": "ethereum-roadmap-security",
+            "title": "A more secure Ethereum",
+            "url": "https://ethereum.org/roadmap/security/",
+            "publisher": "ethereum.org",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T14:34:40Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-08",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-09",
+        "title": "FOMC 公布利率决定、SEP 并举行记者会",
+        "topic": "政策利率、经济预测与金融条件",
+        "why_watch": "FOMC 于 12 月 8–9 日开会，9 日 14:00 ET 公布决定、14:30 ET 举行记者会，并发布 Summary of Economic Projections。需同时观察政策决定、点阵图、通胀与失业预测、实施说明和记者会对金融条件的判断；本期生成时结果尚未发布，不能把市场预期写成事实。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-december-2026-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T14:34:40Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "美国公布 11 月 CPI 与 Real Earnings",
+        "topic": "通胀、实际工资与消费能力",
+        "why_watch": "BLS 定于 08:30 ET 同时发布 CPI 和 Real Earnings。需分开看 headline、core、住房和服务分项，再把名义工资与物价变化合并判断实际购买力；数据在 FOMC 决议次日发布，不能倒推为已被本次会议完整吸收。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T14:34:40Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。需观察最终需求商品、服务与贸易服务分项，判断生产端价格压力是否与 CPI、单位劳动力成本和企业利润率信号一致；单月 PPI 不应直接等同于消费者通胀路径。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T14:34:40Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "OpenAI Agents SDK alpha.6 取消默认 turn 上限，工具循环需要显式成本边界",
+        "evidence": "OpenAI Agents SDK v1.0.0-alpha.6 将 v1 runner 的默认 max_turns 从 alpha.5 的 10 改为 None；官方 release 明确警告，tool 或 handoff loop 可持续运行并累积成本，处理不可信 prompt 时应显式设置有限上限。版本同时让 Guardian 审查每次通过 MCP 发现的 tool call，并提示 ModelRequest 序列化现在可能包含 tool schema、settings 与 cache key 等敏感数据。",
+        "uncertainty": "这是 pre-release，候选中没有金融或链上 agent 因无限循环产生损失的生产事故，也没有证据证明所有部署会沿用默认值。实际风险取决于 runner 配置、工具权限、预算控制、日志字段和重试策略；Guardian 增加审核本身还会增加 model request。",
+        "what_would_confirm": "等待稳定版行为与迁移指南，并在金融或链上执行环境中验证有限 max_turns、总预算、tool-call 幂等性、失败后不重复执行、敏感日志最小化和独立钱包限额。只有在可复现压力测试与生产遥测出现后，才能判断默认值变化的真实成本与安全影响。",
+        "citations": [
+          {
+            "source_id": "openai-agents-python-releases",
+            "title": "OpenAI Agents SDK v1.0.0-alpha.6",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+            "publisher": "OpenAI Agents SDK Releases",
+            "published_at": "2026-12-09T05:58:13.000Z",
+            "retrieved_at": "2026-12-09T14:31:54.009Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 15 个成功、2 个返回 304、0 个失败；采集新增 33 份文档、69 份重复文档，893 份因时间窗口被过滤。候选包注明配置采集窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research 或 syndica-research 的文档；Agave 与 Firedancer 新版本由当天 ChatGPT Discovery 补入，没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：5 条记录均为重复项、0 条新插入，覆盖 3 个来源。核心故事保留对应候选包 citation；SEC 提案另以 SEC press release 与 proposed rule 原文核对，PQAI 另以 ethereum.org 安全路线说明核对当前量子威胁状态。",
+        "Solana MEV：Jito-Solana feed 产生 v4.5.0-jito 与 v5.0.0-alpha.2-jito 两个新标签，但稳定标签没有附加变更说明，alpha 版本也未证明主网采用；Jito governance 与数据参考已检查，没有新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、execution quality、validator revenue 或 adoption 数据达到核心门槛。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地或安全事件。Aave 的 cap 与利率曲线内容属于其他链的提议或待执行更新，本期不拿来填补 Solana 空白。",
+        "Solana 网络/客户端：Agave v4.5.0 稳定版与 Firedancer v26.11.3 Mainnet-ready 版进入核心，Jito-Solana v4.5.0-jito 作为兼容性旁证；仍缺验证者版本分布、质押权重、feature gate 链上激活、升级后 slot/shred 指标与独立执行质量数据，因此没有把软件发布写成全网升级。",
+        "全球宏观官方日历已检查 Federal Reserve、BLS 与 Eurostat；本期生成时 FOMC 结果尚未发布，没有新增宏观数据进入 market_macro_pulse。未来七天保留 FOMC、美国 CPI/Real Earnings 与 PPI；Eurostat 同期日历没有达到本期门槛的新增高影响事件。",
+        "GDACS feed 共 174 个 Green、1 个 Orange、0 个 Red；139 个 current 记录全部为 Green。唯一 Orange 是 Northern South America, Panama Isthmus 长期干旱，iscurrent=false，结束于 12 月 7 日；BERTRAND-27、KAANI-26 及新洪水记录均未达到 Orange/Red，因此没有制造新的高等级灾害警报。",
+        "覆盖维持 partial 而非 complete：Solana MEV 与 DeFi 没有新的可验证执行或采用数据，客户端发布也缺主网部署和激活证据；SEC 提案仍处于征求意见阶段，PQAI 的执行层与共识层时间表仍是目标和探索，Agents SDK 仍为 pre-release。"
+      ]
+    }
+  }
+}
