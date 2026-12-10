@@ -1,0 +1,242 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-10-daniel-default-v1",
+    "edition_date": "2026-12-10",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-09T15:00:00.000Z",
+      "end": "2026-12-10T15:00:00.000Z",
+      "catchup_start": "2026-12-03T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-10T14:30:31Z",
+    "published_at": "2026-12-10T14:33:16.592Z",
+    "run_id": "candidates-2026-12-10-275540bf-65c6-4ca9-b403-6ca26ba6ceec",
+    "executive_summary": "今天最重要的结构性变化来自美元流动性与 agentic commerce 两端。FOMC 以 12 比 0 将联邦基金利率目标区间上调 25 个基点至 4%—4.25%，同时把 2027 年末适当政策利率中位数从 9 月的 4.1%上调至 4.6%；这意味着强增长与高通胀背景下，美元融资条件可能在更长时间内偏紧。次日 CPI headline 因汽油价格下跌而环比下降 0.1%，但核心 CPI 仍上涨 0.2%，不能把单月 headline 回落直接解读为全面通胀消退。AWS 则把 AgentCore payments 的商户结账能力正式推向 GA，以托管批准、签名 mandate、凭证隔离和幂等键约束 agent 支付；它把 agent 从推荐推进到交易执行，但真人授权、欺诈、退款与跨支付商失败处理仍缺独立生产证据。Solana 方面没有达到核心门槛的新 MEV、DeFi 或网络执行事件；Jito-Solana v4.5.0-jito 的 bundle 与 BAM 修复只作为弱信号保留，不能据此推断主网采用、执行质量或验证者收入已经变化。",
+    "risk_alerts": [],
+    "must_read": [],
+    "catch_up": [
+      {
+        "id": "fomc-december-2026-tightening",
+        "event_id": "event-25782a836192b4221d596eed",
+        "topic": "macro",
+        "headline": "FOMC 加息 25 个基点，并把 2027 年政策利率路径明显上移",
+        "what_happened": "FOMC 于 12 月 9 日以 12 比 0 通过决定，将联邦基金利率目标区间上调 25 个基点至 4%—4.25%，继续维持充裕准备金框架。声明称经济活动强劲、国内支出有韧性、生产率与资本投资强劲，同时通胀仍高。12 月 SEP 显示，2026 年末政策利率中位数为 4.1%，2027 年末中位数为 4.6%，后者较 9 月预测的 4.1%上调 50 个基点；2026 年实际 GDP 增速中位数从 2.3%上调至 2.9%。这些是参与者在各自适当政策假设下的预测，不是委员会承诺的利率路径。",
+        "why_it_matters": "加息与更高的 2027 年利率中位数共同指向更持久的美元融资约束，会影响杠杆、稳定币资金成本、风险资产贴现率和 DeFi 借贷需求。更强增长预测与更高政策路径并存，也说明委员会当前更担心需求韧性延长通胀，而不是仅靠衰退风险来解释政策；但点阵图不是自动执行规则，单次预测不能替代后续数据。",
+        "new_since_last_summary": "上一期只把 12 月 FOMC 决议、SEP 和记者会列为待公布日历事件。本次新增正式的 25 个基点加息、一致表决、4%—4.25%目标区间，以及 2027 年末政策利率中位数较 9 月上调 50 个基点和 2026 年增长预测上修。",
+        "what_to_watch": "观察 12 月 10 日 CPI 后官员是否调整对紧缩持续时间的表述、2027 年实际加息与 SEP 中位路径的偏差、SOFR 与回购市场是否出现压力、美元融资与稳定币供给成本的传导，以及后续 PCE、就业和金融条件是否支持 4.6%的 2027 年末中位数。",
+        "impact_label": "negative",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-09T14:00:00-05:00",
+        "last_updated_at": "2026-12-09T14:00:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-federalreserve-gov",
+            "title": "Federal Reserve issues FOMC statement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "publisher": "Federal Reserve",
+            "published_at": "2026-12-09T14:00:00-05:00",
+            "retrieved_at": "2026-12-10T14:01:26Z",
+            "tier": 1
+          },
+          {
+            "source_id": "federal-reserve-december-2026-sep",
+            "title": "December 9, 2026: FOMC Projections materials, accessible version",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": "2026-12-09T19:00:00Z",
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-09",
+        "catchup_reason": "previously_missed"
+      },
+      {
+        "id": "aws-agentcore-payments-agentic-commerce-ga",
+        "event_id": "event-b8232e2440d7cf2db5dd6a01",
+        "topic": "ai_finance_crypto",
+        "headline": "AWS AgentCore payments 将 agentic checkout 推向 GA",
+        "what_happened": "AWS 宣布 Amazon Bedrock AgentCore payments 的商户 agentic commerce 能力正式可用，以统一 API 接入 Stripe、PayPal 和 Amazon Pay。agent 可从商户目录创建 payment intent，但买家在 AgentCore 托管组件中批准；签名 mandate 绑定商户、金额、intent 和购物车哈希，支付商凭证留在 AgentCore Identity，卡片或钱包信息不经过模型。预批准的延后购买在上线时只支持 Stripe，AWS 也明确说明这些防护不能证明实际由真人点击批准。",
+        "why_it_matters": "这把通用 agent 从发现与推荐推进到可审计的交易执行，并把金额、购物车、授权和凭证边界放在确定性后端而不是 prompt 中。若机制按文档工作，商户可以保留现有 merchant-of-record 与支付商关系，同时减少每家支付商的定制集成；但支付争议、欺诈、退款、账户接管、跨服务故障和预授权滥用仍是模型之外的金融运营风险。",
+        "new_since_last_summary": "上一期没有覆盖 AgentCore payments。本次新增传统商户结账 GA、Stripe/PayPal/Amazon Pay 统一接入、托管批准与签名 mandate、并发 capture 条件写入和支付商幂等键，以及仅 Stripe 支持上线期预批准延后购买的边界。",
+        "what_to_watch": "等待独立生产案例与故障复盘，重点验证批准链接隔离、mandate 重放防护、退款与 chargeback、支付商超时后的幂等性、账户接管场景、跨币种与跨地区限制，以及 LangChain middleware 是否保持同样的权限分离。还应观察 AWS 是否发布第三方安全评估和 PayPal/Amazon Pay 的预批准支持。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-09T09:59:42-08:00",
+        "last_updated_at": "2026-12-09T09:59:42-08:00",
+        "citations": [
+          {
+            "source_id": "discovery-aws-amazon-com",
+            "title": "Enable safe agentic payments through your agent with AgentCore payments",
+            "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+            "publisher": "Amazon Web Services",
+            "published_at": "2026-12-09T09:59:42-08:00",
+            "retrieved_at": "2026-12-10T14:01:26Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-09",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "美国货币政策与 2027 年利率路径",
+        "direction": "tightening",
+        "explanation": "FOMC 将目标区间上调至 4%—4.25%，12 月 SEP 又把 2027 年末适当政策利率中位数从 9 月的 4.1%上调至 4.6%。这表明参与者在更强增长与高通胀并存的基线下预计需要更持久的限制性政策；SEP 是条件预测而非承诺，仍取决于后续通胀、就业和金融条件。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-fomc-statement-2026-12-09",
+            "title": "Federal Reserve issues FOMC statement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": "2026-12-09T19:00:00Z",
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          },
+          {
+            "source_id": "federal-reserve-december-2026-sep",
+            "title": "December 9, 2026: FOMC Projections materials, accessible version",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": "2026-12-09T19:00:00Z",
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "name": "美国 11 月消费者通胀",
+        "direction": "mixed",
+        "explanation": "CPI-U 11 月经季调环比下降 0.1%，但主要由能源环比下降 4.6%、汽油下降 8.6%推动；headline 同比仍为 3.7%。剔除食品与能源后，核心 CPI 环比上涨 0.2%、同比上涨 2.9%，住房环比上涨 0.4%。因此 headline 明显回落与核心服务黏性同时存在，不能把能源驱动的单月负增长视为全面通胀消退。",
+        "citations": [
+          {
+            "source_id": "bls-cpi-november-2026",
+            "title": "Consumer Price Index – November 2026",
+            "url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": "2026-12-10T13:30:00Z",
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。需分别观察最终需求商品、服务和贸易服务，判断 10 月同比高位是否延续，以及生产端压力是否与 CPI 的能源回落和核心黏性一致；单月 PPI 不等于消费者通胀路径。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定并举行记者会",
+        "topic": "欧元区利率、通胀与金融条件",
+        "why_watch": "ECB Governing Council 将在 12 月 16–17 日召开货币政策会议，并于 17 日举行记者会。需观察政策利率、通胀判断、增长风险和流动性措辞，尤其是与美联储重新加息之间的政策分化；会议日程本身不预示决定方向。",
+        "citations": [
+          {
+            "source_id": "ecb-governing-council-calendar",
+            "title": "Meetings of the Governing Council and the General Council",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Eurostat 公布 11 月 HICP 与三季度劳动力成本",
+        "topic": "欧元区通胀、工资与 ECB 反应函数",
+        "why_watch": "Eurostat 日历列出 11 月 HICP 与三季度 Labour Cost Index。两者共同影响对服务通胀和工资压力的判断，且与 ECB 决议同日；应区分已实现数据与 ECB 当日预测，不把单一 headline 指标直接映射为利率决定。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/en/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Jito-Solana v4.5.0-jito 修复 bundle 保留与 BAM 会话边界，但缺主网采用证据",
+        "evidence": "Jito-Solana v4.5.0-jito 合入 Agave v4.5.0，并列出原子 bundle 内 nonce authority 轮换、同槽 bank 替换时保留排队 bundle、tip upkeep、BAM session 关闭与指标等修复。变更直接涉及 bundle 落地和 BAM 连接生命周期，说明客户端在收紧交易包执行边界。",
+        "uncertainty": "release 页面只能证明软件变更，不能证明有质押权重的验证者已部署，也没有升级前后 bundle 成功率、延迟、tip、重试或验证者收入数据。该标签此前已被上一期作为兼容性旁证，本期新增的是更具体的变更说明，不构成新的网络级事件。",
+        "what_would_confirm": "等待主网验证者版本与质押权重分布、Jito block engine/BAM 兼容性公告、升级前后 bundle 落地和失败分类、同槽 bank replacement 的可复现测试，以及相关 feature gate 或回滚记录。",
+        "citations": [
+          {
+            "source_id": "jito-solana-release-live",
+            "title": "Mainnet - v4.5.0-jito",
+            "url": "https://github.com/jito-foundation/jito-solana/releases/tag/v4.5.0-jito",
+            "publisher": "Jito Foundation",
+            "published_at": "2026-12-09T18:37:25Z",
+            "retrieved_at": "2026-12-10T14:30:31Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "title": "Aave V3/V4 新一批风险参数仍处于建议与待执行阶段",
+        "evidence": "LlamaRisk 12 月 10 日建议将 Aave V3 Core 的 cbBTC supply cap 从 34,000 降至 30,000、Base 的 cbBTC borrow cap 从 150 提至 250；另建议调整 Aave V4 Ethereum USDC 利率曲线与 add caps，并调整 Avalanche WAVAX add caps。论坛均写明将通过 Risk Steward 流程实施，而不是已经执行。",
+        "uncertainty": "候选只有风险服务商与治理论坛单一来源，缺少已执行交易、链上配置读取和实施后利用率。参数方向也并非单向风险收缩：部分 cap 上调增加容量，部分 cap 下调或利率曲线调整收紧风险，因此不能概括为协议整体去杠杆或扩张。",
+        "what_would_confirm": "等待 Risk Steward 执行交易、LlamaRisk dashboard 状态、各市场链上参数读取、执行后利用率和健康因子分布，并核对是否出现因 cap 或 IRM 变化导致的流动性、借款成本或清算行为变化。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.10",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-10/26719",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-10T12:41:03.000Z",
+            "retrieved_at": "2026-12-10T14:27:42.019Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.12.10",
+            "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v4-2026-12-10/26718",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-10T12:39:23.000Z",
+            "retrieved_at": "2026-12-10T14:27:42.019Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 14 个成功、3 个返回 304、0 个失败；采集新增 12 份文档、92 份重复文档，898 份因时间窗口被过滤。候选包注明配置采集窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：3 条记录均为重复项、0 条新插入，覆盖 Jito-Solana、AWS AgentCore payments 与 FOMC 三个来源。核心补录保留候选包 citation；FOMC 另以官方 SEP、CPI 另以 BLS 当日发布、未来日历以 BLS、ECB 与 Eurostat 官方页面核对。",
+        "Solana MEV：Jito-Solana v4.5.0-jito 的 release 页面新增可读的 nonce authority、同槽 bank replacement、tip upkeep 与 BAM session 修复说明，但缺验证者版本分布、质押权重、升级前后 bundle/tip、private orderflow、sandwich/backrunning、执行质量与 validator revenue 数据，因此只作为弱信号，不重复制造核心故事。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地或安全事件。Aave 的 V3/V4 参数内容属于其他链的建议与待执行更新，合并为弱信号，不拿来填补 Solana 空白。",
+        "Solana 网络/客户端：solana-status、Agave 与 Firedancer feeds 在窗口内没有新文档；前一期已覆盖 Agave v4.5.0、Firedancer v26.11.3 与 Jito-Solana v4.5.0-jito 的客户端准备度。本期仍缺主网部署、feature activation、slot/shred 指标与独立执行质量证据，因此不重复收录。",
+        "全球宏观补查覆盖 Federal Reserve 12 月声明与 SEP、BLS 11 月 CPI，以及未来七天 BLS、ECB 和 Eurostat 官方日历。FOMC 与 AgentCore payments 因候选包标为 previously_missed 进入 catch_up；BLS CPI 作为当日官方数据进入 market_macro_pulse，不根据短期资产价格反推原因。",
+        "GDACS feed 共 149 个 Green、4 个 Orange、0 个 Red；125 个 current 记录中 123 个 Green、2 个 Orange。两个 current Orange 均为长期农业干旱（Central America-2026 与 Northern South America, Panama Isthmus-2026），不是当天新发突发灾害；另两个 Orange 已标为非 current。当天没有新的 Red 或可支持紧急突发风险条目的证据，因此 risk_alerts 为空。",
+        "覆盖维持 partial 而非 complete：Solana MEV、DeFi 与网络/客户端没有新的可验证采用或执行数据，Jito 修复缺主网效果指标，Aave 参数尚未确认链上执行，AgentCore payments 也缺独立生产安全与争议处理证据。"
+      ]
+    }
+  }
+}
