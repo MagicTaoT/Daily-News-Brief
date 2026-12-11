@@ -1,0 +1,260 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-11-daniel-default-v1",
+    "edition_date": "2026-12-11",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-10T15:00:00.000Z",
+      "end": "2026-12-11T15:00:00.000Z",
+      "catchup_start": "2026-12-04T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-11T14:35:32Z",
+    "published_at": "2026-12-11T14:38:29.482Z",
+    "run_id": "candidates-2026-12-11-0d195c83-ab8c-4177-b51c-f29007b3384d",
+    "executive_summary": "今天最重要的结构性变化来自美国金融监管，而不是链上协议。美联储、FDIC 与 OCC 最终敲定新版银行风险资本框架，美联储同时完成 GSIB 附加资本规则；官方估计大型银行与小型银行的资本要求将分别小幅和中度下降，但资产至少 1000 亿美元的银行又要把部分证券未实现损益计入监管资本。规则 2028 年才生效并带过渡期，因此它更像未来信贷、做市和资产负债表约束的重新校准，而不是当日流动性宽松。SEC 另提议缩窄投资顾问书面通信留存范围，并为满足政策、年度复核和整改条件的机构建立 off-channel communications 安全港；这仍是征求意见稿，不能写成合规义务已经改变。Solana MEV、DeFi 与网络/客户端均未出现达到核心门槛的新进展；Aave 的 cap、GSM 与 XAUt 参数内容仍处于建议、ARFC 或待 Steward 执行阶段，只作为弱信号保留。",
+    "risk_alerts": [],
+    "must_read": [],
+    "catch_up": [
+      {
+        "id": "us-bank-capital-final-rules-2026",
+        "event_id": "event-d0277b0bce13af96e48b4723",
+        "topic": "macro",
+        "headline": "美国银行资本终稿重校风险权重，整体资本要求预计下降",
+        "what_happened": "美联储、FDIC 与 OCC 于 12 月 10 日公布适用于各规模银行的风险资本最终规则，美联储同时公布 GSIB 附加资本最终规则。新版框架让最大、最国际化银行从两套风险资本计算改为一套，调整信用、市场和操作风险计量，并要求资产至少 1000 亿美元的银行把部分证券未实现损益计入监管资本，对新增适用者设置过渡期。官方影响评估显示，累计普通股一级资本要求相对现行框架预计对最大、最国际化银行下降 4.1%，其他大型银行下降 5.2%，小型银行下降 7.9%；规则于 2028 年 1 月 1 日生效，部分条款另设过渡期。",
+        "why_it_matters": "资本要求下降可能逐步释放贷款、证券库存和做市容量，影响信用利差、美元流动性与风险资产融资条件；但把部分未实现损益纳入资本会提高利率冲击向监管资本传导的敏感度。官方百分比是模型化的总体估计，不等于银行一定按同等规模扩表，也不能据此推断加密市场会立即获得新增流动性。",
+        "new_since_last_summary": "上一期重点是 FOMC 加息、SEP 与 11 月 CPI，没有覆盖银行资本规则。本次新增最终文本、2028 年生效日、对不同银行组别的累计资本要求估计，以及资产至少 1000 亿美元银行对部分证券未实现损益的资本处理。",
+        "what_to_watch": "观察 2027 年银行资本规划、贷款与交易资产配置、监管机构的过渡安排和解释文件，以及大型银行是否通过分红、回购或扩表吸收潜在资本空间；同时跟踪利率上行时未实现损益纳入资本对中大型银行的约束是否抵消部分宽松效果。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-10T11:45:00-05:00",
+        "last_updated_at": "2026-12-10T11:45:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-federalreserve-gov",
+            "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+            "publisher": "Federal Reserve Board, FDIC and OCC",
+            "published_at": "2026-12-10T11:45:00-05:00",
+            "retrieved_at": "2026-12-11T13:58:28Z",
+            "tier": 1
+          },
+          {
+            "source_id": "federal-reserve-bank-capital-final-rules-fact-sheet",
+            "title": "Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework",
+            "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf",
+            "publisher": "Federal Reserve Board",
+            "published_at": "2026-12-10T16:45:00Z",
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-10",
+        "catchup_reason": "previously_missed"
+      },
+      {
+        "id": "sec-off-channel-recordkeeping-safe-harbor-proposal",
+        "event_id": "event-56a0582a7ab0b66029c51e45",
+        "topic": "regulation",
+        "headline": "SEC 提议缩窄通信留存范围，并为 off-channel communications 设条件式安全港",
+        "what_happened": "SEC 于 12 月 10 日提出投资顾问记录保存规则修订，并把 off-channel communications 安全港扩展到投资顾问、broker-dealer、security-based swap 实体、市政顾问与 NRSRO 等覆盖机构。提案拟缩窄必须保存的书面通信范围，允许在 SEC 要求时快速组装 derived record，简化电子存储并明确可外包给第三方。安全港不是无条件豁免：机构需建立检测和防止未批准通信的书面政策，至少每年评估执行有效性、及时整改缺陷并保存相关记录。征求意见期为提案刊登 Federal Register 后 60 天。",
+        "why_it_matters": "这会把合规重点从捕获每一条通信，部分转向可证明的控制设计、年度复核和整改记录，可能降低短信、即时通信与混合办公场景下的严格责任和执法不确定性。对券商、顾问与交易机构而言，第三方归档和 derived record 也可能改变合规技术架构；但安全港的条件、检查尺度和最终文本尚未确定。",
+        "new_since_last_summary": "上一期没有覆盖通信记录保存规则。本次新增 SEC 正式提案、适用机构范围、derived record 与第三方外包安排，以及 off-channel 安全港所需的政策、年度复核、整改和留档条件。",
+        "what_to_watch": "观察 Federal Register 正式刊登与 60 天意见期、行业对安全港可操作性的反馈、SEC 是否细化抽样监测和员工设备边界，以及最终规则会否调整条件或生效过渡期。在规则正式通过前，不应把提案当作现行记录保存义务已经放宽。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-10T14:57:00.000Z",
+        "last_updated_at": "2026-12-10T14:57:00.000Z",
+        "citations": [
+          {
+            "source_id": "sec-press",
+            "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+            "publisher": "U.S. SEC Press Releases",
+            "published_at": "2026-12-10T14:57:00.000Z",
+            "retrieved_at": "2026-12-11T14:32:55.024Z",
+            "tier": 1
+          },
+          {
+            "source_id": "sec-off-channel-recordkeeping-fact-sheet",
+            "title": "Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications",
+            "url": "https://www.sec.gov/files/34-107098-fact-sheet.pdf",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "published_at": "2026-12-10T14:57:00Z",
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-10",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "美国银行资本与资产负债表约束",
+        "direction": "easing",
+        "explanation": "三家银行监管机构的最终规则预计使最大、最国际化银行、其他大型银行和小型银行的累计 CET1 要求分别下降 4.1%、5.2%和 7.9%，方向上有利于降低部分信贷与做市约束；与此同时，资产至少 1000 亿美元的银行需把部分证券未实现损益计入监管资本。规则 2028 年才生效并带过渡期，因此这里只标记制度方向上的 easing，不代表当前银行已经扩表或金融条件已经放松。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-bank-capital-final-rules-fact-sheet",
+            "title": "Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework",
+            "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf",
+            "publisher": "Federal Reserve Board",
+            "published_at": "2026-12-10T16:45:00Z",
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。应分别观察最终需求商品、服务与贸易服务，判断生产端压力是否与 11 月 CPI 的能源回落和核心黏性一致；单月 PPI 不能直接映射为消费者通胀或利率决定。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定、记者会与工作人员预测",
+        "topic": "欧元区利率、通胀与增长路径",
+        "why_watch": "ECB Governing Council 将结束两日会议，并公布政策决定、举行记者会和发布 Eurosystem staff projections。需关注利率、通胀与增长判断，以及与美联储重新加息后的政策分化；会议安排本身不预示决定方向。",
+        "citations": [
+          {
+            "source_id": "ecb-governing-council-calendar",
+            "title": "Meetings of the Governing Council and the General Council",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "英国央行公布 12 月 MPC 决议与会议纪要",
+        "topic": "英国利率、通胀与政策分歧",
+        "why_watch": "Bank of England 定于 12 月 17 日公布 Monetary Policy Summary 与会议纪要。需观察 4% Bank Rate、通胀风险与委员分歧是否变化，以及英国政策路径与美欧之间的相对差异；日程不构成加息或降息预测。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-dates-2026-2027",
+            "title": "Monetary Policy Committee dates for 2026 and 2027",
+            "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Eurostat 公布 11 月 HICP 与三季度劳动力成本",
+        "topic": "欧元区通胀、工资与 ECB 反应函数",
+        "why_watch": "Eurostat 日历列出 11 月 HICP 与三季度 Labour Cost Index。两组数据与 ECB 决议同日，有助于核对服务通胀和工资压力；应区分已实现数据与 ECB 当日预测，不把单一 headline 指标直接映射为政策动作。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-calendar",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/en/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 发布三季度 U.S. International Transactions and Investment Position。需观察跨境资本流、经常账户与资产估值变化，作为美元融资和外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-11T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave V3 新一批 cap 调整建议尚未证明链上执行",
+        "evidence": "LlamaRisk 12 月 11 日建议下调 Aave V3 Prime 的 wstETH supply cap、Plasma 的 USDT0 supply/borrow caps、Avalanche 的 USDC borrow cap，以及 Polygon 多项 supply caps；同时建议把 Base 的 AAVE supply cap 从 10,000 提至 12,500，理由包括当前 99.8%的 cap 利用率、头部仓位健康因子和可用流动性。",
+        "uncertainty": "候选只有 Aave 治理论坛与风险服务商单一来源，没有 Risk Steward 执行交易、链上参数读取或实施后利用率。调整方向也混合了收紧与扩容，不能写成协议整体去杠杆或统一扩张。",
+        "what_would_confirm": "等待 Risk Steward 执行交易、各市场链上配置快照、LlamaRisk dashboard 状态和执行后利用率/健康因子变化，并核对 Base AAVE 新增容量是否真实被使用且未显著恶化清算深度。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.11",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-11/26736",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-11T11:01:11.000Z",
+            "retrieved_at": "2026-12-11T14:32:55.454Z",
+            "tier": 3
+          }
+        ]
+      },
+      {
+        "title": "Aave 拟扩展 GHO GSM 与 XAUt 抵押效率，但仍处于提案或待 Steward 执行阶段",
+        "evidence": "TokenLogic 建议提高 Ethereum USDT/USDC 与 Avalanche USAT GSM 的 exposure cap 和部分 GhoReserve limit，同时从 Prime 与 Horizon 分别销毁 30M 和 24M 未被借用的 GHO；LlamaRisk 另以两年尾部波动与一小时清算窗口为依据，提议提高 XAUt 的稳定币 E-Mode 与 V4 Gold Spoke 抵押参数，并新增对 ETH/BTC 债务的 E-Mode 及 V4 Main Spoke 抵押品。",
+        "uncertainty": "GSM 内容写明将通过 Steward 流程实施，但当前候选未提供执行交易；XAUt 内容仍是 ARFC，需要社区反馈、Snapshot 与 AIP，且论坛回复提出周末 oracle 停更期间 token 市价相对 feed 折价可能高于文中 reopen step 的疑问。两者都不能写成参数已生效或风险已经下降。",
+        "what_would_confirm": "等待 GHO Steward 执行交易与执行后 GSM 余额、peg 和借款利用率；对 XAUt 则等待风险服务商回应周末 basis、Snapshot/AIP 结果、最终参数、链上部署和压力期清算表现。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "[GHO Stewards] GSM Cap Increases and Prime and Horizon GHO Burn, December 2026",
+            "url": "https://governance.aave.com/t/gho-stewards-gsm-cap-increases-and-prime-and-horizon-gho-burn-december-2026/26728",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-10T21:08:00.000Z",
+            "retrieved_at": "2026-12-11T14:32:55.454Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "[ARFC] Revision of XAUt Collateral Efficiency on Aave",
+            "url": "https://governance.aave.com/t/arfc-revision-of-xaut-collateral-efficiency-on-aave/26729",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-10T22:51:18.000Z",
+            "retrieved_at": "2026-12-11T14:32:55.454Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304、0 个失败；采集新增 40 份文档、57 份重复文档，245 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：2 条记录均为重复项、0 条新插入，覆盖美联储/FDIC/OCC 银行资本终稿与 Aave XAUt ARFC。两条核心补录均保留候选包 citation，并分别以美联储与 SEC 官方 fact sheet 补查关键条件和数字。",
+        "Solana MEV：Jito-Solana feed 抓取成功但没有新文档；未发现新的 bundle/tip、BAM、private orderflow、sandwich/backrunning、执行质量或验证者收入证据。12 月 8 日的 v4.5.0-jito 已在前一期作为弱信号解释，本期不重复制造核心故事。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地或安全事件。当天 Aave 内容属于其他链的建议、ARFC 或待 Steward 执行更新，只作为弱信号，不能填补 Solana 空白。",
+        "Solana 网络/客户端：solana-status、Agave 与 Firedancer feeds 在窗口内没有新文档；前两期已经覆盖 Agave v4.5.0、Firedancer v26.11.3 与 Jito-Solana v4.5.0-jito 的客户端准备度。本期仍缺主网部署、feature activation、质押权重、slot/shred 指标与独立执行质量证据。",
+        "全球宏观补查覆盖美国银行资本最终规则，以及未来七天 BLS、ECB、Bank of England、Eurostat 与 BEA 官方日历。SEC 记录保存提案以 SEC press release 与 fact sheet 交叉核对；两项规则均严格区分最终规则、提案、未来生效日和实际市场传导。",
+        "GDACS feed 共 188 个 Green、4 个 Orange、0 个 Red；161 个 current 记录中 159 个 Green、2 个 Orange。两个 current Orange 均为始于 2026 年 4 月或更早的长期干旱，不是当天新发突发灾害；当天没有新的 Red 或可支持紧急风险条目的证据，因此 risk_alerts 为空。",
+        "覆盖维持 partial 而非 complete：Solana MEV、DeFi 与网络/客户端没有新的可验证采用或执行数据，Aave 参数内容尚未确认链上执行，银行资本规则的实际扩表效应与 SEC 提案的最终文本也仍待观察。"
+      ]
+    }
+  }
+}
