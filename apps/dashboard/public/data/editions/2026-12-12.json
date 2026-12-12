@@ -1,0 +1,198 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-12-daniel-default-v1",
+    "edition_date": "2026-12-12",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-11T15:00:00.000Z",
+      "end": "2026-12-12T15:00:00.000Z",
+      "catchup_start": "2026-12-05T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-12T14:34:24Z",
+    "published_at": "2026-12-12T14:37:38.283Z",
+    "run_id": "candidates-2026-12-12-6618a0d5-82ab-444a-80d5-cca104cd4162",
+    "executive_summary": "今天最重要的结构性变化来自 Solana 稳定币协议 Hylo：攻击者利用 hyloSOL 实时与存储汇率的分歧，在 12 秒内完成 11 轮闪电贷相关操作，Earn Pool 销毁 986.367 万 hyUSD；独立链上调查复核了销毁量并把攻击者净所得与池损失区分开，但根因代码、剩余抵押、赔付和重启方案仍未完整披露，因此风险条目保持 unverified。另一项值得关注的变化是 SEC 提议大幅重写 Rule 10c-1a 的证券借贷报告框架，把适用主体缩至 RNSA 成员券商、只覆盖已结算的股票借贷，并将公开披露从逐笔数据改为聚合指标；这可能降低合规负担和策略暴露，也会削弱市场的逐笔透明度，且仍只是征求意见稿。Solana MEV 与网络/客户端没有达到核心门槛的新进展；Aave 多链退市方案尚待 AIP 执行，只作为弱信号。",
+    "risk_alerts": [
+      {
+        "id": "hylo-hyusd-earn-pool-exploit-2026-12-11",
+        "event_id": "event-bd02d38c33ec97335fc5b2c4",
+        "topic": "crypto_security",
+        "headline": "Hylo 汇率分歧攻击令 Earn Pool 销毁 986.367 万 hyUSD",
+        "what_happened": "Hylo 的初步说明经 crypto.news 转述称，攻击者在 12 月 11 日 22:16 UTC 利用 hyloSOL 实时汇率与协议存储汇率之间约 13% 的分歧，在 12 秒内从同一钱包完成 11 轮闪电贷相关操作；协议于 13 分钟后触发 Emergency Pause。Earn Pool 共销毁 9,863,670 hyUSD。Hylo 估计攻击者净得约 519 万美元，另有约 268 万美元成为协议交易费、161 万美元流向 hyloSOL 持有人、38 万美元为攻击成本，因此不能把池损失等同于攻击者所得。Bitquery 对链上交易、销毁和跨链资金流的独立复核与销毁量一致，并称一次 25,000 SOL 转入把 Hylo 使用的 hyloSOL 价格抬高约 13%。Hylo 已提出返还 90% 资金可保留 10% 的 48 小时赏金方案。",
+        "why_it_matters": "该事件直接暴露了 Solana DeFi 中把可在单笔交易内移动的 LST 汇率用于抵押估值的风险，也显示 Earn Pool 作为第一损失吸收层时，用户收益与尾部损失高度耦合。hyUSD 在攻击后出现明显脱锚，协议仍暂停；如果剩余抵押、赎回顺序或关联金库处理不透明，风险可能从单次攻击扩展为稳定币偿付和下游借贷头寸的不确定性。",
+        "new_since_last_summary": "上一期没有 Hylo 事件。本期新增协议暂停、986.367 万 hyUSD 销毁量、约 519 万美元攻击者净所得、48 小时白帽赏金条件，以及 Bitquery 对 16 笔攻击相关交易、25,000 SOL 价格推动和跨链资金路径的独立复核。",
+        "what_to_watch": "观察 48 小时窗口内是否返还资金、攻击者关联地址和跨链资产是否继续移动、Hylo 是否发布可复现的代码级根因与完整资产负债表，以及 Earn Pool 与普通 hyUSD 持有人的损失分配、补偿和重启条件；同时检查 Loopscale 等下游协议对 Hylo 相关金库的冻结、清算和坏账处置。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-12T06:20:02+00:00",
+        "last_updated_at": "2026-12-12T06:20:02+00:00",
+        "citations": [
+          {
+            "source_id": "discovery-crypto-news",
+            "title": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD",
+            "url": "https://crypto.news/hylo-earn-pool-9-86-million-hyusd-exploit/",
+            "publisher": "crypto.news",
+            "published_at": "2026-12-12T06:20:02+00:00",
+            "retrieved_at": "2026-12-12T13:58:33Z",
+            "tier": 2
+          },
+          {
+            "source_id": "bitquery-hylo-investigation",
+            "title": "Hylo Exploit: How Users Lost 9.86M hyUSD in 12 Seconds",
+            "url": "https://www.bitquery.io/investigations/hylo-exploit-solana-stablecoin",
+            "publisher": "Bitquery Research",
+            "published_at": null,
+            "retrieved_at": "2026-12-12T14:34:24Z",
+            "tier": 2
+          }
+        ],
+        "severity": "high"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "sec-rule-10c-1a-securities-loans-proposal-2026",
+        "event_id": "event-5db75db23fbfe8fc552ee1a9",
+        "topic": "market_structure",
+        "headline": "SEC 拟把证券借贷公开披露从逐笔数据收窄为聚合指标",
+        "what_happened": "SEC 于 12 月 11 日提议修订 Exchange Act Rule 10c-1a。提案把 covered person 限于 RNSA 成员 broker-dealer，并采用特定情况下由借方或贷方单边报告的框架；reportable security 缩至交易所上市或 OTC 的 equity security，covered securities loan 仅包括已结算且满足书面协议、抵押转移或特定记录保存条件的借贷。提案还删除 reporting-agent 机制和多项身份、成交时间、场所及终止日字段，把公开信息从逐笔披露改为按借款人类型分组的高、中、低成交量加权聚合指标。报告人可在结算或修改后的下一个营业日结束前报送，RNSA 则在收到信息后的下一个营业日结束前公开聚合数据；合规日期拟先覆盖上市股票，再覆盖 OTC 股票。",
+        "why_it_matters": "证券借贷数据是评估 short positioning、借券成本和市场拥挤度的重要基础设施。缩窄主体、证券和字段范围可降低券商接入与日常报送负担，也减少逐笔数据暴露交易策略的风险；代价是投资者和研究者可能失去逐笔可见性与更细的对手方、场所和时间信息。对机构市场结构而言，这是透明度与策略保密之间的重新平衡，而不是单向利好。",
+        "new_since_last_summary": "上一期覆盖的是投资顾问记录保存与 off-channel communications 安全港提案，不是证券借贷报告。本期新增 Rule 10c-1a 独立提案的适用主体、已结算股票借贷范围、字段删减、聚合披露、次日时限和分阶段合规设计。",
+        "what_to_watch": "观察提案刊登 Federal Register 后 60 天意见期内，券商、投资者、FINRA 与数据使用者如何评估成本节省和透明度损失；重点关注最终规则会否恢复逐笔字段、调整聚合维度或时限，以及上市与 OTC 股票的分阶段实施日期。在最终规则生效前，不应把现行报告义务写成已经改变。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-11T19:00:00.000Z",
+        "last_updated_at": "2026-12-11T19:00:00.000Z",
+        "citations": [
+          {
+            "source_id": "sec-press",
+            "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+            "publisher": "U.S. SEC Press Releases",
+            "published_at": "2026-12-11T19:00:00.000Z",
+            "retrieved_at": "2026-12-12T14:33:13.480Z",
+            "tier": 1
+          },
+          {
+            "source_id": "sec-rule-10c-1a-fact-sheet",
+            "title": "Proposed Amendments to Exchange Act Rule 10c-1a",
+            "url": "https://www.sec.gov/files/34-107136-fact-sheet.pdf",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "published_at": "2026-12-11T19:00:00.000Z",
+            "retrieved_at": "2026-12-12T14:34:24Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。需分别观察最终需求商品、服务与贸易服务，判断生产端压力是否与 11 月 CPI 的能源回落和核心黏性一致；单月 PPI 不能直接映射为消费者通胀或利率决定。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-12T14:34:24Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定并举行记者会",
+        "topic": "欧元区利率、通胀与增长路径",
+        "why_watch": "ECB Governing Council 将结束两日会议并举行记者会。需关注利率、通胀与增长判断，以及与美联储重新加息后的政策分化；会议安排本身不预示决定方向。",
+        "citations": [
+          {
+            "source_id": "ecb-governing-council-calendar",
+            "title": "Meetings of the Governing Council and the General Council",
+            "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-12T14:34:24Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "英国央行公布 12 月 MPC 决议与会议纪要",
+        "topic": "英国利率、通胀与政策分歧",
+        "why_watch": "Bank of England 定于 12 月 17 日公布 Monetary Policy Summary 与会议纪要。需观察当前 4% Bank Rate、通胀风险与委员分歧是否变化，以及英国政策路径与美欧之间的相对差异；日程不构成加息或降息预测。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-dates-2026-2027",
+            "title": "Monetary Policy Committee dates for 2026 and 2027",
+            "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-12-12T14:34:24Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 发布三季度 U.S. International Transactions and Investment Position。需观察跨境资本流、经常账户与资产估值变化，作为美元融资和外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-12T14:34:24Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave 拟加速退出五个冻结或废弃市场，但尚待 AIP 链上执行",
+        "evidence": "LlamaRisk 的 Direct-to-AIP 提案拟把 Aave V3 Scroll、Metis、zkSync 与 Soneium 上剩余的 Chainlink feed 全部替换为固定价格 adapter，并把 reserve factor 提至 100%、base borrow rate 提至 20%，以推动借款人还款和供应人退出；提案称四个市场截至 12 月 9 日合计约有 188 万美元供应与 26.69 万美元债务。Sonic 拟以相同的 reserve factor 与利率方向推动约 107 万美元债务偿还，Ethereum 上 EtherFi instance 则完成冻结。Scroll 的 Chainlink feeds 计划于 2027 年 1 月初退役，使该部分更具时间敏感性。",
+        "uncertainty": "当前证据只有 Aave 治理论坛提案，候选状态为 unverified；没有对应 AIP 执行交易、最终 payload、链上参数或借款人实际还款数据。固定价格 adapter 与高利率用于有序退市，不代表坏账已经清除，也不能把提案数字当作执行后的余额。",
+        "what_would_confirm": "等待各链 AIP payload、投票与执行交易，核对 22 个 feed 是否停止被 Aave 读取、固定价格和利率参数是否按提案落地，并跟踪剩余债务、供应人可提款规模、潜在坏账与 Scroll feed 退役前的完成度。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "[Direct-to-AIP] Wind-Down of Deprecated Aave V3 Markets",
+            "url": "https://governance.aave.com/t/direct-to-aip-wind-down-of-deprecated-aave-v3-markets/26742",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-11T23:49:11.000Z",
+            "retrieved_at": "2026-12-12T14:33:13.603Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304、0 个失败；采集新增 16 份文档、78 份重复文档，230 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条 Hylo 记录为重复项、0 条新插入。Hylo 风险条目保留候选包内 crypto.news citation，并以 Bitquery 的 Solana/Ethereum 链上调查补查销毁量、攻击路径和资金流；项目原始 X 事故报告无法直接读取，因此候选的 unverified 标签未上调。",
+        "Solana MEV：Jito-Solana feed 返回 304，Jito governance 在窗口内无文档；未发现新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、执行质量或验证者收入证据。12 月 8 日的 Jito-Solana v4.5.0-jito 与 alpha 版本已在此前候选和日报中评估，本期不重复制造核心故事。",
+        "Solana DeFi：Hylo 攻击构成合格且高优先级的安全事件；独立链上调查支持主要销毁量和攻击结构，但完整代码级根因、偿付和下游风险仍不确定。Jupiter research 与 Syndica research 在窗口内没有新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现其他达到核心门槛的新执行、参数落地或安全事件。",
+        "Solana 网络/客户端：solana-status 与 Agave feeds 抓取成功但没有新文档，Firedancer feed 返回 304；未发现新的主网版本、feature activation、质押采用、slot/shred 异常或独立执行质量证据。近期 Agave、Firedancer 与 Jito-Solana 版本已在此前日报覆盖，本期不重复。",
+        "全球宏观补查覆盖未来七天 BLS、ECB、Bank of England 与 BEA 官方日历；当天没有新的官方宏观发布达到 market_macro_pulse 门槛。SEC Rule 10c-1a 提案以 SEC press release、规则页面与 fact sheet 交叉核对，并严格区分提案与现行义务。",
+        "GDACS feed 共 184 个 Green、4 个 Orange、0 个 Red；4 个 Orange 均为始于 2026 年 5 月或更早、截至 12 月 10 日的长期干旱，不是当天新发突发灾害。当天新出现的 YANI-26 为 Green，报告的 Category 1 风速影响人口为 478；没有新的高等级突发事件可支持额外 risk_alert。",
+        "覆盖维持 partial 而非 complete：Solana MEV 与网络/客户端缺少新的可验证执行或采用数据，Hylo 原始事故报告无法直接读取且赔付、重启和剩余抵押尚未披露，Aave 多链退市提案也没有链上执行证据。"
+      ]
+    }
+  }
+}
