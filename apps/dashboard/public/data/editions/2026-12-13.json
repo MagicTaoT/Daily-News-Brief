@@ -1,0 +1,144 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-13-daniel-default-v1",
+    "edition_date": "2026-12-13",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-12T15:00:00.000Z",
+      "end": "2026-12-13T15:00:00.000Z",
+      "catchup_start": "2026-12-06T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-13T14:32:26Z",
+    "published_at": "2026-12-13T14:34:43.922Z",
+    "run_id": "candidates-2026-12-13-a36bcc6e-c894-44a8-96e8-99222e62d68f",
+    "executive_summary": "今天唯一达到核心门槛的新进展，是对昨日 Hylo 攻击的更细链上重建，而不是第二次攻击。Solana Tracker 报告把 11 轮闪电贷操作定位到四个 Jito bundles，并补出一个用于整包条件校验的辅助程序、36 笔 Relay 与 1 笔 Mayan 跨桥转移及后续以太坊资产分布；Bitquery 的独立调查支持 986.367 万 hyUSD 销毁、约 519 万美元攻击者净所得和约 4,169 ETH 跨链主路径，但没有独立复核全部新增细节。Jito bundle 在此是原子执行工具，不是漏洞根因，根因仍是 Hylo 自身 hyloSOL 实时与存储汇率分歧。协议赔付、剩余资产负债、完整代码级根因、资金返还和重启条件仍未披露。Solana MEV、其他 DeFi 与网络/客户端没有达到核心门槛的新执行或采用证据；当天也没有新的官方宏观发布或 GDACS 高等级突发事件。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "hylo-exploit-forensic-reconstruction-2026-12-12",
+        "event_id": "event-b606886c6ca43ce69e26a59a",
+        "topic": "crypto_security",
+        "headline": "Hylo 取证重建厘清四个 Jito bundles 与 37 笔跨桥转移",
+        "what_happened": "Solana Tracker 对 12 月 11 日 Hylo 攻击发布逐笔链上重建：一个 setup、11 轮闪电贷循环和一次赎回在 12 秒内落入四个 Jito bundles；攻击者约四小时前部署的 266 条指令辅助程序只读取账户并校验条件，用作整包成功或失败的 guard。报告把跨链路径修正为 37 笔成功转移，其中 36 笔经 Relay、1 笔经 Mayan，合计把 106,666.08 SOL 转为约 4,169.36 ETH。按 12 月 12 日 15:45 UTC 快照，相关地址持有 2,741.37 ETH、67,220.62 DAI 与 1,860,449.07 sUSDS。报告同时区分 Earn Pool 销毁的 9,863,669.98 hyUSD、攻击者约 91,255.11 SOL（约 519 万美元）净所得和按快照价格计算的钱包资产，三者不是同一口径。Bitquery 的独立调查支持 hyUSD 销毁量、约 519 万美元净所得、约 4,169 ETH 跨链路径及其中 1,428 ETH 后续转移，但未独立复核辅助程序、四个 bundles 和全部 37 笔转移。",
+        "why_it_matters": "这份重建把根因和执行基础设施分开：被操纵的是 Hylo 自有 hyloSOL stake pool 的实时与存储汇率，JitoSOL 只是最终赎回资产，Jito bundles 则让多笔操作按条件原子落地，不能据此写成 Jito 协议被攻破。对 Solana DeFi 的更广泛启示是，任何可在单笔交易或 bundle 内显著移动的兑换率，只要与延迟更新的账面价格并存，就可能被原子资本放大；安全审查需要同时覆盖价格状态、损失吸收层和跨交易执行路径。",
+        "new_since_last_summary": "上一期已披露 986.367 万 hyUSD 销毁、约 519 万美元攻击者净所得、协议暂停和 10% 白帽赏金。本期新增辅助 guard program、四个 Jito bundles、37 笔成功跨桥转移的完整计数，以及以太坊侧 2,741.37 ETH、67,220.62 DAI 和约 186 万 sUSDS 的快照；没有证据显示出现第二次攻击、资金已返还或协议已恢复。",
+        "what_to_watch": "继续监控相关以太坊地址与 1,860,449.07 sUSDS 是否移动、白帽期限后 Hylo 是否公布追索或返还结果，以及协议是否发布可复现的代码级根因、完整资产负债表、Earn Pool 与普通 hyUSD 持有人的损失分配、补偿资金来源和安全重启条件；若把 Jito bundles 或辅助程序归因为漏洞，必须有独立技术证据。",
+        "impact_label": "negative",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-12T15:45:00Z",
+        "last_updated_at": "2026-12-12T15:45:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanatracker-io",
+            "title": "Hylo Exploit: How 9.86M hyUSD Was Drained and Where the Money Went",
+            "url": "https://www.solanatracker.io/blog/hylo-exploit",
+            "publisher": "Solana Tracker",
+            "published_at": "2026-12-12T15:45:00Z",
+            "retrieved_at": "2026-12-13T14:04:31Z",
+            "tier": 1
+          },
+          {
+            "source_id": "bitquery-hylo-investigation",
+            "title": "Hylo Exploit: How Users Lost 9.86M hyUSD in 12 Seconds",
+            "url": "https://bitquery.io/investigations/hylo-exploit-solana-stablecoin",
+            "publisher": "Bitquery Research",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T14:32:26Z",
+            "tier": 2
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。需分别观察最终需求商品、服务与贸易服务，判断生产端压力是否与 11 月 CPI 的能源回落和核心黏性一致；单月 PPI 不能直接映射为消费者通胀或利率决定。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T14:32:26Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定与新一轮 staff projections",
+        "topic": "欧元区利率、通胀与增长路径",
+        "why_watch": "ECB 定于 14:15 CET 公布货币政策决定，随后举行记者会，并发布 Eurosystem staff macroeconomic projections。需关注利率路径、通胀与增长预测以及与美英政策的分化；会议安排本身不预示决定方向。",
+        "citations": [
+          {
+            "source_id": "ecb-weekly-calendar-2026-12-14",
+            "title": "Weekly schedule",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T14:32:26Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "英国央行公布 12 月 MPC 决议与会议纪要",
+        "topic": "英国利率、通胀与政策分歧",
+        "why_watch": "Bank of England 定于 12 月 17 日公布 Monetary Policy Summary 与会议纪要。需观察当前 4% Bank Rate、通胀风险与委员分歧是否变化，以及英国政策路径与美欧之间的相对差异；日程不构成加息或降息预测。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-dates-2026-2027",
+            "title": "Monetary Policy Committee dates for 2026 and 2027",
+            "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T14:32:26Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 发布三季度 U.S. International Transactions and Investment Position。需观察跨境资本流、经常账户与资产估值变化，作为美元融资和外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule/",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T14:32:26Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 9 个成功、8 个返回 304、0 个失败；采集新增 9 份文档、76 份重复文档，208 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条 Solana Tracker 的 Hylo 取证记录为重复项、0 条新插入。核心条目保留候选包内 Solana Tracker citation，并以 Bitquery 的独立链上调查补查销毁量、攻击者净所得和主要跨链路径；辅助程序、四个 Jito bundles、37 笔完整转移及地址快照仍主要来自 Solana Tracker 单一调查。",
+        "Solana MEV：Jito-Solana feed 返回 304，Jito governance 抓取成功但窗口内无新文档；未发现新的 BAM、bundle/tip 市场指标、private orderflow、sandwich/backrunning、执行质量或验证者收入变化。Hylo 攻击使用 Jito bundles 仅说明原子执行路径，不是 Jito 漏洞或 MEV 市场结构变化。",
+        "Solana DeFi：Hylo 取证更新是唯一达到核心门槛的新进展；其主要攻击规模和资金主路径有独立链上调查支持，但赔付、剩余资产负债、完整代码级根因和重启条件仍缺失。Jupiter research 抓取成功但窗口内无新文档，Syndica 返回 304；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与其他 JitoSOL 场景未发现达到核心门槛的新执行、参数落地或安全事件。",
+        "Solana 网络/客户端：solana-status 抓取成功但 25 条记录均因时间窗口被过滤，Agave 与 Firedancer feeds 返回 304；未发现新的主网版本、feature activation、质押采用、slot/shred 异常或独立执行质量证据。近期 Agave、Firedancer 与 Jito-Solana 版本已在此前日报覆盖，本期不重复。",
+        "全球宏观补查覆盖未来七天 BLS、ECB、Bank of England 与 BEA 官方日历；当天没有新的官方宏观发布达到 market_macro_pulse 门槛。补录候选中的近期 Fed、银行资本和 SEC 规则事项均已发布或不属于当前窗口，未重复收录。",
+        "GDACS feed 共 195 个记录，其中 191 个 Green、4 个 Orange、0 个 Red；四个 Orange 均为长期干旱，结束日期为 12 月 11 日，其中两个仍被标记 current、两个已非 current，不是当天新发的突然性高等级事件。当天新增的 YANI-26、SIX-26、森林火灾和地震记录均为 Green，没有证据支持新增 risk_alert。",
+        "覆盖维持 partial 而非 complete：Solana MEV 与网络/客户端缺少新的可验证执行或采用数据，Hylo 新增取证细节尚未被第二个来源逐笔复核，且协议赔付、资产负债与重启证据仍不完整。"
+      ]
+    }
+  }
+}
