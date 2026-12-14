@@ -1,0 +1,163 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-14-daniel-default-v1",
+    "edition_date": "2026-12-14",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-13T15:00:00.000Z",
+      "end": "2026-12-14T15:00:00.000Z",
+      "catchup_start": "2026-12-07T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-14T14:36:27Z",
+    "published_at": "2026-12-14T14:39:09.593Z",
+    "run_id": "candidates-2026-12-14-f7705a6a-a278-484c-8914-1e4b2bbc61f7",
+    "executive_summary": "今天最重要的结构性变化不是新的能源中断，而是英国首次公开把一宗针对本国能源行业的进攻性网络行动归因于俄罗斯国家机构，并立即把 FSB Centre 16 列入 Cyber sanctions：6 月事件影响有限、从未威胁英国能源供应，但公开归因与资产冻结把关键基础设施网络风险从技术防御推进到外交和金融制裁层面。英国政府尚未披露受影响机构、攻击链或支撑归因的技术证据，因此应把已确认的制裁行动与仍属政府判断的攻击归因分开。Aave 三项 supply cap 下调仍停留在 Risk Steward 实施前说明，尚无本次补查可核验的链上交易；Solana MEV、DeFi 与网络/客户端没有达到核心门槛的新执行或采用证据，GDACS 也没有新的 Orange 或 Red 突发事件。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "uk-fsb-centre-16-cyber-sanctions-2026-12-14",
+        "event_id": "event-20fd9fd56588253e88dbda24",
+        "topic": "black_swan",
+        "headline": "英国将 6 月能源网络攻击归因于 FSB Centre 16 并实施制裁",
+        "what_happened": "英国政府 12 月 14 日宣布，其与波兰形成的情报评估认为，俄罗斯 FSB Centre 16 几乎肯定实施了今年 6 月针对英国能源行业目标的进攻性网络攻击，并称这是已知首宗由俄罗斯国家针对英国实施的此类行动。政府同时明确，事件影响有限，英国能源供应从未受到威胁。当天发布的正式 sanctions notice 将 FSB Centre 16 以 CYB0130 加入英国 Cyber sanctions 名单，措施包括 asset freeze 与 director disqualification。公开材料没有披露受影响企业、系统、攻击链或用于归因的技术证据，因此确认的是英国的官方判断与已生效制裁，而不是对归因证据的独立技术复核。",
+        "why_it_matters": "关键变化在于英国把一宗未造成能源供应中断的历史攻击，提升为国家归因、行业加固和金融制裁事项。这说明关键基础设施风险不能只用停电或物理损害衡量：被发现但影响受限的入侵同样可能触发跨部门防御和制裁合规。对市场与运营方而言，直接影响更接近网络防护、制裁筛查和供应链审查，而不是当日电力供给冲击。",
+        "new_since_last_summary": "这是 12 月 14 日首次公开披露的英国攻击归因与新增法律指定；攻击本身发生在 6 月，不应写成今天发生的新攻击或新的能源中断。此前日报未覆盖该事件，本期新增的可验证执行事实是 FSB Centre 16 已被列入英国 Cyber sanctions 名单。",
+        "what_to_watch": "关注英国或盟友是否公布事件级 indicators of compromise、受影响系统与可复核的攻击链，能源企业加固是否产生可验证措施，以及是否出现欧盟、北约或其他国家的协调归因与新增制裁；若后续披露实际运营技术受损或供能风险上升，才需要提高风险等级。",
+        "impact_label": "negative",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-14T10:29:00+00:00",
+        "last_updated_at": "2026-12-14T10:29:00+00:00",
+        "citations": [
+          {
+            "source_id": "discovery-gov-uk",
+            "title": "UK sanctions Russian spies behind cyber-attack on Britain",
+            "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+            "publisher": "UK Government",
+            "published_at": "2026-12-14T10:29:00+00:00",
+            "retrieved_at": "2026-12-14T14:00:35Z",
+            "tier": 1
+          },
+          {
+            "source_id": "uk-fcdo-cyber-sanctions-notice-2026-12-14",
+            "title": "Sanctions Notice: 14 December 2026 — Cyber",
+            "url": "https://assets.publishing.service.gov.uk/media/6b1f89a8aa474bcabefc4704/Sanctions_Notice__Cyber__14_December_2026.pdf",
+            "publisher": "UK Foreign, Commonwealth & Development Office",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T14:36:27Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-15",
+        "title": "美国公布 11 月 PPI",
+        "topic": "生产端通胀与利润率传导",
+        "why_watch": "BLS 定于 08:30 ET 发布 11 月 Producer Price Index。需分别观察最终需求商品、服务与贸易服务，判断生产端压力是否与 11 月 CPI 的能源回落和核心黏性一致；单月 PPI 不能直接映射为消费者通胀或利率决定。",
+        "citations": [
+          {
+            "source_id": "bls-december-2026-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T14:36:27Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定与新一轮 staff projections",
+        "topic": "欧元区利率、通胀与增长路径",
+        "why_watch": "ECB 定于 14:15 CET 公布货币政策决定，随后举行记者会，并发布 Eurosystem staff macroeconomic projections。需关注利率路径、通胀与增长预测以及与美英政策的分化；会议安排本身不预示决定方向。",
+        "citations": [
+          {
+            "source_id": "ecb-weekly-calendar-2026-12-14",
+            "title": "Weekly schedule",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T14:36:27Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "英国央行公布 12 月 MPC 决议与会议纪要",
+        "topic": "英国利率、通胀与政策分歧",
+        "why_watch": "Bank of England 定于 12 月 17 日公布 Monetary Policy Summary 与会议纪要。需观察当前 4% Bank Rate、通胀风险与委员分歧是否变化，以及英国政策路径与美欧之间的相对差异；日程不构成加息或降息预测。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-dates-2026-2027",
+            "title": "Monetary Policy Committee dates for 2026 and 2027",
+            "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T14:36:27Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 发布三季度 U.S. International Transactions and Investment Position。需观察跨境资本流、经常账户与资产估值变化，作为美元融资和外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule/",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T14:36:27Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave V3 Plasma 与 Mantle 的三项 supply cap 下调待链上执行",
+        "evidence": "LlamaRisk 建议通过 Risk Steward 把 Plasma 的 USDe supply cap 从 3.25 亿降至 3 亿，把 Mantle 的 syrupUSDT 从 2,000 万降至 1,500 万、USDT0 从 5,000 万降至 2,500 万。其说明称三项资产过去 30 天供应分别下降 59.4%、85.9% 与 90.7%，调整后的 cap utilization 约为 72.7%、35.1% 与 37.3%。",
+        "uncertainty": "论坛原文写的是将通过 Risk Steward 实施；本次补查未取得对应链上交易或执行后储备参数，因此不能把建议值写成已经生效，也不能仅凭供应下降判断资金流向或风险已经释放。",
+        "what_would_confirm": "Risk Steward 交易哈希、Aave 配置器事件，以及 Plasma 与 Mantle 执行后 reserve configuration 同时显示 3 亿、1,500 万与 2,500 万的新上限。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply Cap Reductions on Aave V3 / 2026.12.14",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-cap-reductions-on-aave-v3-2026-12-14/26765",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-14T10:49:56.000Z",
+            "retrieved_at": "2026-12-14T14:34:13.845Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304、0 个失败；采集新增 18 份文档、69 份重复文档，232 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：1 条英国政府网络攻击归因记录为重复项、0 条新插入。核心条目保留候选包内 UK Government citation，并以 FCDO sanctions notice 核对 CYB0130、asset freeze 与 director disqualification；受影响机构、攻击链和支撑归因的技术证据仍未公开。",
+        "Solana MEV：Jito-Solana feed 返回 304，Jito governance 抓取成功但窗口内无新文档；未发现新的 BAM、bundle/tip 市场指标、private orderflow、sandwich/backrunning、执行质量、验证者收入或采用证据。",
+        "Solana DeFi：Jupiter research 抓取成功但窗口内无新文档，Syndica research 抓取成功但窗口内无新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade、JitoSOL 与其他重点场景未发现达到核心门槛的新执行、参数落地或安全事件。Hylo 事件已在前两期覆盖，本期没有新的赔付、资金返还或重启证据，不重复收录。",
+        "Solana 网络/客户端：solana-status 与 agave-releases 抓取成功但窗口内无新文档，Firedancer feed 返回 304；未发现新的主网版本、feature activation、验证者采用、slot/shred 异常或独立执行质量证据。补录候选中的 12 月 8 日版本已在 12 月 9 日日报覆盖或属于测试预发布，不重复收录。",
+        "当前窗口两条候选中，英国事件达到核心门槛，但公开材料只确认政府归因与制裁行动，没有可独立复核的事件级技术证据；Aave 三项 supply cap 下调仅列为弱信号，因为论坛说明尚未附带本次执行交易或执行后参数。补录候选中的 SEC、Fed、客户端版本和 Hylo 事项均已发布、重复或缺少新增执行证据。",
+        "未来七天官方日历补查覆盖 BLS 11 月 PPI、ECB 决议与 staff projections、Bank of England MPC 决议及 BEA 三季度国际交易/投资头寸；当天未取得足够清晰且重要的新官方宏观发布进入 market_macro_pulse。",
+        "GDACS feed 共 197 个记录，其中 193 个 Green、4 个 Orange、0 个 Red。四个 Orange 均为长期干旱，结束日期为 12 月 12 日，其中 Central America 与 Northern South America/Panama Isthmus 仍标记 current，East Africa/Central Sahel 与 Europe 已非 current；当天俄罗斯与中国地震、YANI-26、BERTRAND-27 及森林火灾均为 Green，没有证据支持新增 risk_alert。",
+        "覆盖维持 partial 而非 complete：Solana MEV、DeFi 与网络/客户端缺少新的可验证执行或采用数据，英国攻击归因缺少公开技术证据，Aave 参数调整也尚未取得链上执行凭证。"
+      ]
+    }
+  }
+}
