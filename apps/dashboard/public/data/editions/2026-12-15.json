@@ -1,0 +1,302 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-15-daniel-default-v1",
+    "edition_date": "2026-12-15",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-14T15:00:00.000Z",
+      "end": "2026-12-15T15:00:00.000Z",
+      "catchup_start": "2026-12-08T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-15T14:38:15Z",
+    "published_at": "2026-12-15T14:41:44.594Z",
+    "run_id": "candidates-2026-12-15-9dbd7e6c-6516-4d5f-a688-0172ea71cef9",
+    "executive_summary": "今天最重要的结构性变化来自两条不同的信任边界。其一，Flashbots 首次把 12 月密码学警讯具体映射到 Flashbox：内存与磁盘的 AES 保护不受椭圆曲线问题直接影响，但 TDX attestation、TLS 与部分通信密钥依赖 P-256 或 Ed25519，而现有 Sapphire Rapids 平台没有公开的 post-quantum attestation retrofit 路径；这不是已发生的密钥泄露或订单流攻击，公开材料也没有给出可复现的实用破译。其二，OCC 已开始受理 GENIUS Act 下的稳定币发行许可与 waiver 请求，把 2027 年 1 月 18 日前的合规迁移从规则文本推进到申请执行。Solana 方面，Firedancer v26.11.4 通过默认区块大小上限降低产出其他客户端无法处理的大区块的风险，但版本发布不等于验证者采用。会宁地震已造成 62 人遇难，虽被 GDACS 维持为 Green，实际人道影响足以列为 watch；目前没有证据支持把它扩写为全国能源或供应链冲击。",
+    "risk_alerts": [
+      {
+        "id": "gansu-huining-earthquake-2026-12-14",
+        "event_id": "event-395b7e657ec3f87cc2339a62",
+        "topic": "black_swan",
+        "headline": "甘肃会宁地震造成 62 人遇难，严寒条件下进入安置与恢复阶段",
+        "what_happened": "12 月 14 日 05:13，当地测定甘肃会宁发生 5.8 级、深度 10 公里的地震；USGS 测得 5.4 级、深度 10 公里。新华社截至 14 日 17:20 的报道确认甘肃与宁夏合计 62 人遇难，救援在降雪和低温中进行，已有 2,400 余名各类救援人员和 300 余辆车辆进入灾区。国家能源局甘肃监管办称，截至 14 日 22:15，4 条故障配网线路、147 台受影响配电变和 6,300 余户用户已恢复供电，跳闸的 35 万千瓦火电机组也已重新投入运行。伤亡仍采用报道时点数字，未据此推断全国能源、供应链或金融市场冲击。",
+        "why_it_matters": "GDACS 仍把该事件列为 Green，但已确认的死亡人数、农村房屋受损、严寒与降雪使其成为实质性地方人道灾害。对风险判断而言，自动告警等级不能替代事件后伤亡和基础设施恢复信息；同时，电力已恢复的官方通报意味着当前可验证影响仍以地方救援和安置为主，不支持制造更广泛的系统性叙事。",
+        "new_since_last_summary": "上一期只把 GDACS 的中国地震记录视为 Green 低等级告警；本期新增的是 62 人遇难、救援力量规模和供电恢复情况。地震发生在 12 月 14 日凌晨，不是 12 月 15 日发生的新地震。",
+        "what_to_watch": "关注伤亡与失踪数字是否修订、低温和余震是否增加安置风险、农村住房和交通损毁评估，以及临时安置点的供暖、医疗和物资保障；只有出现新的关键基础设施中断或跨区域物流影响，才考虑提高其经济与市场风险判断。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-14T18:03:25Z",
+        "last_updated_at": "2026-12-14T18:03:25Z",
+        "citations": [
+          {
+            "source_id": "discovery-time-com",
+            "title": "What to Know About the Deadly Earthquake in China",
+            "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/",
+            "publisher": "TIME",
+            "published_at": "2026-12-14T18:03:25Z",
+            "retrieved_at": "2026-12-15T14:03:14Z",
+            "tier": 2
+          },
+          {
+            "source_id": "xinhua-huining-earthquake-2026-12-14",
+            "title": "会宁5.8级地震首日：顶风冒雪 救援不停",
+            "url": "https://www.news.cn/local/20261214/9d84618b1ca44e74b8340f4bc5f7591e/c.html",
+            "publisher": "新华社",
+            "published_at": "2026-12-14T22:56:17+08:00",
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          },
+          {
+            "source_id": "usgs-us7000u61t",
+            "title": "M 5.4 - 73 km ENE of Dingxi, China",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t/origin/detail",
+            "publisher": "U.S. Geological Survey",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          },
+          {
+            "source_id": "nea-gansu-earthquake-power-restoration-2026-12-15",
+            "title": "甘肃能源监管办全力做好会宁地震能源保供工作",
+            "url": "https://www.nea.gov.cn/20261215/31b2dba55fa4473ca97adec834c4399c/c.html",
+            "publisher": "国家能源局",
+            "published_at": "2026-12-15T00:00:00+08:00",
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "flashbox-tdx-cryptography-migration-2026-12-15",
+        "event_id": "event-b65bf96d9e1ecfc89bced625",
+        "topic": "mev",
+        "headline": "Flashbox 披露 TDX attestation 的曲线迁移缺口，但尚无已公开实用攻击",
+        "what_happened": "Flashbots 12 月 15 日说明，Flashbox 运行在采用 Sapphire Rapids 的 Google Cloud C3：VM 内存与加密磁盘使用 AES，因此椭圆曲线弱点不会直接解除这两层加密；但 Intel TDX attestation 与 8745 端口 TLS 证书使用 P-256，SSH 和 input-only channel 证书使用 Ed25519。Flashbots 同时称当前订单流并不依赖 attestation，因为 VM 由其创建并只向这些 VM 提供订单流。Intel 员工此前公开表示，Sapphire Rapids、Emerald Rapids 与 Granite Rapids 不计划通过 TDX module 或 microcode retrofit post-quantum attestation，完整 PQC 支持将从 Diamond Rapids 开始。公开来源尚未描述针对 P-256 的具体实用攻击，也没有展示从公钥恢复私钥的可复现实证。",
+        "why_it_matters": "TEE 私有订单流的安全不能只看内存加密，还取决于谁能证明 VM 身份和启动的软件。若 attestation 签名曲线需要快速迁移，旧硬件可能无法仅靠软件修补，Flashbox 的信任模型就会更依赖运营方控制、证书迁移和新硬件部署。对 MEV 市场而言，这影响的是私有订单流的可验证性与运营集中度，而不是已经证实的 bundle 泄露或资金损失。",
+        "new_since_last_summary": "此前日报没有覆盖 12 月密码学警讯对具体 MEV 基础设施的映射。本期新增的是 Flashbots 对 Flashbox 各加密层、当前订单流依赖关系和硬件迁移约束的产品级说明；没有新增已发生攻击、密钥泄露或订单流被窃证据。",
+        "what_to_watch": "关注 Flashbots 是否发布 endpoint 与 attestation key 的迁移时间表、是否把订单流准入改为可独立验证的 attestation、Google Cloud 是否提供 Diamond Rapids 或等效 PQC 平台，以及浏览器、CA、Intel 或美国机构是否公布可复核的 P-256 技术细节；在此之前应把最坏情景规划与已证实漏洞分开。",
+        "impact_label": "uncertain",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-15T10:35:25.000Z",
+        "last_updated_at": "2026-12-15T10:35:25.000Z",
+        "citations": [
+          {
+            "source_id": "flashbots-collective",
+            "title": "Flashbox and the December 2026 cryptography announcements",
+            "url": "https://collective.flashbots.net/t/flashbox-and-the-december-2026-cryptography-announcements/6173",
+            "publisher": "Flashbots Collective",
+            "published_at": "2026-12-15T10:35:25.000Z",
+            "retrieved_at": "2026-12-15T14:35:45.538Z",
+            "tier": 3
+          },
+          {
+            "source_id": "intel-community-pqc-tdx-attestation",
+            "title": "Post-quantum signatures for SGX/TDX DCAP attestation: planned, and when?",
+            "url": "https://community.intel.com/t/post-quantum-signatures-for-sgx-tdx-dcap-attestation-planned-and-when/144115",
+            "publisher": "Intel Community",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "id": "occ-genius-act-stablecoin-applications-2026-12-14",
+        "event_id": "event-96591361d8b98a5ac0bedefd",
+        "topic": "regulation",
+        "headline": "OCC 开始受理 GENIUS Act 稳定币许可与 waiver 申请",
+        "what_happened": "OCC 12 月 14 日宣布，现已受理 GENIUS Act 下的 payment stablecoin issuer 许可申请与 waiver 请求，并发布对应 Licensing Manual。自 2027 年 1 月 18 日起，在美国发行支付型稳定币原则上必须成为 permitted payment stablecoin issuer；已有发行人若在该日有 substantially complete application 待审，可书面请求暂时豁免 prior approval 等要求。OCC 表示，对当前已在美国实际运营、具备治理、合规和风险管理体系的发行人，通常预期批准 prior approval requirement 的 waiver，除非审查发现更有力的拒绝理由；这不是对任何具体发行人的预批准。",
+        "why_it_matters": "稳定币监管从最终规则进入牌照迁移和个案审查阶段。短期关键不再只是储备、赎回和合规规则写了什么，而是现有发行人能否及时形成完整申请、获得过渡豁免并避免 1 月 18 日后的运营中断。waiver 的个案性也意味着市场不能把受理窗口等同于所有现有稳定币自动获得继续经营权。",
+        "new_since_last_summary": "此前日报覆盖了 GENIUS Act 规则与 FDIC/OCC 的监管框架，本期新增的是 OCC 正式开放申请和 waiver 提交渠道，并给出过渡豁免的审查预期与期限机制；尚未出现具体发行人获批。",
+        "what_to_watch": "关注哪些银行子公司、非银行或境外发行人公开提交申请，OCC 是否在 1 月 18 日前作出 waiver 决定，以及申请材料如何落实储备、赎回、AML/sanctions、治理与风险管理要求；同时观察州级和其他联邦监管路径是否形成差异。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-14T15:32:00-05:00",
+        "last_updated_at": "2026-12-14T15:32:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+            "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+            "publisher": "The Block",
+            "published_at": "2026-12-14T15:32:00-05:00",
+            "retrieved_at": "2026-12-15T14:03:14Z",
+            "tier": 2
+          },
+          {
+            "source_id": "occ-bulletin-2026-65",
+            "title": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests",
+            "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html",
+            "publisher": "Office of the Comptroller of the Currency",
+            "published_at": "2026-12-14T00:00:00-05:00",
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "firedancer-v26-11-4-block-size-guard-2026-12-14",
+        "event_id": "event-0fa61c7c5d3d2d2fb2e7efb6",
+        "topic": "market_structure",
+        "headline": "Firedancer v26.11.4 为产出区块加入跨客户端大小保护",
+        "what_happened": "Firedancer 发布标注为 mainnet ready 的 v26.11.4，新增 `[tiles.pack] max_block_size_kib` 配置项以限制验证者产出区块的大小。发布说明称新的默认上限用于防止 Firedancer 产出其他非 Firedancer 验证者无法处理和确认的大区块。官方 release 未在说明中给出验证者采用率、全网部署状态或该保护已在主网触发的事件数据。",
+        "why_it_matters": "多客户端网络的性能提升只有在区块仍处于其他客户端可处理的共同边界内才安全。默认上限把跨客户端兼容性从运营约定变成产块路径的显式保护，有助于降低高吞吐配置导致确认分裂或落块失败的风险；但实际效果取决于 Firedancer 验证者升级和配置分布。",
+        "new_since_last_summary": "12 月 9 日日报已覆盖 v26.11.3 的 feature key 兼容性，本期 v26.11.4 的新增点是产块大小边界，不是重复版本号，也不代表任何新 Solana feature 已激活。",
+        "what_to_watch": "关注主网验证者升级比例、默认上限的具体取值与是否被运营方覆盖、是否出现大区块被拒或确认延迟的遥测，以及 Agave/Jito-Solana 对共同区块边界的说明；没有这些数据前，不把 release 视为已证明的全网执行质量改善。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-14T16:06:18Z",
+        "last_updated_at": "2026-12-14T16:06:18Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Firedancer Mainnet Release v26.11.4",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.4",
+            "publisher": "Firedancer",
+            "published_at": "2026-12-14T16:06:18Z",
+            "retrieved_at": "2026-12-15T14:03:14Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "美国 11 月 PPI：能源拖低总指数，服务与核心压力仍偏强",
+        "direction": "mixed",
+        "explanation": "BLS 报告 11 月 final demand PPI 环比下降 0.1%、同比上升 5.7%。总指数回落主要来自 final demand goods 下跌 1.4%，其中能源下跌 6.8%、汽油下跌 15.6%；与此同时 final demand services 上升 0.5%，剔除食品、能源与贸易服务的指标环比上升 0.4%、同比上升 4.9%。因此本月数据同时显示能源缓和和更广泛服务/核心价格黏性，不能只用 headline 下跌推断生产端通胀全面降温。",
+        "citations": [
+          {
+            "source_id": "bls-ppi-november-2026",
+            "title": "Producer Price Index News Release - November 2026",
+            "url": "https://www.bls.gov/news.release/ppi.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": "2026-12-15T08:30:00-05:00",
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-16",
+        "title": "Eurostat 公布 11 月 HICP 与三季度 labour cost index",
+        "topic": "欧元区通胀与工资成本",
+        "why_watch": "Eurostat 日历列出 12 月 16 日发布 11 月 HICP 和三季度 labour cost index。两项数据可分别检验消费价格与工资成本压力，并为次日 ECB 决策提供最新背景；发布日程本身不预示数据方向。",
+        "citations": [
+          {
+            "source_id": "eurostat-euro-indicators-calendar-2026-12",
+            "title": "Release calendar for Euro indicators",
+            "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定与 Eurosystem staff projections",
+        "topic": "欧元区利率、通胀与增长路径",
+        "why_watch": "ECB 定于 14:15 CET 公布货币政策决定，14:45 举行记者会，并在 15:45 发布 Eurosystem staff macroeconomic projections。需关注利率路径、通胀与增长预测以及与美英政策的分化；会议安排不构成方向预测。",
+        "citations": [
+          {
+            "source_id": "ecb-weekly-calendar-2026-12-14",
+            "title": "Weekly schedule",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "英国央行公布 12 月 MPC 决议与会议纪要",
+        "topic": "英国利率、通胀与政策分歧",
+        "why_watch": "Bank of England 定于 12 月 17 日发布 Monetary Policy Summary 与会议纪要。需观察当前 4% Bank Rate、通胀风险和委员分歧是否变化，以及英国政策与美欧路径的相对差异；日程不构成加息或降息预测。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-dates-2026-2027",
+            "title": "Monetary Policy Committee dates for 2026 and 2027",
+            "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 合并发布三季度 U.S. International Transactions and Investment Position。需观察经常账户、跨境资本流和资产估值变化，作为美元融资与外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule/",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T14:38:15Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave 同日收紧 volatile borrowing 并调整多项 V3 cap，仍待治理或 Risk Steward 执行",
+        "evidence": "LlamaRisk 一份 Risk Steward 建议拟把 Aave V3 Core 的 cbETH supply cap 从 4,960 提至 9,500，同时把 weETH supply cap 从 150 万降至 140 万、USDC borrow cap 从 29 亿降至 27.5 亿，并把 Avalanche 的 sAVAX supply cap 从 620 万降至 600 万。另一份 Direct-to-AIP 提议关闭 Ethereum Core 的 LINK、BNB Chain 的 WBNB、Gnosis 的 GNO 和 Avalanche 部分场景的 WAVAX 新借款，同时保留 WAVAX 在相关 E-Mode/Spoke 的特定用途。",
+        "uncertainty": "两份论坛材料描述的是待执行建议或 AIP 路径；本次补查没有取得对应治理执行交易、Risk Steward transaction hash 或执行后 reserve configuration。现有债务处理、E-Mode 例外与跨链 payload 需要按最终执行逐项核对，不能把提议值写成已经生效。",
+        "what_would_confirm": "Aave governance execution、Risk Steward 交易哈希和各链配置器事件，以及执行后 reserve configuration 同时显示新的 cap 与 borrowingEnabled 状态；若最终 payload 与论坛说明不同，以链上执行为准。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.15",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-15/26775",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-15T10:42:23.000Z",
+            "retrieved_at": "2026-12-15T14:35:46.205Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "[Direct-to-AIP] Disable Borrowing of LINK, WAVAX, WBNB and GNO",
+            "url": "https://governance.aave.com/t/direct-to-aip-disable-borrowing-of-link-wavax-wbnb-and-gno/26776",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-15T12:59:36.000Z",
+            "retrieved_at": "2026-12-15T14:35:46.205Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 14 个成功、3 个返回 304、0 个失败；采集新增 19 份文档、80 份重复文档，893 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：4 条记录全部为重复项、0 条新插入，覆盖 3 个 source group。核心条目保留了候选包内 citation；补查来源只用于核对官方执行状态、关键数字和证据边界。",
+        "Solana MEV：Jito-Solana feed 抓取成功但只有重复或过期记录，Jito governance 窗口内无新文档；未发现新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、执行质量、验证者收入或采用证据。Flashbox 条目属于 Ethereum MEV/TEE 基础设施，不能替代 Solana MEV 覆盖。",
+        "Solana DeFi：Jupiter research 与 Syndica research 抓取成功但窗口内无新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade、JitoSOL 等重点场景未发现达到核心门槛的新执行、参数落地或安全事件。Hylo 事件没有新的赔付、资金返还或重启证据，不重复收录。",
+        "Solana 网络/客户端：solana-status 抓取成功但记录均在窗口外，agave-releases 返回 304；Firedancer feed 没有窗口内新文档，但 Discovery 提供并经官方 GitHub release 核对了 v26.11.4。该版本仅证明 mainnet-ready 软件发布和默认区块大小保护，不证明验证者采用、feature activation 或实际执行质量改善。",
+        "Flashbox/TDX 条目保持 unverified：Flashbots 对自身产品的结构说明与 Intel 员工对硬件路线的公开回答相互补充，但没有公开的密码分析细节、实用私钥恢复、密钥泄露或订单流攻击证据。OCC 条目也保持候选的 unverified 标签，尽管受理窗口与 waiver 机制已由官方 bulletin 核对；尚无具体发行人获批。",
+        "今日宏观补查使用 BLS 11 月 PPI；未来七天官方日历覆盖 Eurostat 11 月 HICP/三季度 labour costs、ECB 决议与 staff projections、Bank of England MPC 决议，以及 BEA 三季度国际交易和国际投资头寸。",
+        "GDACS feed 共 192 个记录，其中 188 个 Green、4 个 Orange、0 个 Red。四个 Orange 均为结束日期 12 月 13 日的长期干旱，Central America 与 Northern South America/Panama Isthmus 仍标记 current，East Africa/Central Sahel 与 Europe 已非 current。会宁地震仍列 Green，但新华社确认 62 人遇难，故本期依据事后人道影响列为 watch，并明确没有证据支持全国能源或供应链冲击。",
+        "覆盖维持 partial 而非 complete：Solana MEV、DeFi 与客户端仍缺少采用和执行遥测；Flashbox 密码学警讯没有公开可复现攻击；Aave 参数调整也尚未取得链上执行凭证。"
+      ]
+    }
+  }
+}
