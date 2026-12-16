@@ -1,0 +1,245 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-16-daniel-default-v1",
+    "edition_date": "2026-12-16",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-15T15:00:00.000Z",
+      "end": "2026-12-16T15:00:00.000Z",
+      "catchup_start": "2026-12-09T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-16T14:31:29Z",
+    "published_at": "2026-12-16T14:34:35.958Z",
+    "run_id": "candidates-2026-12-16-db6fe4a4-cc50-48d0-9fbb-d4047afcd480",
+    "executive_summary": "今天最重要的结构性变化分别落在旧授权风险、Solana 客户端演进和稳定币监管落地。PoolTogether 旧版 Pods 的管理权限被滥用后，攻击者通过历史 DAI/USDC allowance 从用户钱包转走资产；风险来自 2019—2020 年遗留合约与仍有效授权，公开材料没有显示当前版本被攻破。Solana 方面，Firedancer v26.12.0 增加回放可视化、无需重启的 shred 转发配置、快照与执行性能改进，并调整 bundle 启用前提，但它明确是 Testnet pre-release，不能据此推断主网采用或功能激活。补录的 FDIC GENIUS Act 最终规则把 FDIC 监管银行子公司发行支付型稳定币的申请、储备、赎回、资本、风险管理和托管要求推进到 2027 年 1 月 18 日生效阶段；AML/CFT、客户识别和具体报表仍有后续规则或表格待完成。宏观上，纽约联储 Williams 认为通胀风险仍偏上行，并预计 2027 年可能需要进一步收紧，但这是个人展望，不是新的 FOMC 决定。",
+    "risk_alerts": [
+      {
+        "id": "pooltogether-legacy-pod-allowance-drain-2026-12-15",
+        "event_id": "event-ecb8771c7093a38ba6d6019b",
+        "topic": "crypto_security",
+        "headline": "PoolTogether 旧版 Pod 管理权限被滥用，历史授权仍构成持续风险",
+        "what_happened": "候选来源引述 Defimon Alerts 称，PoolTogether 旧版 Pod 代理被恶意升级为 Multicall3，并通过用户历史 USDC 授权转走约 142,180 美元。Revoke.cash 的后续时间线称，12 月 15 日 12:55 UTC，旧部署账户签署 EIP-7702 authorization，将账户关联到任何人都可调用的 Multicall3；同一区块内两个 Pods 被升级并损失约 8,000 美元，随后三名攻击者在 14:47—14:52 UTC 通过旧授权从 55 个钱包转走 142,388 USDC、从 441 个钱包转走 14,655 DAI。其页面估计合计约 165,000 美元被盗，并称约 1,460 个授权、涉及 1,345 个钱包仍然有效。公开证据指向 2019—2020 年遗留合约和旧部署账户，不支持认定 PoolTogether 当前版本被攻破。",
+        "why_it_matters": "这不是单个合约余额耗尽后自然结束的事件：只要旧 Pods 或相关遗留合约仍保有 allowance，未来进入用户钱包的 DAI 或 USDC 也可能被转走。它再次说明协议迁移不会自动撤销用户授权，遗留 ProxyAdmin、部署密钥和 allowance 会把已经停用的产品变成长期攻击面；但精确私钥失陷原因、攻击者归属和最终损失仍未由项目方完整披露。",
+        "new_since_last_summary": "上一期没有覆盖该事件。本期新增的是 Revoke.cash 对 EIP-7702 authorization、两阶段资产转移、受影响钱包与仍有效授权数量的链上时间线；候选原始证据状态仍为 unverified，因此没有把二级调查写成项目方确认的最终事故报告。",
+        "what_to_watch": "关注 PoolTogether 是否发布正式事故说明、确认旧部署账户和 ProxyAdmin 的控制权处置，剩余授权数量是否快速下降，以及未知地址控制的另外六个遗留合约是否继续转移资产；受影响用户应以项目方和可信授权检查工具公布的合约清单核对并撤销授权。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-15T16:17:00Z",
+        "last_updated_at": "2026-12-15T16:17:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-tozvan-com",
+            "title": "PoolTogether proxy upgrade enables $142K USDC theft, Defimon Alerts (Decurity) says",
+            "url": "https://tozvan.com/hacks/pooltogether-usdc-theft-proxy-upgrade",
+            "publisher": "Tozvan",
+            "published_at": "2026-12-15T16:17:00Z",
+            "retrieved_at": "2026-12-16T14:08:21Z",
+            "tier": 2
+          },
+          {
+            "source_id": "revoke-cash-pooltogether-pod-hack-2026",
+            "title": "2026 PoolTogether Pod Hack: Check If You're Affected",
+            "url": "https://revoke.cash/exploits/pooltogether",
+            "publisher": "Revoke.cash",
+            "published_at": null,
+            "retrieved_at": "2026-12-16T14:31:29Z",
+            "tier": 2
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "firedancer-testnet-v26-12-0-2026-12-15",
+        "event_id": "event-8d12d008919ef9ae7fb0beee",
+        "topic": "market_structure",
+        "headline": "Firedancer v26.12.0 扩展测试网执行与运维能力，主网采用仍未验证",
+        "what_happened": "Firedancer 发布 v26.12.0 Testnet pre-release，并明确不建议用于 Mainnet。版本新增 GUI replay 页面以展示 shred 处理和交易执行，加入无需重启验证者即可追加 shred 转发地址的 `firedancer add-shred-destination` 命令，改进快照广播、下载、区块回放和交易执行，并为 iavf kernel-bypass networking 增加 VLAN 与 virtual function 选择。发布说明还称其支持包括 `alpenglow_fast_leader_handover` 在内的 Solana 2.0 features；启用 bundles 现在要求 `[tiles.pack] use_consumed_cus = true`，同时 rotor 指标已改名为 repair，两个旧配置键不再支持。",
+        "why_it_matters": "回放可视化和无需重启的 shred 转发配置有助于验证者诊断执行路径、调整网络拓扑并缩短故障定位时间；快照、回放与交易执行改进若在主网成熟，可能影响节点恢复速度和交易落地质量。bundle 的新配置前提也直接关系 Jito/MEV 运营配置是否正确。不过这些都是测试网软件能力，版本存在不等于验证者采用、相关 feature 已激活或执行质量已经改善。",
+        "new_since_last_summary": "上一期覆盖的是 mainnet-ready v26.11.4 的跨客户端区块大小保护。本期 v26.12.0 的新增点是测试网回放可视化、动态 shred 转发、快照与执行改进以及 bundle 配置前提；它不是 v26.11.4 已在主网产生效果的后续证据。",
+        "what_to_watch": "关注 v26.12 系列是否进入 mainnet-ready release、测试网故障与性能数据、`use_consumed_cus` 对 bundle packing 和费用计量的实际影响、监控指标与配置迁移是否引发运营问题，以及快速 leader handover 等 feature 的正式激活状态；没有主网版本和采用遥测前，不把测试网发布等同于网络升级。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-15T23:34:17Z",
+        "last_updated_at": "2026-12-15T23:34:17Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Firedancer Testnet Release v26.12.0",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.0",
+            "publisher": "Firedancer",
+            "published_at": "2026-12-15T23:34:17Z",
+            "retrieved_at": "2026-12-16T14:08:21Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [
+      {
+        "id": "fdic-genius-act-final-rule-2026-12-10",
+        "event_id": "event-295b0867a1ec3d0e326bd981",
+        "topic": "regulation",
+        "headline": "FDIC 定稿 GENIUS Act 稳定币规则，银行子公司发行框架将于 1 月生效",
+        "what_happened": "FDIC 12 月 10 日通过并在 Federal Register 公布合并最终规则，为 FDIC 监管的 insured depository institutions 通过子公司申请发行支付型稳定币建立审批流程，并对获批的 permitted payment stablecoin issuers 设定储备、赎回、资本、风险管理、披露和定期报告要求；规则也覆盖银行提供支付型稳定币托管与 safekeeping、相关资本处理、作为稳定币储备的银行存款保险口径，以及 tokenized deposits 的记录与转移。最终规则明确支付型稳定币本身不受 FDIC 存款保险保障，并定于 2027 年 1 月 18 日生效。",
+        "why_it_matters": "该规则把 GENIUS Act 对银行系稳定币发行人的要求从提案推进到可申请、可审查和可监督的执行框架，并影响发行主体结构、储备托管、资本成本和用户披露。与此同时，FDIC 尚未在这份合并规则中完成把发行人作为 BSA financial institution 的 AML/CFT 规则，联合 customer identification program 规则和具体报告表格也仍待后续完成，因此 1 月生效并不代表全部合规细节已经封闭。",
+        "new_since_last_summary": "12 月 15 日日报覆盖了 OCC 开放 GENIUS Act 许可与 waiver 申请；本条补录的是 FDIC 对其监管银行子公司和相关托管机构的最终规则。候选在 12 月 10 日进入补录窗口，当时官方页面未被候选生成流程直接读取；本期用 Federal Register 原文补齐规则范围和生效日，但按候选状态保留 unverified 标签。",
+        "what_to_watch": "关注首批 FDIC 监管银行是否提交发行申请，FDIC 如何审查储备变现、赎回流动性、资本扣减和第三方技术风险，以及 AML/CFT、联合 CIP 和周度/季度报告表格何时最终定稿；还需比较 FDIC 与 OCC 路径在收益安排、tokenized deposits 和跨监管机构迁移上的差异。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-10T12:31:00-05:00",
+        "last_updated_at": "2026-12-10T12:31:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-americanbanker-com",
+            "title": "FDIC finalizes GENIUS Act stablecoin rules",
+            "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+            "publisher": "American Banker",
+            "published_at": "2026-12-10T12:31:00-05:00",
+            "retrieved_at": "2026-12-11T13:58:28Z",
+            "tier": 2
+          },
+          {
+            "source_id": "federal-register-2026-25361",
+            "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards",
+            "url": "https://public-inspection.federalregister.gov/2026-25361.pdf",
+            "publisher": "Federal Deposit Insurance Corporation / Federal Register",
+            "published_at": "2026-12-14T00:00:00-05:00",
+            "retrieved_at": "2026-12-16T14:31:29Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-10",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "Williams：美国增长与就业仍稳健，但通胀风险偏上行",
+        "direction": "tightening",
+        "explanation": "纽约联储主席 John Williams 12 月 15 日表示，实际 GDP 增长强劲、劳动力市场稳健，通胀却持续过高且风险偏上行；他支持近期把联邦基金利率目标区间提高 25 个基点至 4%—4.25%，并假设 2027 年可能还需要进一步收紧。他预计 2027 年实际 GDP 增长 2.5%、通胀约 2.5%，到 2029 年回到 2%。这反映其个人政策与经济展望，不是新的 FOMC 决议，也不保证未来加息路径。",
+        "citations": [
+          {
+            "source_id": "discovery-tellerwindow-newyorkfed-org",
+            "title": "Key Takeaways from President Williams’s Speech on the Economic Outlook and Monetary Policy",
+            "url": "https://tellerwindow.newyorkfed.org/2026/12/15/key-takeaways-from-president-williamss-speech-on-the-economic-outlook-and-monetary-policy-29/",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": "2026-12-15T18:15:58Z",
+            "retrieved_at": "2026-12-16T14:08:21Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-17",
+        "title": "ECB 公布货币政策决定与 Eurosystem staff projections",
+        "topic": "欧元区利率、通胀与增长路径",
+        "why_watch": "ECB 定于 14:15 CET 公布货币政策决定，14:45 举行记者会，并在 15:45 发布 Eurosystem staff macroeconomic projections。需关注利率路径、通胀与增长预测，以及与美国和英国政策的分化；会议日程本身不构成方向预测。",
+        "citations": [
+          {
+            "source_id": "ecb-weekly-calendar-2026-12-16",
+            "title": "Weekly schedule",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publisher": "European Central Bank",
+            "published_at": null,
+            "retrieved_at": "2026-12-16T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "英国央行公布 12 月 MPC 决议与会议纪要",
+        "topic": "英国利率与政策分歧",
+        "why_watch": "Bank of England 定于 12 月 17 日发布 Monetary Policy Summary 与会议纪要，当前页面列示 Bank Rate 为 4%。需观察通胀风险、委员投票和政策指引是否变化，以及英国路径与美欧的相对差异；日程不构成加息或降息预测。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-dates-2026-2027",
+            "title": "Monetary Policy Committee dates for 2026 and 2027",
+            "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+            "publisher": "Bank of England",
+            "published_at": null,
+            "retrieved_at": "2026-12-16T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 合并发布三季度 U.S. International Transactions and Investment Position。需观察经常账户、跨境资本流和资产估值变化，作为美元融资与外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule/",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-16T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE",
+        "why_watch": "BEA 日程列出 12 月 23 日 08:30 ET 同时发布三季度 GDP third estimate、行业与州 GDP、企业利润，以及 11 月 Personal Income and Outlays。前者检验增长构成修订，后者更新收入、消费与 PCE 通胀路径；同日多份数据发布可能带来较大修订噪声。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule/",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-16T14:31:29Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave V3 Horizon 拟下调 RLUSD 利率曲线斜率，尚待 Risk Steward 执行",
+        "evidence": "LlamaRisk 建议把 Aave V3 Horizon 的 RLUSD `variableRateSlope1` 从 5.00% 下调至 4.50%，保持 90% optimal usage、0% base variable borrow rate 和 25% slope2 不变。按论坛给出的 69.32% 利用率，变更后的 variable borrow APR 将由 3.85% 降至 3.47%；原 3.85% 借款利率要到约 77.02% 利用率才会出现。",
+        "uncertainty": "论坛说明是 Risk Steward 建议，并称后续将实施；本次补查没有取得执行交易哈希、配置器事件或执行后的 reserve configuration。利用率和预计 APR 也只是帖子时点口径，不能写成持续结果。",
+        "what_would_confirm": "Risk Steward 交易哈希、链上配置事件和执行后 Horizon RLUSD reserve data 同时显示 slope1 为 4.50%，并可观察利用率、借款需求和供应利率是否按预期变化；若最终 payload 不同，以链上执行为准。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: IRM Changes on Aave V3 / 2026.12.16",
+            "url": "https://governance.aave.com/t/risk-stewards-irm-changes-on-aave-v3-2026-12-16/26787",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-16T14:04:47.000Z",
+            "retrieved_at": "2026-12-16T14:29:07.200Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304、0 个失败；采集新增 32 份文档、56 份重复文档，231 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：3 条记录全部为重复项、0 条新插入，覆盖 3 个 source group。核心条目保留了候选包内 citation；补查来源只用于核对官方版本性质、事故时间线、监管规则和日历。",
+        "Solana MEV：Jito-Solana release feed 返回 304，Jito governance 抓取成功但窗口内无新文档；未发现新的 BAM、bundle/tip、private orderflow、sandwich/backrunning、执行质量、验证者收入或采用证据。Firedancer v26.12.0 只给出 bundle 配置前提，不能替代实际 MEV 执行与收益遥测。",
+        "Solana DeFi：Jupiter research 与 Syndica research 抓取成功但窗口内无新文档；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade、JitoSOL 等重点场景未发现达到核心门槛的新执行、参数落地或安全事件。PoolTogether 属于 Ethereum 遗留合约风险，不能替代 Solana DeFi 覆盖。",
+        "Solana 网络/客户端：solana-status 抓取成功但记录均在窗口外，Agave 与 Jito-Solana release feed 返回 304，Firedancer feed 的窗口内记录为空；Discovery 提供并经官方 GitHub release 核对了 v26.12.0。该版本明确是 Testnet pre-release，不证明主网采用、feature activation、bundle 生产配置迁移或实际执行质量改善。",
+        "PoolTogether 风险条目保持 unverified：候选二级来源与 Revoke.cash 的链上时间线相互补充，但项目方尚未发布本次补查可访问的完整事故报告，旧部署账户为何签署 EIP-7702 authorization、未知地址归属和最终损失仍未完全独立核验。",
+        "FDIC 补录条目保持候选的 unverified 标签：Federal Register 原文确认最终规则范围与 2027 年 1 月 18 日生效日，但收益安排、AML/CFT、联合 CIP、具体报表和后续 tokenized deposit 指引仍需分别跟踪，不能把尚未完成的规则写成已定稿。",
+        "今日宏观补查使用纽约联储 Williams 演讲；未来七天官方日历覆盖 ECB 决议与 staff projections、Bank of England MPC 决议、BEA 三季度国际交易与国际投资头寸，以及 BEA 三季度 GDP 三次估值和 11 月个人收入与支出。",
+        "GDACS feed 共 215 个记录，其中 211 个 Green、4 个 Orange、0 个 Red。四个 Orange 均为持续数月至数年的干旱，结束日期为 12 月 14 日；Kanlaon 火山记录为 Green aviation alert。未发现达到高等级突发风险门槛的新事件，因此没有把 Kanlaon 单独列入风险警报。",
+        "覆盖维持 partial 而非 complete：Solana MEV、DeFi 与客户端仍缺少采用和执行遥测；PoolTogether 仍缺项目方完整事故复盘；Aave IRM 建议也尚未取得链上执行凭证。"
+      ]
+    }
+  }
+}
