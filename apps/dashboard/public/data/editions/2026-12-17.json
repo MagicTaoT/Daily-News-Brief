@@ -1,0 +1,222 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-17-daniel-default-v1",
+    "edition_date": "2026-12-17",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-16T15:00:00.000Z",
+      "end": "2026-12-17T15:00:00.000Z",
+      "catchup_start": "2026-12-10T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-17T14:40:11Z",
+    "published_at": "2026-12-17T14:43:16.865Z",
+    "run_id": "candidates-2026-12-17-ea8f6082-d2a2-4744-a003-c69eeb6c5aa9",
+    "executive_summary": "今天的主线是货币政策重新收紧与 Solana MEV 客户端运维同时推进。ECB 因持续能源冲击加息 25 个基点，并把存款机制利率提高到 2.75%；英国央行则以 5 比 4 维持 4%，但四名委员支持加息，显示欧洲政策分化来自相同的能源与通胀压力。Solana 方面，Jito-Solana v4.5.1-jito 默认通过 BAM Registry 选择低 RTT 节点并使用 TLS/gRPC，同时修复 bundle tip receiver 与锁限制问题；然而 GitHub 仍将其标记为 pre-release，发布不等于验证者采用或执行质量已经改善。欧洲理事会另正式任命 Pablo Hernández de Cos 于 2027 年 2 月接替 Christine Lagarde，政策连续性与领导层变化需要与当日利率决定分开理解。主要不确定性在于客户端采用与回滚准备、能源冲击的二轮通胀效应，以及新任 ECB 领导层的实际反应函数。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "jito-solana-v4-5-1-bam-registry-2026-12-16",
+        "event_id": "event-f4e5f104fe9beaa6c76b7bfd",
+        "topic": "mev",
+        "headline": "Jito-Solana v4.5.1 改写 BAM 连接与 bundle 执行路径，采用和回滚风险待验证",
+        "what_happened": "Jito-Solana 发布 v4.5.1-jito，GitHub 名称为 Mainnet，但仍标记为 pre-release。相对 v4.5.0-jito，主网和测试网节点的传统 `--bam-url` 默认会被对应 BAM Registry 覆盖，由 Registry 选择对验证者 RTT 最低的 BAM 节点，并通过 HTTPS、TLS 与 gRPC 端口 50056 连接；运营者可用新的 `--bam-direct` 固定节点，空 `--bam-url` 仍可关闭 BAM。版本还修复 BundleStage 在不可重试 tip crank 失败后继续使用过期 tip receiver、bundle 锁限制未按 working bank 检查的问题，并降低 BAM 解析与响应的内存分配。它同时纳入 Agave v4.5.1 的 entry 字节预算、账户写缓存统计、快照 manifest 与运行时改动。",
+        "why_it_matters": "BAM 节点自动择优和默认加密连接会改变验证者连接私有订单流基础设施的运维方式，理论上可降低错误选点与明文链路风险；tip receiver 和锁限制修复则直接关系 bundle 是否在正确银行状态下执行。另一方面，传统 BAM DNS URL 计划于 2027 年 2 月 1 日弃用，端口与 TLS 配置错误可能造成连接中断；v4.5.1 写出的快照不再包含 stakes 字段，直接回滚到 v4.4.x 会在快照 slot 停滞，必须使用 v4.5.0 或更早快照。这些是发布说明与兼容性约束，不是全网采用、bundle 成功率或验证者收益改善的实测结论。",
+        "new_since_last_summary": "上一期覆盖 Firedancer v26.12.0 的测试网回放、shred 转发和 bundle 配置前提；本期新增的是 Jito-Solana 主线中的 BAM Registry/TLS 默认路径、bundle tip receiver 与锁限制修复，以及 Agave v4.5.1 快照回滚约束。两者均不能被写成主网功能已经普遍激活。",
+        "what_to_watch": "关注 Jito 是否移除 pre-release 标记、主网验证者采用比例、Registry 与端口 50056 的连接失败率、bundle 落地和 tip receiver 错误是否下降，以及运营者是否准备兼容的 v4.5.0 快照以应对回滚；没有采用与执行遥测前，不把版本发布等同于 MEV 市场结构已经改变。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-16T18:35:16Z",
+        "last_updated_at": "2026-12-16T18:35:16Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Mainnet - v4.5.1-jito",
+            "url": "https://github.com/jito-foundation/jito-solana/releases/tag/v4.5.1-jito",
+            "publisher": "Anza",
+            "published_at": "2026-12-16T18:35:16Z",
+            "retrieved_at": "2026-12-17T14:01:34.192Z",
+            "tier": 1
+          },
+          {
+            "source_id": "discovery-github-com",
+            "title": "Release v4.5.1",
+            "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1",
+            "publisher": "Anza",
+            "published_at": "2026-12-16T16:07:38Z",
+            "retrieved_at": "2026-12-17T14:01:34.192Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "ecb-december-2026-rate-hike",
+        "event_id": "event-51109e5df70b7bf2505e3e4d",
+        "topic": "macro",
+        "headline": "ECB 因能源冲击加息 25 个基点，存款机制利率升至 2.75%",
+        "what_happened": "ECB Governing Council 12 月 17 日决定把三项关键利率上调 25 个基点；存款机制、主要再融资操作和边际贷款机制利率将于 12 月 23 日分别升至 2.75%、2.90% 和 3.15%。ECB 称 3 月开始的能源冲击比预期更持久，虽然对基础通胀和工资的传导目前有限，但完整影响仍在展开。新一轮 Eurosystem staff projections 预计 headline inflation 在 2026 和 2027 年均为 3.1%，2028 年为 2.3%，2029 年为 2.0%；2026 年实际 GDP 增长预测为 1.1%，2027—2029 年均为 1.4%。APP 与 PEPP 到期本金继续不再再投资。",
+        "why_it_matters": "这是对能源冲击二轮传导风险的预防性收紧，而不是对当前工资或核心通胀已经失控的确认。更高短端利率会继续抬升欧元融资成本，并可能影响银行信贷、主权利差和美元—欧元流动性配置；同时 ECB 明确不预先承诺利率路径，意味着后续决策仍取决于能源价格、工资与政策传导。通胀预测上修与增长下行风险并存，方向应标记为 mixed 而非单纯利多或利空。",
+        "new_since_last_summary": "上一期只把 12 月 17 日 ECB 会议列为未来日历。本期新增的是正式的 25 个基点加息、三项政策利率水平、上修后的通胀预测和继续缩表的资产组合路径。",
+        "what_to_watch": "关注 12 月 23 日新利率生效后的货币市场定价、能源成本向工资与服务通胀的传导、2027 年通胀是否继续高于目标，以及主权利差和银行融资条件是否出现无序收紧；还需区分当日决定与后续领导层换届。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-17T13:15:00.000Z",
+        "last_updated_at": "2026-12-17T13:15:00.000Z",
+        "citations": [
+          {
+            "source_id": "ecb-press",
+            "title": "Monetary policy decisions",
+            "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+            "publisher": "European Central Bank Press Releases",
+            "published_at": "2026-12-17T13:15:00.000Z",
+            "retrieved_at": "2026-12-17T14:36:27.201Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "ecb-president-de-cos-appointed-2026-12-16",
+        "event_id": "event-47891b23b0ff8f7b98dccb66",
+        "topic": "macro",
+        "headline": "欧洲理事会正式任命 Hernández de Cos 接任 ECB 行长",
+        "what_happened": "欧洲理事会正式任命 Pablo Hernández de Cos 为欧洲中央银行行长，任期将于 2027 年 2 月 8 日开始，接替 Christine Lagarde；同时任命 Laurence Boone 与 Markus Brunnermeier 为 ECB 执行委员会成员，分别于 2027 年 1 月 4 日和 6 月 1 日就任。这是正式人事决定，与 12 月 17 日 Governing Council 的加息决定属于不同事件。",
+        "why_it_matters": "ECB 行长和执行委员会人员更替会影响政策沟通、研究框架和危机反应，但正式任命本身不能推出未来利率立场。换届发生在能源冲击推高通胀、增长风险仍偏下行的阶段，市场将更重视新领导层如何平衡 2% 目标、金融稳定和跨成员国政策传导。",
+        "new_since_last_summary": "10 月 30 日日报已覆盖 Lagarde 提前离任的确认；本期新增的是继任者与两名执行委员会成员的正式任命和就任日期，而不是再次报道离任消息。",
+        "what_to_watch": "关注欧洲议会及 ECB 的后续程序信息、新任成员首次政策讲话，以及 2027 年 2 月交接前后的 forward guidance 是否保持连续；在其实际投票和讲话出现前，不根据履历预判鹰派或鸽派立场。",
+        "impact_label": "uncertain",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-16T22:45:00+01:00",
+        "last_updated_at": "2026-12-16T22:45:00+01:00",
+        "citations": [
+          {
+            "source_id": "discovery-consilium-europa-eu",
+            "title": "Pablo Hernández de Cos appointed President of the European Central Bank",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+            "publisher": "European Council",
+            "published_at": "2026-12-16T22:45:00+01:00",
+            "retrieved_at": "2026-12-17T14:01:34.192Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "BoE 以 5 比 4 维持 4%，加息分歧仍强",
+        "direction": "mixed",
+        "explanation": "Bank of England MPC 以 5 比 4 维持 Bank Rate 在 4%，四名委员支持加息 25 个基点至 4.25%。英国 11 月 CPI 与服务通胀分别为 3.6% 和 3.7%，均与前月持平；MPC 预计能源成本会把 CPI 在明年年中推至约 4%，但峰值低于 11 月预测。维持利率与接近半数委员主张加息并存，说明政策没有继续收紧，却仍保留明显的通胀上行偏向。",
+        "citations": [
+          {
+            "source_id": "boe-mpc-december-2026",
+            "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+            "publisher": "Bank of England",
+            "published_at": "2026-12-17T12:00:00Z",
+            "retrieved_at": "2026-12-17T14:40:11Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-18",
+        "title": "美国公布三季度国际交易与国际投资头寸",
+        "topic": "跨境资金流与美元外部头寸",
+        "why_watch": "BEA 定于 08:30 ET 合并发布三季度 U.S. International Transactions and Investment Position。需观察经常账户、跨境资本流和资产估值变化，作为美元融资与外部失衡的慢变量；季度数据滞后，不用于解释单日市场波动。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-17T14:40:11Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE",
+        "why_watch": "BEA 日程列出 08:30 ET 同时发布三季度 GDP third estimate、行业与州 GDP、企业利润，以及 11 月 Personal Income and Outlays。前者检验增长构成修订，后者更新收入、消费与 PCE 通胀路径；同日多份数据发布可能带来较大修订噪声。",
+        "citations": [
+          {
+            "source_id": "bea-2026-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-17T14:40:11Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "SIMD-0772 提议为 Alpenglow 增加后量子安全投票，仍处于开放评审",
+        "evidence": "Solana Foundation 的改进文档仓库出现题为 `SIMD 0772: Post Quantum Consensus Safety` 的 pull request，12 月 16 日创建，当前状态为 open。候选报道将其描述为在 Alpenglow 最终性之外增加可选的后量子安全投票信号。",
+        "uncertainty": "开放 PR 不是已接受 SIMD、实现合并或主网激活；候选中的 Q1 时间来自团队表态，不是协议承诺。当前补查只确认 PR 标题、时间和开放状态，没有主网 benchmark、客户端实现或 feature gate 证据。",
+        "what_would_confirm": "PR 合并并进入 accepted 状态，Agave 与 Firedancer 提交兼容实现，公开测试给出签名、带宽和投票延迟数据，随后出现明确的 feature activation 计划。",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "SIMD-0772 Would Add Post-Quantum Finality Votes to Solana's Alpenglow Consensus",
+            "url": "https://solanacompass.com/news/simd-0772-would-add-post-quantum-finality-votes-to-solanas-alpenglow-consensus",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-17T07:26:00Z",
+            "retrieved_at": "2026-12-17T14:01:34.192Z",
+            "tier": 2
+          },
+          {
+            "source_id": "solana-simd-pr-772",
+            "title": "SIMD 0772: Post Quantum Consensus Safety",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772",
+            "publisher": "Solana Foundation",
+            "published_at": "2026-12-16T22:08:09Z",
+            "retrieved_at": "2026-12-17T14:40:11Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "title": "Aave 提议以 DAO 资产关闭 52,964 WETH 缺口，尚未执行",
+        "evidence": "Aave Governance 的 Direct-to-AIP 帖子称，Aave DAO 将向 DeFi United 提供最多 39,639 ETH，配合其他参与方承诺后足以解决 4 月 rsETH 事件在 Aave V3 Core 形成的 52,964 WETH 缺口；帖子称资金来自 DAO 现有 ETH、BTC 与稳定币，不出售 AAVE，也不动用 Umbrella。",
+        "uncertainty": "这是治理帖子中的拟议贡献与财务陈述，不是已执行的 AIP、链上结算或经审计的坏账清零证明；贡献构成、其他参与方承诺和帖子所称 2026 年收入尚未在本次补查中独立核验。",
+        "what_would_confirm": "AIP 正式创建并通过、执行交易与资产转移可链上验证、V3 Core 缺口在结算后归零，并有独立财务或风险报告确认没有把损失转移到其他负债。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "[Direct-to-AIP] Closing the WETH Deficit on Aave V3 Ethereum Core",
+            "url": "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-17T13:05:37.000Z",
+            "retrieved_at": "2026-12-17T14:36:26.973Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304、0 个失败；采集新增 36 份文档、58 份重复文档，251 份因时间窗口被过滤。候选包注明窗口内没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入：7 条记录全部为重复项、0 条新插入，覆盖 5 个 source group。核心条目均保留候选包内 citation；补查一手页面只用于核对版本性质、政策细节、官方日历与告警等级。",
+        "Solana MEV：Discovery 提供 Jito-Solana v4.5.1-jito，官方 GitHub API 确认其仍为 pre-release，并补查了 BAM Registry、TLS、tip receiver、working-bank lock limit 与回滚说明。没有取得验证者采用比例、bundle 成功率、tip 分布、private orderflow、sandwich/backrunning 或收益变化，因此不能把发布写成执行质量已改善。",
+        "Solana DeFi：Jupiter research 与 Syndica research 抓取成功但窗口内无新文档；Flint Closed Alpha 仅有邀请制发布与二级来源，未达到核心门槛。Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 等重点场景未发现达到核心门槛的新执行、参数落地或安全事件。",
+        "Solana 网络/客户端：solana-status、Agave、Jito-Solana 与 Firedancer 的配置源没有窗口内文档，但 Discovery 捕获了 Agave/Jito 4.5.1。官方 release 同时标记 pre-release；发布说明不能证明全网部署、feature activation 或性能改善。SIMD-0772 仅为 open PR，后量子投票没有实现或激活证据。",
+        "宏观补查使用 ECB、Bank of England 和 BEA 官方页面。ECB 加息与 BoE 维持利率均为已公布决定；欧洲理事会继任任命与当日利率决定分开处理。BLS 自动访问返回 403，因此未来七天日历只列入本次能由 BEA 官方日程直接核实的 12 月 18 日和 23 日发布。",
+        "GDACS 最新官方 feed 含 246 条记录：242 条 Green、4 条 Orange、0 条 Red。4 条 Orange 全部为持续数月至数年的干旱，结束日期为 12 月 15 日；其中两条仍标记 current，但都不是 24 小时内新发的突发事件。Kanlaon 火山仍为 Green，未发现达到高等级突发风险门槛的新事件，因此 risk_alerts 为空。",
+        "Aave WETH 缺口与当日 V3/V4 cap 建议均是论坛提案或 Risk Steward 建议；未取得正式 AIP 执行、交易哈希或执行后 reserve configuration，故只保留为 weak signal 或不选。",
+        "覆盖维持 partial 而非 complete：Solana MEV、DeFi 与客户端仍缺少采用和执行遥测；Aave 缺口解决尚未链上执行；BLS 日历无法直接访问，但配置源采集本身没有失败。"
+      ]
+    }
+  }
+}
