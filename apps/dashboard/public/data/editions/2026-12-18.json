@@ -1,0 +1,128 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-18-daniel-default-v1",
+    "edition_date": "2026-12-18",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-17T15:00:00.000Z",
+      "end": "2026-12-18T15:00:00.000Z",
+      "catchup_start": "2026-12-11T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-18T14:33:10Z",
+    "published_at": "2026-12-18T14:35:18.644Z",
+    "run_id": "candidates-2026-12-18-629efe57-7a0a-4985-b028-9db831d00d6d",
+    "executive_summary": "今天最重要的结构性变化不是新的利率动作，而是 ECB 对抵押品框架的转向：12 月 18 日公开的非利率决定显示，Governing Council 已放弃把 CSRD 合规与欧元体系抵押品资格挂钩的计划，因为欧盟 Omnibus 简化方案显著缩小了 CSRD 覆盖范围。该决定降低了把可持续披露直接变成货币政策抵押品门槛的可能性，但 ECB 保留在立法框架发生重大变化时重审立场；它与前一日 25 个基点加息及 ECB 主席任命是不同事项。宏观上，ECB wage tracker 把 2027 年已签协议对应的 headline negotiated wage growth 指向 2.7%，高于 2026 年的 2.3%，但 2027 年覆盖率仅 30.6%，且下半年读数随覆盖下降而放缓，不能当作完整工资预测。Solana MEV、DeFi 与网络/客户端均没有达到核心门槛的新进展；Aave 的到期 PT supply cap 收缩和 X Layer flashloan 费豁免仍分别处于待执行与待投票阶段。GDACS 没有 Red 告警，唯一 current Orange 为持续已久的东南亚干旱，因此不制造突发风险条目。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "ecb-drops-csrd-collateral-link",
+        "event_id": "event-5ce9615321164d285869284e",
+        "topic": "macro",
+        "headline": "ECB 撤回把 CSRD 合规纳入欧元体系抵押品资格的计划",
+        "what_happened": "ECB 在 12 月 18 日发布的 Governing Council 非利率决定汇总中披露，委员会已于 11 月 27 日决定不再推进把 Corporate Sustainability Reporting Directive（CSRD）合规与欧元体系市场化资产和信用债权的抵押品资格挂钩。ECB 解释称，欧盟 Omnibus Simplification Package 显著缩小了 CSRD 的企业覆盖范围，导致预期受该规则约束的合格资产发行人和信用债务人数量大幅减少。该决定撤回 2022 年 7 月的相关宣布，并延续 2025 年 7 月已公布的延期；若未来立法框架发生重大变化，Governing Council 将重新审视立场。",
+        "why_it_matters": "欧元体系抵押品资格直接影响银行可用于央行担保融资的资产集合。放弃 CSRD 挂钩意味着可持续披露暂时不会成为这部分资产的额外准入门槛，降低了因披露范围收缩而产生的不一致和潜在抵押品碎片化；但这不等于 ECB 放弃全部气候相关风险措施，也不能据此推断银行融资条件会立即改变。结构上，它显示欧盟公司披露简化已经传导到货币政策执行框架。",
+        "new_since_last_summary": "上一期聚焦 ECB 加息 25 个基点、经济预测以及欧洲理事会对下一任 ECB 主席的任命。本次新增的是 12 月 18 日才公开的非利率决定，尤其是对 2022 年 CSRD—抵押品资格计划的正式撤回；决定本身在 11 月 27 日作出，不应写成 12 月 18 日当天的新加息或新流动性操作。",
+        "what_to_watch": "观察 ECB 是否更新与气候风险有关的抵押品、披露或估值文件，Omnibus 立法范围是否再次变化，以及银行和发行人是否因此调整资产发行与抵押品管理。还需区分该资格标准撤回与 ECB 其他气候措施、风险控制和 haircut 安排，等待具体操作文件或法律变化后再判断融资影响。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-18T14:00:00.000Z",
+        "last_updated_at": "2026-12-18T14:00:00.000Z",
+        "citations": [
+          {
+            "source_id": "ecb-press",
+            "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+            "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+            "publisher": "European Central Bank Press Releases",
+            "published_at": "2026-12-18T14:00:00.000Z",
+            "retrieved_at": "2026-12-18T14:30:08.126Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "欧元区已签工资协议的 2027 年信号",
+        "direction": "mixed",
+        "explanation": "ECB headline wage tracker 显示，已签集体协议对应的 negotiated wage growth 从 2026 年平均 2.3%升至 2027 年 2.7%；剔除一次性支付后的 2027 年平均为 2.8%。但 2027 年员工覆盖率只有 30.6%，从一季度 37.1%降至四季度 25.2%，而 headline 指标也从 3 月的 3.0%降至四季度 2.5%。因此年度均值受一次性支付基数效应影响，后半年放缓又伴随覆盖下降；该 tracker 不是工资预测，也不等于 ECB 对全部薪酬增长的正式预测。",
+        "citations": [
+          {
+            "source_id": "ecb-wage-tracker-2026-12-18",
+            "title": "ECB wage tracker at 2.7% in 2027",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+            "publisher": "European Central Bank",
+            "published_at": "2026-12-18T09:00:00Z",
+            "retrieved_at": "2026-12-18T14:33:10Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE 通胀",
+        "why_watch": "BEA 定于 08:30 ET 同时发布三季度 GDP 第三次估值（含产业、企业利润、州 GDP 与州个人收入）以及 11 月 Personal Income and Outlays。前者可检验第二次估值中实际 GDP 4.3%年化增速及企业利润是否被修订，后者包含 PCE 与核心 PCE 通胀、收入和消费，是判断美联储在 12 月加息后是否需要继续收紧的重要数据；同日发布不表示两套统计必然给出同一方向。",
+        "citations": [
+          {
+            "source_id": "bea-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-18T14:33:10Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave 收紧到期 PT 容量并拟扩大 X Layer 免手续费 flashloan 白名单，但均未完成执行",
+        "evidence": "LlamaRisk 建议把 Aave V3 Monad 的 PT-AUSD-17DEC2026 supply cap 从 60,000,000 降至 1，因为该 Pendle PT 已于 12 月 17 日到期并可按面值赎回，目的是阻止新的供应；帖子明确说将通过 Risk Steward 流程实施。另一项 Direct-to-AIP 拟把 X Layer margin trading 合约 0xacedfd0ebf69ee0cc1885c0c56e92b073008a0f9 加入 Aave V3 X Layer FlashBorrowers whitelist，以免除该合约的 flashloan fee，且不改 reserve 或风险参数。",
+        "uncertainty": "两项证据都来自 Aave 治理论坛的单一服务商来源。PT cap 变更缺 Risk Steward 执行交易和执行后链上参数；X Layer 提案仍写明先收集反馈、再进入 AIP voting，合约代码、安全审计、实际交易量与对独立 liquidator 的影响也未由独立来源核实。不能把建议、Direct-to-AIP 或预期成本下降写成已执行事实。",
+        "what_would_confirm": "等待 Risk Steward dashboard 与执行交易显示 PT supply cap 已变为 1；等待 X Layer AIP 编号、投票结果、跨链执行消息和 ACL_MANAGER 的 addFlashBorrower() 链上状态，并核对目标地址代码、审计、flashloan 使用量、借贷活动以及是否确实未用于 OKX/X Layer 自有 liquidation bots。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply Cap Reductions on Aave V3 / 2026.12.18",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-cap-reductions-on-aave-v3-2026-12-18/26804",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-18T14:07:03.000Z",
+            "retrieved_at": "2026-12-18T14:30:08.171Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "[Direct-to-AIP] Add Additional X Layer Contract to FlashBorrowers",
+            "url": "https://governance.aave.com/t/direct-to-aip-add-additional-x-layer-contract-to-flashborrowers/26801",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-17T17:26:33.000Z",
+            "retrieved_at": "2026-12-18T14:30:08.171Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304、0 个失败；采集新增 31 份文档、64 份重复文档，253 份因时间窗口被过滤。候选包注明当前窗口没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已导入，但报告含 0 条结果，因此没有伪造发现项。当前候选仅 3 条：ECB 非利率决定进入 must_read；两项 Aave 内容因尚未执行、影响范围有限且仅有治理论坛单一来源，合并为 weak signal。此前已在 12 月 17 日覆盖 ECB 加息、ECB 主席任命和 Jito-Solana v4.5.1-jito，不重复收入 catch_up。",
+        "Solana MEV：Jito governance 与 Jito-Solana release 在当前窗口没有新文档，Discovery 也无结果；未发现新的 BAM、bundle auction、tip、private orderflow、sandwich/backrunning、执行质量或 validator revenue 证据。上一期客户端发布不因今天仍可访问而重复构成新事件。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档，Discovery 也无结果；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地、采用或安全事件。Aave 更新属于 Monad 与 X Layer，不能拿来填补 Solana 空白。",
+        "Solana 网络/客户端：solana-status、Agave、Jito-Solana 与 Firedancer 在窗口内没有新文档；未发现新的主网版本、feature activation、故障、共识或费用机制执行证据，因此没有核心或弱信号条目。",
+        "宏观补查使用 ECB 12 月 18 日原始决定汇总、ECB 当日 wage tracker 与 BEA 官方未来发布日历；ECB 抵押品决定明确区分 11 月 27 日决策日期和 12 月 18 日公开日期，工资 tracker 明确标注覆盖率与非预测性质。未来七天重点是 12 月 23 日美国 GDP 三次估值与 Personal Income and Outlays；BLS 12 月 21–25 日无全国主要统计发布，BoE 同期无事件。",
+        "GDACS 最新 RSS 共 259 条：254 条 Green、5 条 Orange、0 条 Red；current 记录中 235 条 Green、1 条 Orange。唯一 current Orange 是 2026 年 3 月开始的东南亚长期干旱，其他 Orange 均非 current；12 月 18 日俄罗斯 7.1 级地震在 GDACS 仍为 Green。没有支持今日高等级突发风险条目的证据，因此 risk_alerts 为空。",
+        "覆盖维持 partial 而非 complete：虽然所有配置源均成功或 304，Solana MEV、DeFi 与网络/客户端三项重点领域都缺少当前可验证的新进展；Aave 两项更新尚无链上执行证据，2027 年 ECB wage tracker 的员工覆盖也只有 30.6%。"
+      ]
+    }
+  }
+}
