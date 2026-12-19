@@ -1,0 +1,93 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-19-daniel-default-v1",
+    "edition_date": "2026-12-19",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-18T15:00:00.000Z",
+      "end": "2026-12-19T15:00:00.000Z",
+      "catchup_start": "2026-12-12T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-19T14:28:52Z",
+    "published_at": "2026-12-19T14:30:33.564Z",
+    "run_id": "candidates-2026-12-19-a9f1384c-7277-4827-a931-742b10473e3e",
+    "executive_summary": "今天最重要的结构性变化来自美国股票市场微观结构：SEC 已最终决定撤销 Regulation NMS Rule 611 的跨市场 trade-through 禁令和 Rule 610(e) 的锁定、交叉报价限制，并同步调整 NBBO 定义与相关条款；修订要等 Federal Register 刊登后 180 天才生效，因此当前订单保护框架并未立即改变。该举措可能减少场所连接与合规复杂度、扩大 broker-dealer 的执行选择，但 SEC 对执行质量的判断属于监管机构预期，真实影响仍要靠生效后的路由、价差、价格改善和场所集中度数据验证。当天没有达到门槛的新 Solana MEV、DeFi 或网络/客户端进展；OpenAI Agents SDK 的普通版本更新与缺少数据支撑的 relay 论坛意见均不纳入核心。GDACS 没有 Red 告警，唯一 current Orange 是持续已久的东南亚干旱，因此不制造突发风险条目。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "sec-rescinds-reg-nms-611-610e",
+        "event_id": "event-b17712939f824aaf989a80e8",
+        "topic": "regulation",
+        "headline": "SEC 最终撤销 Regulation NMS 的 trade-through 与锁定报价限制",
+        "what_happened": "SEC 于 12 月 18 日通过最终修订，撤销 Regulation NMS Rule 611 对全部 National Market System 股票的 trade-through 禁令，以及 Rule 610(e) 对锁定和交叉报价的限制；同时撤销 Rule 600 的若干相关定义、修改 NBBO 与 order size benchmark 定义并作一致性调整。Rule 611 原本限制交易中心以劣于另一交易中心受保护报价的价格成交；最终修订保留 automated-quotation 框架与 NBBO 的监管基准作用。修订不会立即生效，而是在 adopting release 刊登 Federal Register 后 180 天生效。",
+        "why_it_matters": "这是美国股票跨场所订单保护框架自 2005 年建立以来的重大反向调整。撤销强制 trade-through 保护会给 broker-dealer 更多路由和最佳执行判断空间，也可能降低多场所连接、报价保护与合规成本；与此同时，投资者不能再仅靠 Rule 611 假定订单会避开所有较差价格，最佳执行义务、NBBO 完整性以及不同订单类型的实际成交质量将更重要。SEC 预计机构大单执行改善、普通零售执行质量变化不大，但这是政策评估而非已经观察到的市场结果。",
+        "new_since_last_summary": "上一期没有覆盖这项美国股票市场结构决定。本次新增是 SEC 从 6 月提案阶段转为正式采纳最终修订，并明确保留 NBBO 相关框架、调整定义以及设定 Federal Register 刊登后 180 天的生效期；因此不能把撤销提案写成此前已经生效，也不能把监管机构的成本和执行质量预期写成事实结果。",
+        "what_to_watch": "先观察 Federal Register 的正式刊登日期以确定生效日，再看交易所、ATS、做市商和 broker-dealer 如何修改订单路由、披露与监控。生效后重点比较 trade-through 发生率、有效价差、价格改善、机构大单市场冲击、零售执行质量、场所连接成本和流动性集中度，并关注 SEC 是否就 Rule 610(c)、Rule 612、access fee、tick size 或最佳执行另行调整。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-18T21:12:39.000Z",
+        "last_updated_at": "2026-12-18T21:12:39.000Z",
+        "citations": [
+          {
+            "source_id": "sec-press",
+            "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+            "publisher": "U.S. SEC Press Releases",
+            "published_at": "2026-12-18T21:12:39.000Z",
+            "retrieved_at": "2026-12-19T14:27:19.037Z",
+            "tier": 1
+          },
+          {
+            "source_id": "sec-reg-nms-fact-sheet",
+            "title": "Fact Sheet - Regulation NMS Reforms",
+            "url": "https://www.sec.gov/files/rules/final/2026/34-107265-fact-sheet.pdf",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "published_at": null,
+            "retrieved_at": "2026-12-19T14:28:52Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE 通胀",
+        "why_watch": "BEA 定于 08:30 ET 同时发布三季度 GDP 第三次估值（含产业、企业利润、州 GDP 与州个人收入）以及 11 月 Personal Income and Outlays。前者将检验第二次估值中实际 GDP 4.3%年化增速和企业利润是否修订，后者包含 PCE 与核心 PCE 通胀、收入和消费，可为美联储在 12 月加息后的政策路径提供新证据；同日发布不表示两套统计必然给出同一方向。",
+        "citations": [
+          {
+            "source_id": "bea-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-19T14:28:52Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 11 个成功、6 个返回 304、0 个失败；采集新增 26 份文档、60 份重复文档，248 份因时间窗口被过滤。候选包注明当前窗口没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog、uniswap-governance 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入，但报告含 0 条结果，因此没有伪造发现项。3 条当前候选中，SEC 最终修订进入 must_read；OpenAI Agents SDK v0.28.0 属于缺少金融或区块链实质影响的普通产品更新，Flashbots Collective 的 relay 帖子只有单一参与者的观点且没有新数据，均未达到核心或弱信号门槛。七日候选多为此前已发布事项、尚未执行的治理提案或证据不足的讨论，未为填版重复收入 catch_up。",
+        "Solana MEV：Jito governance 与 Jito-Solana release 在当前窗口没有新文档，Discovery 也无结果；未发现新的 BAM、bundle auction、tip、private orderflow、sandwich/backrunning、执行质量或 validator revenue 证据。Flashbots 的 Ethereum relay 观点不能填补 Solana MEV 覆盖空白。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档，Discovery 也无结果；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地、采用或安全事件。七日内的 Aave 参数与白名单提案均不属于 Solana，且缺少新的链上执行证据。",
+        "Solana 网络/客户端：solana-status、Agave、Jito-Solana 与 Firedancer 在窗口内没有新文档；未发现新的主网版本、feature activation、故障、共识或费用机制执行证据。Agave v4.5.1、Jito-Solana v4.5.1-jito、Firedancer v26.12.0 与 SIMD-0772 已在此前日报覆盖或仍处相同预发布、提案状态，不因仍可访问而重复构成新事件。",
+        "宏观补查使用 BEA 与 BLS 官方未来发布日历。未来七天重点是 12 月 23 日美国 GDP 三次估值与 Personal Income and Outlays；BLS 在 12 月 19–26 日没有新的全国主要统计发布。当天没有新的官方宏观发布候选达到 pulse 门槛，因此 market_macro_pulse 为空。",
+        "GDACS 最新 RSS 共 286 条：281 条 Green、5 条 Orange、0 条 Red；current 记录中 250 条 Green、1 条 Orange。唯一 current Orange 是自 2026 年 3 月开始的东南亚长期干旱，其余 4 条 Orange 均非 current；没有支持今日高等级突发风险条目的证据，因此 risk_alerts 为空。",
+        "覆盖维持 partial 而非 complete：虽然所有配置源均成功或 304，Solana MEV、DeFi 与网络/客户端三项重点领域都缺少当前可验证的新进展；SEC 核心事项来自同一监管机构的新闻稿与 fact sheet，实际执行质量影响仍待生效后数据验证。"
+      ]
+    }
+  }
+}
