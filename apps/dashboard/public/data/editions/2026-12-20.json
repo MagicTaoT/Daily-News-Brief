@@ -1,0 +1,94 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-20-daniel-default-v1",
+    "edition_date": "2026-12-20",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-19T15:00:00.000Z",
+      "end": "2026-12-20T15:00:00.000Z",
+      "catchup_start": "2026-12-13T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-20T14:31:48Z",
+    "published_at": "2026-12-20T14:33:57.267Z",
+    "run_id": "candidates-2026-12-20-1ce87ce7-acae-45de-9dbc-36099e77e44c",
+    "executive_summary": "今天唯一达到阅读门槛的新信号是土耳其东部 Van 省 Muradiye 的地震：GDACS 依据 USGS/NEIC 数据将其列为 Orange，模型估计约 5 万人处于 MMI VII 及以上震感区；土耳其内政部长随后通报 5 人受伤、暂无死亡、两栋房屋局部受损，通信和交通未中断。当前观测影响明显小于模型暴露所暗示的最坏情形，但余震与现场结构检查尚未结束，因此保留 watch 级风险而不夸大为系统性冲击。当天没有合格的新 Solana MEV、DeFi 或网络/客户端事件；Uniswap 论坛的学术访谈征集不构成协议进展，七日候选中的旧发布、未执行治理提案和缺乏独立证据的讨论也不为填版重复收入。未来七天的主要官方宏观节点仍是 12 月 23 日美国三季度 GDP 三次估值与 11 月个人收入和支出。",
+    "risk_alerts": [
+      {
+        "id": "turkey-van-earthquake-2026-12-19",
+        "event_id": "event-b960ddae71a143aed424ff25",
+        "topic": "black_swan",
+        "headline": "土耳其 Van 省 M5.7–5.8 地震致 5 人受伤，余震与房屋检查仍在继续",
+        "what_happened": "12 月 20 日 00:36（当地时间），土耳其东部 Van 省 Muradiye 附近发生地震。AFAD 给出的震级为 5.7、深度 10.16 公里；GDACS 采用 USGS/NEIC 的 M5.8、10 公里参数，将事件列为 Orange，并估计约 5 万人处于 MMI VII 及以上震感区。土耳其内政部长通报，截至当天早间暂无死亡，Ulusar 社区有 5 人受伤住院、两栋房屋局部受损，已记录 74 次余震；周边省份未报告不利事件，Van 省通信与交通未中断，344 名人员正进行现场评估。",
+        "why_it_matters": "Orange 等级反映的是震级、人口暴露和脆弱性模型所指向的中等人道影响潜力，不等同于已经确认的大规模伤亡。当前官方通报显示实际损失仍较局部，但浅源地震、持续余震和历史上受震害影响较重的地区建筑存量，使结构检查与次生风险仍值得跟踪。现有证据不支持把事件写成全国能源、交通或供应链冲击。",
+        "new_since_last_summary": "上一期发布时该地震尚未发生。本次新增不仅是 GDACS 的初始 Orange 告警，还包括土耳其政府随后披露的 5 人受伤、两栋房屋局部受损、74 次余震及通信和交通正常等现场信息；这些观测将模型暴露与实际影响区分开来。",
+        "what_to_watch": "关注 AFAD 与 Van 省完成房屋逐栋检查后的受损建筑数量、伤者情况和更强余震，核对供电、道路与通信是否继续正常，并观察 GDACS/USGS 是否修订震级、烈度和暴露估计。若没有新增伤亡、关键基础设施中断或广泛建筑损坏，风险应维持局部 watch 而非上调。",
+        "impact_label": "negative",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-19T21:57:25.000Z",
+        "last_updated_at": "2026-12-19T21:57:25.000Z",
+        "citations": [
+          {
+            "source_id": "gdacs-alerts",
+            "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+            "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+            "publisher": "Global Disaster Alert and Coordination System",
+            "published_at": "2026-12-19T21:57:25.000Z",
+            "retrieved_at": "2026-12-20T14:30:15.713Z",
+            "tier": 1
+          },
+          {
+            "source_id": "anadolu-agency-van-earthquake-update",
+            "title": "Interior minister says no fatalities reported, 74 aftershocks recorded in Van province",
+            "url": "https://www.aa.com.tr/en/turkiye/interior-minister-says-no-fatalities-reported-74-aftershocks-recorded-in-van-province/4164858",
+            "publisher": "Anadolu Agency",
+            "published_at": null,
+            "retrieved_at": "2026-12-20T14:31:48Z",
+            "tier": 2
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE 通胀",
+        "why_watch": "BEA 定于 08:30 ET 同时发布三季度 GDP 第三次估值（含产业、企业利润、州 GDP 与州个人收入）以及 11 月 Personal Income and Outlays。前者可能修订增长和企业利润，后者包含 PCE 与核心 PCE 通胀、收入和消费，是判断美国需求与美联储后续政策约束的重要官方数据；两套统计同日发布并不意味着方向必然一致。",
+        "citations": [
+          {
+            "source_id": "bea-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-20T14:31:48Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 9 个成功、8 个返回 304、0 个失败；采集新增 12 份文档、68 份重复文档，232 份因时间窗口被过滤。候选包注明当前窗口没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已幂等导入，但报告含 0 条结果，因此没有伪造发现项。两个当前候选中，Van 地震进入 risk_alerts；Uniswap 论坛帖子只是研究者征集 DAO 治理访谈对象，没有协议治理决定、代码、参数、资金或执行变化，不进入 must_read 或 weak_signals。",
+        "Solana MEV：Jito governance 与 Jito-Solana release 在当前窗口没有新文档，Discovery 也无结果；未发现新的 BAM、bundle auction、tip、private orderflow、sandwich/backrunning、执行质量或 validator revenue 证据。七日内的 Ethereum relay 单人论坛意见没有新数据，不能填补 Solana MEV 覆盖空白。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在窗口内没有新文档，Discovery 也无结果；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地、采用或安全事件。Flint 邀请制 Closed Alpha 与多条 Aave 参数、白名单和坏账处理提案均为旧候选，且没有新的链上执行或独立确认，不作为今日补录。",
+        "Solana 网络/客户端：solana-status、Agave、Jito-Solana 与 Firedancer 在当前窗口没有新文档；未发现新的主网版本、feature activation、故障、共识或费用机制执行证据。Agave v4.5.1、Jito-Solana v4.5.1-jito、Firedancer v26.12.0、SIMD-0772 与后量子原型测试均已在此前日报覆盖或仍处相同预发布、提案或自报测试状态，不重复构成新事件。",
+        "宏观补查使用 BEA 与 BLS 官方未来发布日历。未来七天重点是 12 月 23 日美国 GDP 三次估值与 Personal Income and Outlays；BLS 在 12 月 20–27 日没有新的全国主要统计发布。当天没有新的官方宏观发布候选达到 pulse 门槛，因此 market_macro_pulse 为空。",
+        "GDACS 最新 RSS 共 292 条：286 条 Green、6 条 Orange、0 条 Red；按候选窗口起点检查，current 记录为 1 条 Green 和 1 条 Orange。唯一 current Orange 是本期 Van 地震；其余 5 条 Orange 均为更早开始的长期干旱。网页补查加入了土耳其内政部长的伤亡、余震、房屋和基础设施初步通报，因此风险条目明确区分模型暴露与已确认影响。",
+        "覆盖维持 partial 而非 complete：虽然所有配置源均成功或 304，Solana MEV、DeFi 与网络/客户端三项重点领域都缺少当前可验证的新进展；Van 地震的完整结构损失仍待现场评估，不能从初始 Orange 模型告警外推系统性影响。"
+      ]
+    }
+  }
+}
