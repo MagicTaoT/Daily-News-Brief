@@ -1,0 +1,102 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-21-daniel-default-v1",
+    "edition_date": "2026-12-21",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-20T15:00:00.000Z",
+      "end": "2026-12-21T15:00:00.000Z",
+      "catchup_start": "2026-12-14T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-21T14:31:32Z",
+    "published_at": "2026-12-21T14:33:47.732Z",
+    "run_id": "candidates-2026-12-21-e9c0b042-0140-4a24-b829-794984dd5996",
+    "executive_summary": "今天没有新的 Solana MEV、DeFi 或网络/客户端事件达到核心阅读门槛，也没有新的高等级突发风险。唯一值得保留的官方增量是 ECB 执委 Philip Lane 在 12 月决策讲稿中披露的年末路径：Eurosystem 预计 headline HICP 从 2026 年四季度的 3.8%降至 2027 年四季度的 2.4%，主要由能源通胀从 19%转为 -3%推动；同期剔除能源和食品的 HICP 反而从 2.5%升至 2.8%，说明能源冲击消退不等于基础通胀约束解除。这是对 12 月 17 日加息决定的拆解，不是新的利率决定。Aave 当天的 V4 cap 上调建议和 XUSD 上币 ARFC 均缺链上执行，只列为弱信号；未来七天最重要的官方数据仍是 12 月 23 日美国 GDP 三次估值与 Personal Income and Outlays。",
+    "risk_alerts": [],
+    "must_read": [],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "ECB 年末通胀路径由能源回落主导，基础通胀仍黏",
+        "direction": "mixed",
+        "explanation": "Philip Lane 的 12 月决策讲稿给出 Q4-on-Q4 口径的 Eurosystem staff projections：headline HICP 从 2026 年四季度 3.8%降至 2027 年四季度 2.4%，其中能源通胀从 19.0%转为 -3.0%；但 HICP excluding energy and food 从 2.5%升至 2.8%，服务通胀从 3.2%升至 3.3%，实际 GDP 增速则均为 1.3%。这解释了为何能源基数回落与基础价格压力可以同时存在，也避免把 12 月 17 日公布的 2026、2027 年年度平均 headline inflation 均为 3.1%误读为年末路径没有改善。讲稿是对既有决定的补充分析，不是新的加息、降息或 forward guidance。",
+        "citations": [
+          {
+            "source_id": "ecb-press",
+            "title": "Philip R. Lane: The December 2026 monetary policy decision",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+            "publisher": "European Central Bank Press Releases",
+            "published_at": "2026-12-21T00:00:00.000Z",
+            "retrieved_at": "2026-12-21T14:29:19.351Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE 通胀",
+        "why_watch": "BEA 定于 08:30 ET 同时发布三季度 GDP 第三次估值（含产业、企业利润、州 GDP 与州个人收入）以及 11 月 Personal Income and Outlays。前者将检验第二次估值中实际 GDP 4.3%年化增速与企业利润是否修订，后者包含 PCE 与核心 PCE 通胀、收入和消费，是判断美国需求及美联储后续政策约束的重要官方数据；两套统计同日发布不意味着方向必然一致。",
+        "citations": [
+          {
+            "source_id": "bea-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-21T14:31:32Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave 拟扩大 V4 Avalanche 容量并在 Monad 引入 XUSD，均未完成执行",
+        "evidence": "LlamaRisk 建议通过 Risk Steward 把 Aave V4 Avalanche Core Hub 的 USAT add cap 从 43M 提至 80M、USDe add cap 从 225M 提至 325M、USDt add cap 从 200M 提至 320M，并把 Ethena Ecosystem Spoke 的 USDt draw cap 从 185M 提至 300M。另一项 ARFC 提议把 StraitsX 的 XUSD 加入 Aave V3 Monad，初始可供应、可借但不作抵押，拟设 20M supply cap；提案方称将提供 2M 美元的 Uniswap Monad 初始流动性。",
+        "uncertainty": "两项内容都来自 Aave 治理论坛的单一来源。Risk Steward 帖子是参数建议，尚缺执行交易和执行后配置；XUSD 仍处 ARFC 讨论阶段，发行人储备、牌照表述、初始流动性、oracle 与风险参数尚未在本次补查中独立核验。不能把建议、流动性承诺或 ARFC 写成已经扩容或上币。",
+        "what_would_confirm": "等待 Risk Steward dashboard 与链上交易显示四项 cap 已更新；等待 XUSD 提案进入 Snapshot/AIP、投票通过并完成跨链执行，再核对 reserve 配置、oracle、实际 Uniswap 流动性、供应量与借贷使用情况。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Add and Draw Cap Increases on Aave V4 / 2026.12.21",
+            "url": "https://governance.aave.com/t/risk-stewards-add-and-draw-cap-increases-on-aave-v4-2026-12-21/26819",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-21T13:00:20.000Z",
+            "retrieved_at": "2026-12-21T14:29:19.516Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "[ARFC] Onboard XUSD (StraitsX) to Aave V3 Monad",
+            "url": "https://governance.aave.com/t/arfc-onboard-xusd-straitsx-to-aave-v3-monad/26818",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-21T12:43:17.000Z",
+            "retrieved_at": "2026-12-21T14:29:19.516Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 9 个成功、8 个返回 304、0 个失败；采集新增 12 份文档、73 份重复文档，229 份因时间窗口被过滤。候选包注明当前窗口没有来自 solana-status、agave-releases、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已导入，但报告含 0 条结果，因此没有伪造发现项。3 个 current 候选中，ECB Lane 讲稿进入 market_macro_pulse；两条 Aave 论坛内容合并为 weak signal，没有被写成已执行事实。28 个七日补录候选均为已覆盖事件、旧发布、低证据讨论或仍未执行的提案，没有满足补录门槛。",
+        "Solana MEV：Jito governance 与 Jito-Solana release 在当前窗口没有新文档，Discovery 也无结果；未发现新的 BAM、bundle auction、tip、private orderflow、sandwich/backrunning、执行质量或 validator economics 证据。七日内已覆盖的 Jito-Solana v4.5.1-jito 和 Ethereum relay 论坛意见不重复收入。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在当前窗口没有新文档，Discovery 也无结果；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、参数落地、采用或安全事件。Flint Closed Alpha 仍缺开放采用数据；当天 Aave 变化属于非 Solana 的建议/ARFC，仅保留为弱信号。",
+        "Solana 网络/客户端：solana-status、Agave、Jito-Solana 与 Firedancer 在当前窗口没有新文档；未发现新的主网版本、feature activation、故障、共识或费用机制执行证据。七日候选中的 Agave v4.5.1、SIMD-0772 与后量子集群自报测试均已覆盖或仍处相同发布/提案/自报状态，不重复构成新事件。",
+        "宏观补查使用 ECB 原始讲稿、BEA 与 BLS 官方发布日历。Lane 的投影表为 Q4-on-Q4 口径，与 12 月 17 日政策声明中的年度平均口径不同；本期明确区分两者，也明确讲稿不是新政策决定。未来七天的主要官方节点是 12 月 23 日 BEA 同时发布 GDP 三次估值与 Personal Income and Outlays；BLS 在 12 月 21日至 28 日没有新的全国主要统计发布。",
+        "GDACS 最新 RSS 共 279 条：273 条 Green、6 条 Orange、0 条 Red。唯一新近的 Orange 是已在上一期覆盖的 12 月 19 日土耳其 Van 地震；其余 Orange 为长期干旱，其中东南亚干旱仍标为 current。当前窗口新增记录均为 Green，未发现新的高等级突发事件，因此 risk_alerts 为空，也不把既有 Orange 事件无新增事实地重复收入。",
+        "覆盖维持 partial 而非 complete：虽然所有配置源均成功或 304，Solana MEV、DeFi 与网络/客户端三项重点领域都缺少当前可验证的新进展，Discovery 为空；Aave 两项变化尚未执行，Van 地震也没有足以触发补录的新确认影响。"
+      ]
+    }
+  }
+}
