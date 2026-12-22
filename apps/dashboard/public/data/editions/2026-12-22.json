@@ -1,0 +1,130 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-22-daniel-default-v1",
+    "edition_date": "2026-12-22",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-21T15:00:00.000Z",
+      "end": "2026-12-22T15:00:00.000Z",
+      "catchup_start": "2026-12-15T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-22T14:35:32Z",
+    "published_at": "2026-12-22T14:37:53.383Z",
+    "run_id": "candidates-2026-12-22-fc369b1f-69fe-4888-b355-f328ea2f7d92",
+    "executive_summary": "今天唯一达到核心阅读门槛的新进展是 Agave v4.5.2：它回补了 scheduler 在 block abort 后没有释放 blocked task chains 的内存泄漏修复，并更新 QUIC 依赖；但 GitHub 仍将版本标为 pre-release，也没有验证者采用、内存曲线、交易落地或网络效果数据，因此不能把代码发布写成主网稳定性已经改善。Aave 同日提出 legacy 版本与 fork 支持政策，并建议调整多条 V3 市场的 supply/borrow caps，但前者仍待 ARFC 与 Snapshot，后者也缺 Risk Steward 执行交易，均只列为弱信号。没有新的高等级突发风险；未来七天最重要的官方节点仍是 12 月 23 日美国 GDP 三次估值与 Personal Income and Outlays。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "agave-v4-5-2-scheduler-abort-fix",
+        "event_id": "event-6f4a098ba2b0506aea953204",
+        "topic": "market_structure",
+        "headline": "Agave v4.5.2 修复 block abort 后的 scheduler 内存泄漏，但仍是预发布",
+        "what_happened": "Anza 发布 Agave v4.5.2，GitHub 将其标为 pre-release。相对 v4.5.1，本次回补 scheduler 在 block abort 后释放 blocked task chains 的修复；对应 PR 明确称旧行为会在 aborted blocks 上泄漏内存，并加入了复现测试。版本还把 anza-quinn 与 anza-quinn-proto 更新到 4.5.1-1，纳入上游六个提交，并移除未使用的 inflation feature。",
+        "why_it_matters": "scheduler 内存未随 aborted block 释放，会把异常执行路径转化为验证者的持续资源压力；修复若经运营环境验证，可降低长时间运行中的内存累积风险。QUIC 依赖更新触及验证者网络传输栈，也使升级测试不能只看 ledger replay。不过现有证据仅证明代码已合并并随预发布版本提供，没有证明主网节点已采用、内存峰值下降、交易执行质量提高或验证者收益改变。",
+        "new_since_last_summary": "12 月 17 日日报已覆盖 Agave v4.5.1 的快照与运行时变化，以及 Jito-Solana v4.5.1-jito 的 BAM、tip receiver 和锁限制修复；本期新增的是 aborted-block scheduler 内存释放修复和 QUIC 依赖更新，不重复宣称此前版本的功能变化。",
+        "what_to_watch": "关注 Anza 是否给出 mainnet-beta 升级建议、验证者采用比例和回滚说明；运营侧应验证 abort 场景下的 RSS/allocator 指标、QUIC 连接稳定性与 replay/scheduler 回归，并观察 Jito-Solana 是否合并对应 Agave 补丁。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-22T07:12:27.000Z",
+        "last_updated_at": "2026-12-22T07:12:27.000Z",
+        "citations": [
+          {
+            "source_id": "agave-releases",
+            "title": "Release v4.5.2",
+            "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2",
+            "publisher": "Agave Releases",
+            "published_at": "2026-12-22T07:12:27.000Z",
+            "retrieved_at": "2026-12-22T14:33:16.760Z",
+            "tier": 1
+          },
+          {
+            "source_id": "agave-github-pr",
+            "title": "v4.5: fix(scheduler): release blocked task chains on abort (backport of #17556)",
+            "url": "https://github.com/anza-xyz/agave/pull/17564",
+            "publisher": "Anza Agave GitHub",
+            "published_at": null,
+            "retrieved_at": "2026-12-22T14:35:32Z",
+            "tier": 1
+          },
+          {
+            "source_id": "agave-github-pr",
+            "title": "v4.5: quinn: bump anza-quinn and anza-quinn-proto (backport of #17559)",
+            "url": "https://github.com/anza-xyz/agave/pull/17562",
+            "publisher": "Anza Agave GitHub",
+            "published_at": null,
+            "retrieved_at": "2026-12-22T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [],
+    "next_7_days": [
+      {
+        "date": "2026-12-23",
+        "title": "美国公布三季度 GDP 三次估值与 11 月个人收入和支出",
+        "topic": "美国增长、企业利润与 PCE 通胀",
+        "why_watch": "BEA 定于 08:30 ET 同时发布三季度 GDP 第三次估值（含产业、企业利润、州 GDP 与州个人收入）以及 11 月 Personal Income and Outlays。前者将检验第二次估值中的实际 GDP、GDI 与企业利润是否修订，后者包含 PCE 与核心 PCE 通胀、收入和消费，是判断需求与美联储后续政策约束的关键官方数据；两套统计同日发布不意味着方向必然一致。",
+        "citations": [
+          {
+            "source_id": "bea-release-schedule",
+            "title": "Release Schedule",
+            "url": "https://www.bea.gov/news/schedule?full=1",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": null,
+            "retrieved_at": "2026-12-22T14:35:32Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave 拟划定 legacy 支持边界并调整 V3 caps，两项均未完成治理或执行",
+        "evidence": "Aave Labs 的 ARFC 建议把 V1、V2 与早于 V3.8 的 V3 部署列为 Legacy，将主动维护集中在 V3.8+、V4、相关外围合约与 GHO；不合规或运行自定义代码的第三方 forks 默认不获得安全更新，政策还拟授权服务商执行 DAO 的许可权利。另一项 LlamaRisk 帖子建议上调 Core USDT borrow cap、Base weETH supply cap 与 X Layer USDC supply/borrow caps，同时下调 Core weETH、Core USDC supply caps 及 Plasma USDe borrow cap；其自报数据包括 Core USDT borrow-cap utilization 92.1%、Base weETH supply-cap utilization 89.1%。",
+        "uncertainty": "两项证据均来自 Aave 治理论坛的单一项目治理渠道。Legacy 政策仍处 ARFC 社区反馈阶段，需通过 Snapshot 才会成为参考政策；虽然它不要求 onchain payload，但目前不能写成已生效。cap 帖子说明将通过 Risk Steward 实施，但本次补查没有执行交易或执行后 reserve 配置；利用率与持仓集中度也是 LlamaRisk 自报快照，未独立重算。",
+        "what_would_confirm": "等待 Legacy ARFC 进入并通过 Snapshot，核对最终政策文本、前端/SDK/bug-bounty 范围与对第三方 forks 的实际执行；等待 Risk Steward dashboard 和链上交易显示各项 cap 已更新，再核对执行后参数、利用率、集中度和清算风险。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "[ARFC] Legacy Aave Versions and Fork Support Policy",
+            "url": "https://governance.aave.com/t/arfc-legacy-aave-versions-and-fork-support-policy/26823",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-22T11:02:52.000Z",
+            "retrieved_at": "2026-12-22T14:33:17.673Z",
+            "tier": 3
+          },
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.22",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-22/26824",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-22T12:02:33.000Z",
+            "retrieved_at": "2026-12-22T14:33:17.673Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 12 个成功、5 个返回 304、0 个失败；采集新增 21 份文档、75 份重复文档，256 份因时间窗口被过滤。候选包注明当前窗口没有来自 solana-status、jito-solana-releases、firedancer-releases、jito-governance、jupiter-research、syndica-research、ethereum-foundation-blog 或 geth-releases 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已导入，但报告含 0 条结果，因此没有伪造发现项。4 个 current 候选中，Agave v4.5.2 进入 must_read；两项 Aave 帖子合并为一个 weak signal；OpenAI Agents SDK v0.29.0 虽加入可选 A2A executor 与运行恢复修复，但缺少金融或区块链相关性，按 profile 排除。27 个七日补录候选均为已覆盖事件、旧发布、低证据讨论或仍未执行的提案，没有满足补录门槛。",
+        "Solana MEV：Jito governance 与 Jito-Solana release 在当前窗口没有新文档，Discovery 也无结果；未发现新的 BAM、bundle auction、tip、private orderflow、sandwich/backrunning、执行质量或 validator economics 证据。Agave v4.5.2 是客户端稳定性预发布，未取得其改变交易排序、bundle 成功率或验证者收入的证据。",
+        "Solana DeFi：Jupiter research 与 Syndica research 在当前窗口没有新文档，Discovery 也无结果；Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、采用、参数落地或安全事件。当天 Aave 内容不属于 Solana，且均未完成治理或链上执行，只保留为弱信号。",
+        "Solana 网络/客户端：Agave v4.5.2 的官方 release 与 PR 确认 scheduler aborted-block 内存释放修复、QUIC 依赖更新及未使用 feature 移除，但 GitHub 仍标记为 pre-release；没有 mainnet-beta 升级建议、节点采用率、内存指标或网络效果数据。solana-status、Jito-Solana 与 Firedancer 在当前窗口无新文档，也没有新的故障、feature activation 或共识/费用机制执行证据。",
+        "宏观补查使用 BEA 与 BLS 官方发布日历。BEA 确认 12 月 23 日 08:30 ET 同时发布三季度 GDP 三次估值与 11 月 Personal Income and Outlays；BLS 在 12 月 22日至 29 日没有新的全国主要统计发布。没有把日常或周度市场数据机械列入日历。",
+        "GDACS 最新 RSS 共 267 条：262 条 Green、5 条 Orange、0 条 Red。Orange 包括已在 12 月 20 日覆盖的 Van 地震与四项长期干旱；当前窗口新增记录均为 Green，其中 EIGHT-26 热带气旋估计 Category 1 风速影响人口为 0。未发现新的高等级突发事件，因此 risk_alerts 为空，也不重复收入既有事件。",
+        "覆盖维持 partial 而非 complete：虽然所有配置源均成功或 304，Discovery 为空，Solana MEV 与 DeFi 两项重点领域缺少当前可验证的新进展；Agave 客户端补丁仍是预发布且缺采用和效果数据，Aave 两项变化也尚未治理通过或执行。"
+      ]
+    },
+    "revision": null
+  }
+}
