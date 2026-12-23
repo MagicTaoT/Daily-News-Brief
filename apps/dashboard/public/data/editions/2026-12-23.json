@@ -1,0 +1,172 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-23-daniel-default-v1",
+    "edition_date": "2026-12-23",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-22T15:00:00.000Z",
+      "end": "2026-12-23T15:00:00.000Z",
+      "catchup_start": "2026-12-16T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-23T14:32:33Z",
+    "published_at": "2026-12-23T14:34:52.266Z",
+    "run_id": "candidates-2026-12-23-bff1218b-65b5-4b7c-bbbd-28a5458d6c53",
+    "executive_summary": "今天有两项达到核心阅读门槛的客户端变化。Firedancer 同时发布 mainnet-ready v26.11.5 与仅限 testnet 的 v26.12.1：两者修复 HTTP/ipecho 错误码处理和 inactive stakes 填满 stakes cache 的罕见问题，后者还为 failover 命令加入 post-quantum 支持；但发布标签不等于验证者已经升级，也没有全网采用或故障率数据。Ethereum 的 Geth v1.17.12 则把 Amsterdam/Gloas 主网分叉写入 2027 年 1 月 26 日排期，并修复 precompile cache 攻击面、深度重组重启安全性及多项交易池/同步问题，节点升级窗口由研究议题转为明确运营事项。美国三季度实际 GDP 第三次估值仍为 4.3% 年化，但 11 月核心 PCE 同比升至 3.4%，显示增长韧性与通胀黏性并存。没有新的高等级突发风险；Solana MEV 与 DeFi 也没有合格的新执行或采用证据。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "firedancer-v26-11-5-v26-12-1-release-tracks",
+        "event_id": "event-9527c28a8fce48ba4a40f132",
+        "topic": "market_structure",
+        "headline": "Firedancer 主网维护版修复 stakes cache，测试网版加入后量子 failover",
+        "what_happened": "Firedancer 在同一分钟发布两条版本线。v26.11.5 被项目标为 mainnet ready，修复 HTTP 与 ipecho 服务的错误码处理，并修复 inactive stakes 在罕见情况下填满 stakes cache 的问题。v26.12.1 明确仅供 testnet、官方不建议用于 mainnet；它包含相同两项修复，另为 `firedancer failover` 命令加入 post-quantum 支持，并弃用用于 double disinflation 的 `devnet_and_testnet` feature。",
+        "why_it_matters": "stakes cache 被无效 stake 占满会把低概率状态问题转化为验证者可靠性风险，mainnet-ready 维护版说明项目认为修复已进入生产发布轨。测试网版把后量子支持放进 failover 运维路径，而不是宣称 Solana 共识或交易签名已完成后量子迁移；它更像灾备工具链的前置能力。两条版本线同时发布也要求运营方区分可用于主网的修复与仍需测试网验证的功能，避免把 testnet 特性误带入生产。",
+        "new_since_last_summary": "12 月 16 日日报覆盖 v26.12.0 的 replay、shred、snapshot 与执行变化，并强调其为 testnet pre-release；本期新增的是 v26.11.5 的 mainnet-ready 缓存/服务修复，以及 v26.12.1 的 failover 后量子支持，不重复此前的执行路径变更。",
+        "what_to_watch": "关注验证者对 v26.11.5 的实际采用、stakes cache 容量与重建指标、HTTP/ipecho 监控告警是否下降，以及项目是否披露触发罕见缓存问题的边界条件。对 v26.12.1，应核对 failover 后量子密钥材料、向后兼容与恢复演练结果，并等待项目明确何时进入主网版本线。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-22T19:04:21Z",
+        "last_updated_at": "2026-12-22T19:04:21Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Firedancer Mainnet Release v26.11.5",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.5",
+            "publisher": "Firedancer",
+            "published_at": "2026-12-22T19:04:21Z",
+            "retrieved_at": "2026-12-23T14:05:08.971Z",
+            "tier": 1
+          },
+          {
+            "source_id": "firedancer-releases",
+            "title": "Firedancer Testnet Release v26.12.1",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.1",
+            "publisher": "Firedancer Releases",
+            "published_at": "2026-12-22T19:04:03.000Z",
+            "retrieved_at": "2026-12-23T14:30:51.258Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "geth-v1-17-12-amsterdam-mainnet-schedule",
+        "event_id": "event-60d3a9491757a5dbfa8d9c4a",
+        "topic": "crypto_security",
+        "headline": "Geth v1.17.12 锁定 Amsterdam 主网时间，并修复缓存攻击面与深度重组恢复",
+        "what_happened": "go-ethereum 发布 Geth v1.17.12，并把 Amsterdam 主网分叉排在 2027 年 1 月 26 日 14:40:23 UTC；Ethereum 共识规范对应把 Gloas 设在 epoch 505600。版本还加入 Parity 风格 `trace_` API，修复 precompile cache 的攻击向量、深度重组后客户端重启时的 state history 安全问题与 experimental webtx/1 安全问题，并调整 snap/2、交易池和区块构建。Hegota 开发项包括 post-quantum material registration 与 leanSPHINCS 初始实现，但不属于本次主网已激活功能。",
+        "why_it_matters": "明确的主网时间把 Amsterdam/Gloas 从开发路线图转成节点运营的升级截止期；未按时升级的执行或共识客户端可能在分叉点失去兼容。Geth 同版包含安全与恢复修复，因此运营方不能只把它视为未来分叉配置。不过单个客户端发版不代表全网客户端就绪，Hegota 的后量子代码也不能被写成 Ethereum 已完成后量子迁移。",
+        "new_since_last_summary": "此前日报没有记录 Amsterdam/Gloas 的主网时间；本期新增的是 Geth v1.17.12 的正式排期和随版安全/恢复修复，而不是重复 testnet 或研究阶段讨论。",
+        "what_to_watch": "关注其他执行与共识客户端是否发布相同 epoch/timestamp 的生产版本、客户端多样性下的升级覆盖、影子分叉与跨客户端测试结果，以及 precompile cache、state history 和 webtx/1 修复是否有独立安全公告或更具体的影响范围。",
+        "impact_label": "mixed",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-23T11:22:52.000Z",
+        "last_updated_at": "2026-12-23T11:22:52.000Z",
+        "citations": [
+          {
+            "source_id": "geth-releases",
+            "title": "Beacon Optics (v1.17.12)",
+            "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
+            "publisher": "go-ethereum Releases",
+            "published_at": "2026-12-23T11:22:52.000Z",
+            "retrieved_at": "2026-12-23T14:30:53.026Z",
+            "tier": 1
+          },
+          {
+            "source_id": "ethereum-consensus-specs",
+            "title": "Ethereum consensus-specs mainnet configuration",
+            "url": "https://github.com/ethereum/consensus-specs/blob/master/configs/mainnet.yaml",
+            "publisher": "Ethereum consensus-specs",
+            "published_at": null,
+            "retrieved_at": "2026-12-23T14:32:33Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "美国增长保持韧性，但核心 PCE 同比继续抬升",
+        "direction": "mixed",
+        "explanation": "BEA 将三季度实际 GDP 第三次估值维持在 4.3% 年化，实际 GDI 上修至 4.6%，但私人国内购买者最终销售从第二次估值的 5.8% 下修至 5.5%。11 月个人收入与 disposable personal income 均环比增长 0.3%，名义 PCE 增长 0.4%、实际 PCE 增长 0.3%；PCE 价格指数环比 0.1%、同比 3.8%，核心 PCE 环比 0.2%、同比 3.4%。这组数据同时指向需求仍有韧性和核心通胀黏性，不能仅凭强 GDP 或单月低 headline 环比推断政策约束已经解除。",
+        "citations": [
+          {
+            "source_id": "bea-gdp-third-estimate",
+            "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+            "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": "2026-12-23T13:30:00Z",
+            "retrieved_at": "2026-12-23T14:32:33Z",
+            "tier": 1
+          },
+          {
+            "source_id": "bea-personal-income-outlays",
+            "title": "Personal Income and Outlays, November 2026",
+            "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+            "publisher": "U.S. Bureau of Economic Analysis",
+            "published_at": "2026-12-23T13:30:00Z",
+            "retrieved_at": "2026-12-23T14:32:33Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-30",
+        "title": "BLS 公布 11 月都会区就业与失业数据",
+        "topic": "美国地区劳动力市场",
+        "why_watch": "BLS 计划于 10:00 ET 发布 11 月 Metropolitan Area Employment and Unemployment。它是地区分布信息，不应替代全国 Employment Situation，但可检验就业韧性或走弱是否集中在少数都会区；圣诞假期前后没有新的全国级 BLS 主要发布，BEA 下一轮 GDP 与 PCE 要到 2027 年 1 月 28 日。",
+        "citations": [
+          {
+            "source_id": "bls-release-calendar",
+            "title": "Schedule of Selected Releases for December 2026",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-23T14:32:33Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Flashbots 研究称 PBS 末端竞价更快、提议者价值份额下降",
+        "evidence": "Flashbots Collective 帖子概述其对 Ultrasound EU 拍卖在 2025 年上半年至 2026 年下半年的分析：最后一轮领先切换开始时间的中位数从获胜出价前 1,588 ms 缩短到 296 ms，最后 100 ms 内领先切换从每 slot 0.47 次升到 16.2 次，推测 builder 反应时间约 0.3 ms；同期出价增量中位数从 43 bp 降到 0.84 bp，提议者获得的 block value 份额中位数从 93% 降到 62%。",
+        "uncertainty": "现有候选来自作者所属的 Flashbots 论坛，属于单一研究渠道，且本次补查无法读取完整方法、样本清洗、价值定义与稳健性检验。超低延迟相关性也不能单独证明 builder 串谋、利润集中或提议者长期收入下降；结果限于所述 relay/样本，不能直接外推到 Solana、其他 Ethereum relays 或全部 PBS 拍卖。",
+        "what_would_confirm": "等待完整研究数据、代码和方法可读，核对 slot 样本、bid/value 口径、延迟测量误差及 relay 选择偏差；再由独立研究者复算，并比较其他 relays、MEV-Boost 全局数据与提议者实际收入分布。",
+        "citations": [
+          {
+            "source_id": "flashbots-collective",
+            "title": "Bidding at the speed of light",
+            "url": "https://collective.flashbots.net/t/bidding-at-the-speed-of-light/6195",
+            "publisher": "Flashbots Collective",
+            "published_at": "2026-12-22T20:49:15.000Z",
+            "retrieved_at": "2026-12-23T14:30:53.003Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 0,
+      "notes": [
+        "17 个配置源中 13 个成功、4 个返回 304、0 个失败；采集新增 19 份文档、73 份重复文档，902 份因时间窗口被过滤。候选包注明当前窗口没有来自 solana-status、jito-solana-releases、jito-governance 或 syndica-research 的文档；没有新消息本身不视为抓取失败。",
+        "当天 ChatGPT Discovery 文件存在并已导入：1 条结果为 Firedancer v26.11.5，数据库判定为重复文档，因此没有重复插入。6 个 current 候选中，两条 Firedancer 版本线合并为一条 must_read，Geth v1.17.12 进入 must_read；Flashbots 研究列为 weak signal。两个 Aave 论坛帖分别是独立研究者提问和项目推介，均缺 DAO 决策、审计复核或链上执行，不进入核心。24 个七日补录候选均为已覆盖事件、旧版本、未执行提案或证据不足讨论，没有满足补录门槛。",
+        "Solana MEV：Jito-Solana release 与 Jito governance 返回 304，Discovery 未发现新的 Jito/BAM、bundle auction、tip、private orderflow、sandwich/backrunning、执行质量或 validator economics 证据。Flashbots 的 Ethereum PBS 研究仅列为弱信号，不能外推为 Solana MEV 变化。",
+        "Solana DeFi：Jupiter research 抓到一篇当前文档，但未形成达到门槛的候选；Syndica research 返回 304。Kamino、Raydium、Orca、Meteora、Drift、marginfi、Sanctum、Marinade 与 JitoSOL 未发现合格的新执行、采用、参数落地或安全事件。两个 Aave 论坛帖不属于 Solana，且没有治理或链上执行。",
+        "Solana 网络/客户端：Firedancer v26.11.5 与 v26.12.1 的官方 release 确认缓存/服务修复及测试网 failover 后量子支持；主网版标签不等于验证者采用，测试网版明确不建议用于主网。没有取得采用率、stakes cache 指标、故障率、交易落地、MEV 分配或验证者收入效果数据。solana-status 没有当前窗口文档，也没有新的网络故障或 feature activation。",
+        "宏观补查使用 BEA 与 BLS 官方发布及日历。12 月 23 日 BEA 的 GDP 第三次估值与 Personal Income and Outlays 已发布并进入宏观脉搏；未来七天唯一列入的官方劳动力节点是 12 月 30 日都会区就业数据，并明确其不替代全国统计。BEA 下一轮 GDP 与 PCE 均在 2027 年 1 月 28 日。",
+        "GDACS 最新 RSS 共 225 条：220 条 Green、5 条 Orange、0 条 Red。Orange 包括已在 12 月 20 日覆盖的 Turkey/Van 地震与四项长期干旱；当前新增的 ZITA-26 热带气旋、刚果民主共和国洪水及火灾记录均为 Green。未发现新的高等级突发事件，因此 risk_alerts 为空，也不重复收入既有事件。",
+        "覆盖维持 partial 而非 complete：虽然所有配置源均成功或 304，Solana MEV 与 DeFi 两项重点领域缺少当前可验证的新执行或采用证据；Firedancer 的主网采用与效果数据也尚不存在，Flashbots 研究方法无法完整读取。"
+      ]
+    },
+    "revision": null
+  }
+}
