@@ -1,0 +1,268 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-24-daniel-default-v1",
+    "edition_date": "2026-12-24",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-23T15:00:00.000Z",
+      "end": "2026-12-24T15:00:00.000Z",
+      "catchup_start": "2026-12-17T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-24T14:37:57Z",
+    "published_at": "2026-12-24T14:39:04.244Z",
+    "run_id": "candidates-2026-12-24-9b559356-86e6-492c-9b9e-460c2b6f10bc",
+    "executive_summary": "Jito-Solana 把 Agave 的调度器内存泄漏修复带到主网发布线，验证者采用情况仍待观察。美国财政部敲定支付稳定币州级监管的认定原则，符合条件的现有发行人获得有限过渡窗口，首批州认证时间待定。宏观上，中美将关税休战延至 2027 年 7 月 10 日，巴士拉附近油轮接连遇袭使海运风险持续。本期也跟踪 Kamino 商品信贷金库的赎回排队，实际回款进度仍待核验。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "jito-solana-v4-5-2-mainnet",
+        "event_id": "event-703b71a65aac8ddc43c5b543",
+        "topic": "market_structure",
+        "headline": "Jito-Solana 主网维护版纳入 Agave 调度器修复",
+        "what_happened": "Jito Foundation 发布主网版 v4.5.2-jito，纳入 Agave v4.5.2 的调度器修复，在区块中止时释放原先滞留的任务链，修复由此引起的内存泄漏。上游同时更新 QUIC 依赖。Jito 发布说明确认，Jito 专属功能与 v4.5.1-jito 相同。",
+        "why_it_matters": "修复进入 Jito 主网发布线后，运行 Jito-Solana 的验证者也有了包含该修复的版本。实际效果取决于升级采用率和调度器在生产中的表现，目前缺少验证者内存、故障率和交易落地的对比数据。",
+        "new_since_last_summary": "12 月 22 日已报道 Agave v4.5.2 预发布里的同一修复。本次新增的是 Jito 主网维护版可用。早于 v4.5.1-jito 的运营方仍需核对此前发布说明中的 BAM Registry 默认设置、出站连接和快照回滚要求。",
+        "what_to_watch": "关注主网版本分布、升级后区块中止时的验证者内存占用与重启情况，以及是否有可比较的交易落地数据。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-23T17:16:17Z",
+        "last_updated_at": "2026-12-23T17:16:17Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Mainnet - v4.5.2-jito",
+            "url": "https://github.com/jito-foundation/jito-solana/releases/tag/v4.5.2-jito",
+            "publisher": "Jito Foundation",
+            "published_at": "2026-12-23T17:16:17Z",
+            "retrieved_at": "2026-12-24T14:02:30Z",
+            "tier": 1
+          },
+          {
+            "source_id": "agave-releases-web",
+            "title": "Release v4.5.2",
+            "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2",
+            "publisher": "Anza",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          },
+          {
+            "source_id": "jito-release-notes",
+            "title": "Mainnet - v4.5.1-jito",
+            "url": "https://github.com/jito-foundation/jito-solana/releases/tag/v4.5.1-jito",
+            "publisher": "Jito Foundation",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [
+      {
+        "id": "genius-act-state-similarity-final-rule",
+        "event_id": "event-964135b5caca09712ae7a826",
+        "topic": "regulation",
+        "headline": "美国财政部敲定支付稳定币州级监管认定标准",
+        "what_happened": "财政部 12 月 23 日公布 GENIUS Act 最终规则，明确如何认定州监管制度与联邦框架实质相似。合并计算的未偿发行量不超过 100 亿美元的支付稳定币发行人，在其他条件满足且所在州的制度获认可后可选择州监管。财政部预刊文本写明，州监管认定条款自 Federal Register 刊登日生效，有限过渡安全港自 2027 年 1 月 18 日生效。",
+        "why_it_matters": "州级路径和有限安全港降低了认证期间的业务中断风险。安全港面向符合条件、在 2026 年 12 月 1 日前已获州许可并实际发行的机构，新发行仍受日常经营范围及历史发行量上限约束。过渡期自法案生效起最长 12 个月，也可能因认证决定或州许可失效等情况提前结束。",
+        "new_since_last_summary": "补录上一期未收录的财政部公告。新增的政策信息是最终认定原则和过渡条件。财政部表示认证委员会开始受理的日期将另行公布。",
+        "what_to_watch": "跟踪 Federal Register 刊登日、委员会受理公告、首批州认证及认定结果，观察发行人如何选择州级或联邦路径。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-23T13:27:00-05:00",
+        "last_updated_at": "2026-12-23T13:27:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-content-govdelivery-com",
+            "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+            "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9?reqfrom=share/",
+            "publisher": "U.S. Department of the Treasury",
+            "published_at": "2026-12-23T13:27:00-05:00",
+            "retrieved_at": "2026-12-24T14:02:30Z",
+            "tier": 1
+          },
+          {
+            "source_id": "treasury-state-rule-announcement",
+            "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+            "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+            "publisher": "U.S. Department of the Treasury",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          },
+          {
+            "source_id": "treasury-state-rule-text",
+            "title": "GENIUS Act Broad-Based Principles and Limited Transitional Safe Harbor (final rule text)",
+            "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+            "publisher": "U.S. Department of the Treasury",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-23",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "中美将吉隆坡经贸安排延长六个月",
+        "direction": "easing",
+        "explanation": "中国商务部确认，双方同意把相关安排从 2027 年 1 月 10 日延至 7 月 10 日，美方已先行宣布。新期限推迟了原定到期带来的关税跳升风险。芯片出口限制是另一条政策线，下一步看两国的落实公告和美国国会已通过的芯片管制法案如何处理。",
+        "citations": [
+          {
+            "source_id": "mofcom-trade-truce",
+            "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html",
+            "publisher": "中国商务部",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          },
+          {
+            "source_id": "ap-trade-truce",
+            "title": "US and China agree to extend their trade truce for 6 months",
+            "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+            "publisher": "Associated Press",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "name": "巴士拉附近油轮接连遇袭，伊拉克南部原油装运仍在继续",
+        "direction": "mixed",
+        "explanation": "UKMTO 12 月 23 日通告转述船方说法，一艘油轮轻微受损、仍可运行，船员安全。路透援引伊拉克安全部门及港口消息人士报道当天共有三艘油轮遇袭，并援引港口与石油业人士称南部原油出口作业仍在进行。实际风险先看船舶可用性、保险和装运延误，再看是否传导到原油出口量。",
+        "citations": [
+          {
+            "source_id": "ukmto-266-26",
+            "title": "UKMTO Warning 266-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261223-ukmto_warning_266-26.pdf?rev=e72d12b4db4b4cffa1783a97c7f6052c",
+            "publisher": "UK Maritime Trade Operations",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          },
+          {
+            "source_id": "reuters-gulf-tankers",
+            "title": "Three oil tankers attacked off Iraq’s Basra port",
+            "url": "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552",
+            "publisher": "Reuters via Arab News",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 2
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-27",
+        "title": "日本央行公布 12 月货币政策会议意见摘要",
+        "topic": "日本货币政策",
+        "why_watch": "排期为东京时间 12 月 28 日 08:50，即洛杉矶时间 12 月 27 日 15:50。关注委员对工资、通胀持续性和后续利率路径的分歧。",
+        "citations": [
+          {
+            "source_id": "boj-release-schedule",
+            "title": "Bank of Japan Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "title": "美国公布 11 月先行经济指标",
+        "topic": "美国贸易与库存",
+        "why_watch": "美国人口普查局计划于 08:30 ET 发布商品贸易以及零售和批发库存初值，可观察净出口与补库存是否对四季度增长形成支撑。",
+        "citations": [
+          {
+            "source_id": "census-advance-indicators",
+            "title": "Advance Economic Indicators Press Release Schedule",
+            "url": "https://www.census.gov/econ/indicators/release_schedule.html",
+            "publisher": "U.S. Census Bureau",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "美联储发布 12 月 FOMC 会议纪要",
+        "topic": "美国货币政策",
+        "why_watch": "美联储月度日历列于 14:00 ET，涵盖 12 月 8 至 9 日会议。关注委员如何权衡通胀和就业风险，以及对后续行动条件的分歧。",
+        "citations": [
+          {
+            "source_id": "fed-december-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          },
+          {
+            "source_id": "fed-monetary-policy",
+            "title": "Federal Reserve Board Monetary Policy: Upcoming Dates",
+            "url": "https://www.federalreserve.gov/monetarypolicy.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Kamino 商品信贷金库据报催还贷款以处理赎回",
+        "evidence": "Solana Compass 援引 Kamino 团队账号称，kicUSDC 金库已要求提前偿还 1,900 万美元贷款以处理赎回，预计 2027 年 2 月中下旬回款。Kamino 产品文档确认，超过即时流动性缓冲的赎回进入链上 FIFO 队列，贷款归还本金后优先用于清偿队列。",
+        "uncertainty": "金额与日期来自团队消息的媒体转述，原帖全文未能打开，也未能核对当前队列余额、具体贷款及还款交易。预计回款日仍取决于实际偿还，现有材料只支持跟踪流动性时点。",
+        "what_would_confirm": "查看金库披露的队列余额、回款凭证及对应 USDC 入账和赎回交易，并核对回款前后队列是否实际缩短。",
+        "citations": [
+          {
+            "source_id": "solana-compass-kamino-recall",
+            "title": "Kamino kicUSDC Withdrawals: $19M of Commodity Vault Loans Recalled, Repayment Due February 2027",
+            "url": "https://solanacompass.com/news/kamino-recalls-19m-of-commodity-loans-to-pay-kicusdc-withdrawals-with-repayment-expected-in-february-2027",
+            "publisher": "Solana Compass",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 2
+          },
+          {
+            "source_id": "kamino-commodity-yield-docs",
+            "title": "Commodity Yield",
+            "url": "https://docs.kamino.com/products/institutional-yield/commodities",
+            "publisher": "Kamino",
+            "published_at": null,
+            "retrieved_at": "2026-12-24T14:37:57Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置源中 12 个采集成功、4 个返回 304、1 个失败。Flashbots Collective 报 fetch failed，Ethereum PBS 和 relay 一手论坛覆盖有缺口。采集新增 12 份文档，74 份重复，236 份因文档时效规则过滤。",
+        "ChatGPT Discovery 已导入并确认 2 条均已存在。财政部公告发布于洛杉矶时间 12 月 23 日 10:27。候选包对含时区偏移的时间按文本排序，将这条公告归入七日补录。本期沿用候选分组并保留原始公告时间。",
+        "Solana MEV：已检查 Jito 发版、治理和公开检索。发版确认 Jito 专属功能维持原状，未取得 BAM、bundle、tip、私有订单流或执行质量的合格新证据。Jito 治理与 Syndica 订阅抓取成功，候选观察期内没有可用文档。",
+        "Solana DeFi：Jupiter 订阅成功。补查发现 Kamino 金库赎回线索，产品文档可证实排队机制，当前金额和回款进度缺原始披露或交易凭证，列为弱信号。其他重点协议未见达到核心门槛的新治理执行、采用或安全事件。Aave 两个候选仍属风险评估或参数建议，未取得链上执行凭证。",
+        "Solana 网络与客户端：Jito 主网维护版本由 Discovery 和 GitHub 原文核实，配置订阅未提供候选窗口记录。Solana Status 页面在 12 月 23 日与 24 日均无事故报告，暂无修复采用率或生产效果数据。Firedancer 既有发版已在上一期合并覆盖。",
+        "GDACS 本次抓取的 193 条记录中有 189 条 Green、4 条 Orange、0 条 Red。Orange 均为已知长期干旱，ZITA-26 为 Green。另查巴士拉航运事件并列入宏观观察，暂无候选及证据支持将其定为新的系统性出口中断警报。"
+      ]
+    },
+    "revision": null
+  }
+}
