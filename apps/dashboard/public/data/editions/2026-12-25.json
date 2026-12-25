@@ -1,0 +1,230 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-25-daniel-default-v1",
+    "edition_date": "2026-12-25",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-24T15:00:00.000Z",
+      "end": "2026-12-25T15:00:00.000Z",
+      "catchup_start": "2026-12-18T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-25T14:33:09.427Z",
+    "published_at": "2026-12-25T14:33:46.536Z",
+    "run_id": "candidates-2026-12-25-d3f0ce5b-e38d-42c1-a39c-18b778969b37",
+    "executive_summary": "Butter Network 事件暴露了跨链聚合器退出路由后仍可能存在的历史授权风险，最终损失与修复状态待核实。Solana 新提案瞄准历史归档成本，仍处构想阶段。东京 12 月核心 CPI 初值升至 3.1%，全国数据和日本央行委员意见将提供下一步线索。",
+    "risk_alerts": [
+      {
+        "id": "butter-router-v3-approvals",
+        "event_id": "event-596d7c5456caf49020899841",
+        "topic": "crypto_security",
+        "headline": "Butter Network 旧版路由器涉及多链资产损失，OKX DEX 已移除相关路由",
+        "what_happened": "Unchained 报道，攻击者利用用户此前授予 Butter Network Router V3.0 的代币授权转走资产。报道引用的安全监测估计超过 300 万美元，统计范围重叠，最终损失待核实。集成方 OKX DEX 在公告中确认资产转出并移除了 Butter 路由。",
+        "why_it_matters": "历史授权可以在用户停止使用服务后继续有效。聚合器移除路由可以阻止新增交易走该路径，既有授权仍需在各链分别撤销。",
+        "new_since_last_summary": "本期新增多链损失报道，以及 OKX DEX 移除路由并通知用户撤销相关授权的确认。",
+        "what_to_watch": "曾授权旧路由器的用户可按 OKX DEX 提示逐链检查并撤销相关授权。继续关注 Butter Network 的事故报告、按链核对后的损失和补偿安排。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-24T15:00:00Z",
+        "last_updated_at": "2026-12-24T15:00:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-unchainedcrypto-com",
+            "title": "Butter Network Tells Users to Revoke Router Approvals After Exploit Put at Over $3 Million",
+            "url": "https://unchainedcrypto.com/butter-network-tells-users-to-revoke-router-approvals-after-exploit-put-at-over-3-million/",
+            "publisher": "Unchained",
+            "published_at": "2026-12-24T15:00:00Z",
+            "retrieved_at": "2026-12-25T14:01:14Z",
+            "tier": 2
+          },
+          {
+            "source_id": "okx-dex-incident",
+            "title": "Statement on the Butter Network Security Incident",
+            "url": "https://www.okx.com/help/statement-on-the-butter-network-security-incident",
+            "publisher": "OKX",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          },
+          {
+            "source_id": "butter-router-docs",
+            "title": "Deployed Contracts v3",
+            "url": "https://docs.butternetwork.io/butter-swap-integration/deployed-contracts-v3.0",
+            "publisher": "Butter Network",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ],
+        "severity": "high"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "solana-simd-0792-entry-leaves",
+        "event_id": "event-30f3387917f391a3a5cfe946",
+        "topic": "market_structure",
+        "headline": "Solana 提出用交易消息哈希降低历史归档负担",
+        "what_happened": "SIMD-0792 提议将区块 entry 中用于承诺交易的 Merkle 树叶，从每个签名一个改为每笔交易的消息哈希一个。GitHub PR 仍开放，规范状态为 Idea，激活安排待定。",
+        "why_it_matters": "如果实现，归档节点为重建历史交易承诺所需保留的数据可能减少，收益取决于实际签名和交易数据。提案涉及验证者出块与重放的兼容性，交易排序、费用和执行表现仍需另行验证。",
+        "new_since_last_summary": "上一期关注 Jito-Solana v4.5.2 主网维护版。本期新增一项涉及主网未来数据格式的设计提案。",
+        "what_to_watch": "关注 Anza 与 Firedancer 的评审、跨客户端重放测试、归档开销测量和 feature gate 的发布安排。",
+        "impact_label": "uncertain",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-25T04:39:50Z",
+        "last_updated_at": "2026-12-25T04:39:50Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "SIMD-0792: Message Hash Entry Leaves",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/792",
+            "publisher": "Solana Improvement Documents",
+            "published_at": "2026-12-25T04:39:50Z",
+            "retrieved_at": "2026-12-25T14:01:14Z",
+            "tier": 1
+          },
+          {
+            "source_id": "solana-simd-spec",
+            "title": "SIMD-0792 proposed specification",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/792/files",
+            "publisher": "Solana Improvement Documents",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "东京 12 月核心通胀升至 3.1%",
+        "direction": "rising",
+        "explanation": "日本总务省统计局公布的东京 23 区 12 月中旬初值显示，剔除生鲜食品的 CPI 同比从 11 月的 2.8% 升至 3.1%，再剔除能源后为 2.6%。东京数据是全国 CPI 的先行指标。日本央行 12 月 18 日已将无担保隔夜拆借利率引导至约 1.5%，接下来观察全国数据是否延续加速，以及委员如何评估能源和服务价格。",
+        "citations": [
+          {
+            "source_id": "japan-stat-tokyo-cpi",
+            "title": "Consumer Price Index, Ku-area of Tokyo, December 2026, Preliminary",
+            "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+            "publisher": "Statistics Bureau of Japan",
+            "published_at": "2026-12-25T08:30:00+09:00",
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          },
+          {
+            "source_id": "boj-december-rate-decision",
+            "title": "Change in the Guideline for Money Market Operations",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-28",
+        "title": "日本央行公布 12 月政策会议意见摘要",
+        "topic": "macro",
+        "why_watch": "东京时间 08:50。关注委员对工资、服务通胀和下一次利率调整条件的看法。",
+        "citations": [
+          {
+            "source_id": "boj-release-calendar",
+            "title": "Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "title": "美国 11 月预估经济指标",
+        "topic": "macro",
+        "why_watch": "美东时间 08:30。货物贸易与批发、零售库存的预估值可帮助判断四季度净出口和库存贡献。",
+        "citations": [
+          {
+            "source_id": "census-advance-calendar",
+            "title": "Advance Economic Indicators Press Release Schedule",
+            "url": "https://www.census.gov/econ/indicators/release_schedule.html",
+            "publisher": "U.S. Census Bureau",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "美联储公布 12 月 8–9 日会议纪要",
+        "topic": "macro",
+        "why_watch": "美东时间 14:00。关注将利率目标区间升至 4.00%–4.25% 后，官员对通胀持续性和进一步收紧的判断。",
+        "citations": [
+          {
+            "source_id": "fed-december-calendar",
+            "title": "December 2026 Calendar",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "title": "中国公布 12 月官方采购经理指数",
+        "topic": "macro",
+        "why_watch": "北京时间 09:30。关注制造业新订单能否改善，以及生产与需求之间的差距。",
+        "citations": [
+          {
+            "source_id": "nbs-release-calendar",
+            "title": "Regular Press Release Calendar of NBS in 2026",
+            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+            "publisher": "National Bureau of Statistics of China",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T14:33:09.427Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave Horizon 拟调整代币化基金的净值预言机参数",
+        "evidence": "LlamaRisk 建议将 USTB、USYC 和 JTRSY 的最高预期年化收益参数提高至 4.25%，JAAA 提高至 5.50%，同时将 HINC 净值上行容忍度提高至 1.00%。这些是预言机过滤参数。提案列出 HINC 有四次净值更新触及现有上限的记录。",
+        "uncertainty": "参数变化目前来自治理论坛，实际生效、后续净值偏差和抵押估值影响仍待核实。",
+        "what_would_confirm": "核对 Horizon Operational Multisig 的执行交易、ParameterRegistry 的更新值和调整后数次净值发布。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Horizon NAV Bounds December 2026 Update",
+            "url": "https://governance.aave.com/t/risk-stewards-horizon-nav-bounds-december-2026-update/26841",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-24T15:12:53.000Z",
+            "retrieved_at": "2026-12-25T14:30:45.988Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置来源中，8 个抓取成功，8 个返回未修改。Flashbots Collective 抓取失败，跨链 MEV/PBS 论坛覆盖存在缺口。ChatGPT Discovery 的 2 条线索已导入并去重。",
+        "Solana MEV：检查了 Jito 治理与客户端发布。Jito 治理无窗口内文档，客户端发布源返回未修改。窗口内缺少可核验的 BAM、bundle 落地、tip 分布变化或执行质量对比。",
+        "Solana DeFi：检查了 Jupiter Research、Syndica 与 Discovery 线索。Jupiter 无新增文档，Syndica 返回未修改。本期未发现足够的新证据确认主网治理执行、流动性变化或新安全事件。",
+        "Solana 网络与客户端：官方状态页 12 月 24、25 日未报事故，Agave、Jito-Solana 与 Firedancer 发布源返回未修改。SIMD-0792 仍为 Idea，未见此次提议的主网激活或采用证据。",
+        "突发事件：本次 GDACS 馈送有 164 条绿色、4 条橙色及 0 条红色记录，橙色均为既有长期干旱。已在往期覆盖的土耳其地震未重复收录，ZITA-26 的 12 月 25 日官方更新仍为绿色。"
+      ]
+    }
+  }
+}
