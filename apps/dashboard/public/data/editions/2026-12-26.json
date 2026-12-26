@@ -1,0 +1,293 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-26-daniel-default-v1",
+    "edition_date": "2026-12-26",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-25T15:00:00.000Z",
+      "end": "2026-12-26T15:00:00.000Z",
+      "catchup_start": "2026-12-19T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-26T14:31:45.186Z",
+    "published_at": "2026-12-26T14:32:33.262Z",
+    "run_id": "candidates-2026-12-26-883beae3-8abf-4ac7-92d3-9a47e56c2d28",
+    "executive_summary": "Sifi 的资产转出报告再次提示跨链聚合器的历史授权风险，23.5 万美元仍是单一安全来源的初估。Solana 方面，Jupiter DAO 将于 12 月 27 日结束质押奖励续期投票，今日未发现足以确认 MEV 执行或 DeFi 参数变动的新证据。日本内阁敲定 2027 财年预算草案，后续关注国会审议及发债安排。",
+    "risk_alerts": [
+      {
+        "id": "sifi-legacy-token-approvals",
+        "event_id": "event-2ec31bbb91768a9ef7558d10",
+        "topic": "crypto_security",
+        "headline": "Sifi 三条链出现旧代币授权风险，损失初估约 23.5 万美元",
+        "what_happened": "crypto.news 援引安全监测机构 Blockaid 称，Ethereum、Polygon 和 Optimism 上曾授予 Sifi 无限代币额度的钱包发生资产转出。Blockaid 初步估算损失约 23.5 万美元。最终损失、受影响钱包数量和处置状态待核实。",
+        "why_it_matters": "停止使用跨链聚合器后，钱包以前授予的代币额度仍可能有效。Sifi 官方文档列出七条部署链，事件目前有公开报告的范围为上述三条。",
+        "new_since_last_summary": "上一期报道的是 Butter Network 旧路由器事件。本期新增涉及 Sifi 的另一宗资产转出报告，风险同样涉及历史授权。",
+        "what_to_watch": "曾用过 Sifi 的用户可通过可信钱包的授权管理功能逐链核对旧额度。关注协议方事故说明、各链损失复核和处置进度。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-25T17:24:00Z",
+        "last_updated_at": "2026-12-25T17:24:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-crypto-news",
+            "title": "Sifi exploit drains $235,000 from wallets in just three transactions",
+            "url": "https://crypto.news/sifi-exploit-drains-235000-wallets/",
+            "publisher": "crypto.news",
+            "published_at": "2026-12-25T17:24:00Z",
+            "retrieved_at": "2026-12-26T13:57:36Z",
+            "tier": 2
+          },
+          {
+            "source_id": "sifi-contract-docs",
+            "title": "Sifi Contract Addresses",
+            "url": "https://docs.sifi.org/contracts/addresses/",
+            "publisher": "Sifi",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ],
+        "severity": "high"
+      },
+      {
+        "id": "sichuan-luxian-earthquake",
+        "event_id": "event-3f1f99deba4cc284f13635b6",
+        "topic": "black_swan",
+        "headline": "四川泸县地震触发 GDACS 橙色告警，当地初查暂无人员伤亡",
+        "what_happened": "北京时间 12 月 26 日 16:58，四川泸州市泸县发生地震。中国地震台网测定为 4.5 级、深 10 公里。GDACS 按 5.1 级、深 10 公里发布橙色告警。中新社当晚援引泸州市应急管理局称，初查暂无人员伤亡，灾情仍在核实。",
+        "why_it_matters": "橙色告警提示需要跟进当地灾情。GDACS 所列震中周边人口是暴露估算，实际受灾情况以现场核查为准。",
+        "new_since_last_summary": "本期新增地震台网测定、GDACS 橙色告警和泸州市应急管理局的初步伤亡信息。",
+        "what_to_watch": "关注泸州市后续灾情通报及交通、电力、通信等基础设施运行情况。",
+        "impact_label": "uncertain",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-26T09:18:16.000Z",
+        "last_updated_at": "2026-12-26T09:18:16.000Z",
+        "citations": [
+          {
+            "source_id": "gdacs-alerts",
+            "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+            "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+            "publisher": "Global Disaster Alert and Coordination System",
+            "published_at": "2026-12-26T09:18:16.000Z",
+            "retrieved_at": "2026-12-26T14:29:21.538Z",
+            "tier": 1
+          },
+          {
+            "source_id": "china-earthquake-catalog",
+            "title": "中国地震台网速报目录",
+            "url": "https://data.earthquake.cn/datashare/report.shtml?PAGEID=earthquake_subao&gdbsTokenId=null",
+            "publisher": "国家地震科学数据中心",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          },
+          {
+            "source_id": "chinanews-luxian",
+            "title": "四川泸县发生4.5级地震 暂无人员伤亡",
+            "url": "https://www.chinanews.com/sh/2026/12-26/10755385.shtml",
+            "publisher": "中国新闻网",
+            "published_at": "2026-12-26T20:57:00+08:00",
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 2
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "elliptic-address-benchmark",
+        "event_id": "event-938ffea4d3e8f9cdcceca65f",
+        "topic": "ai_finance_crypto",
+        "headline": "比特币非法地址识别基准重测，随机森林 F1 从 0.846 降至 0.291",
+        "what_happened": "阿姆斯特丹大学研究者按地址首次出现时间划分 Elliptic++ 数据，只用预测时已知的信息重算特征。随机森林在非法地址类别上的 F1 从 0.846 降至 0.291。这两项分数来自同一篇 11 月预印本对不同评估方案的比较。",
+        "why_it_matters": "把预测时点之后的地址行为计入特征，会高估模型在实时反洗钱筛查中的识别能力。实际部署评估还需报告误报、漏报和对较新交易数据的表现。",
+        "new_since_last_summary": "本期候选报道补充了研究者与 Elliptic 的回应。预印本的结果适用于公开数据和所测模型，商业系统的实际表现仍待独立验证。",
+        "what_to_watch": "关注其他团队是否用严格按时间切分的样本复核，以及商业评估是否披露误报、漏报和样本外表现。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-26T12:30:00Z",
+        "last_updated_at": "2026-12-26T12:30:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-coindesk-com",
+            "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+            "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+            "publisher": "CoinDesk",
+            "published_at": "2026-12-26T12:30:00Z",
+            "retrieved_at": "2026-12-26T13:57:36Z",
+            "tier": 2
+          },
+          {
+            "source_id": "arxiv-elliptic-benchmark",
+            "title": "Revisiting Elliptic++ for Bitcoin Forensics: Feature Reconstruction and Leakage-Resistant Evaluation",
+            "url": "https://arxiv.org/abs/2611.04000",
+            "publisher": "arXiv",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [
+      {
+        "id": "jupiter-asr-2027-vote",
+        "event_id": "event-6afe7a8dcd596823cc1c3804",
+        "topic": "defi",
+        "headline": "Jupiter 质押奖励续期投票将于 12 月 27 日结束",
+        "what_happened": "Jupiter DAO 正在表决：2026 年第四季度分发后结束 Active Staking Rewards（ASR），或用 DAO 热钱包内已流通的 JUP 续期一年。续期方案每季度发放 2,500 万 JUP，为现行季度额度的一半，全年合计 1 亿 JUP。",
+        "why_it_matters": "续期选项会降低质押奖励开支，也可能改变用户持有质押头寸的意愿。第四季度奖励已获拨款，本次表决决定的是下一年度的安排。",
+        "new_since_last_summary": "补录候选包中的 12 月 20 日论坛提案。Jupiter 官方投票页已列出两个选项与 12 月 27 日截止日期，结果待公布。",
+        "what_to_watch": "关注最终票数、若通过后的首季拨款，以及治理团队计划在 2027 年上半年公布的长期激励方案。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-20T13:09:45.000Z",
+        "last_updated_at": "2026-12-20T13:09:45.000Z",
+        "citations": [
+          {
+            "source_id": "jupiter-research",
+            "title": "Proposal: Extend ASR Through 2027",
+            "url": "https://discuss.jup.ag/t/proposal-extend-asr-through-2027/40242",
+            "publisher": "Jupiter Research",
+            "published_at": "2026-12-20T13:09:45.000Z",
+            "retrieved_at": "2026-12-23T14:30:51.867Z",
+            "tier": 3
+          },
+          {
+            "source_id": "jupiter-asr-vote",
+            "title": "Proposal: Extend ASR Through 2027",
+            "url": "https://vote.jup.ag/proposal/FutRaq3grC2b5dEeMUS9PwMxXS5S6NFfpmnjTcgZz2xr",
+            "publisher": "Jupiter DAO",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          },
+          {
+            "source_id": "solana-compass-jupiter-asr",
+            "title": "Jupiter DAO ASR Vote Would Halve JUP Staking Rewards to 25M a Quarter Through 2027",
+            "url": "https://solanacompass.com/news/jupiter-dao-votes-on-halving-jup-staking-rewards-to-25m-a-quarter-through-2027",
+            "publisher": "Solana Compass",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 2
+          }
+        ],
+        "original_event_date": "2026-12-20",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "日本 2027 财年预算草案",
+        "direction": "mixed",
+        "explanation": "日本内阁 12 月 25 日通过 2027 财年一般会计预算草案，规模约 151.66 万亿日元。其中税收及印花收入预计约 99.76 万亿日元，预算列示公债收入约 39.51 万亿日元。国会审议和发债期限安排将决定何时以及如何体现为市场供给。",
+        "citations": [
+          {
+            "source_id": "japan-cabinet-fy2027",
+            "title": "令和8年12月25日（金）定例閣議案件",
+            "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+            "publisher": "日本首相官邸",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          },
+          {
+            "source_id": "japan-mof-fy2027",
+            "title": "令和９年度一般会計予算 歳出・歳入の構成",
+            "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/04.pdf#page=3",
+            "publisher": "日本财务省",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-27",
+        "title": "日本央行公布 12 月货币政策会议意见摘要",
+        "topic": "macro",
+        "why_watch": "日本时间 12 月 28 日 08:50，洛杉矶时间 12 月 27 日 15:50。关注委员对工资、服务通胀和后续政策步伐的判断。",
+        "citations": [
+          {
+            "source_id": "boj-release-calendar",
+            "title": "Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "title": "美国人口普查局发布 11 月先行经济指标",
+        "topic": "macro",
+        "why_watch": "美东时间 08:30。官方日历列为 12 月 28 日。关注商品贸易差额、零售及批发库存如何影响第四季度 GDP 的早期估算。",
+        "citations": [
+          {
+            "source_id": "census-indicators-calendar",
+            "title": "Economic Indicator Release Schedule: List View",
+            "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+            "publisher": "U.S. Census Bureau",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "美联储公布 12 月 FOMC 会议纪要",
+        "topic": "macro",
+        "why_watch": "美东时间 14:00。关注委员如何权衡持续偏高的通胀与就业走弱，以及哪些数据会改变后续政策判断。",
+        "citations": [
+          {
+            "source_id": "fed-december-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "中国国家统计局公布 12 月采购经理指数",
+        "topic": "macro",
+        "why_watch": "北京时间 12 月 31 日 09:30，洛杉矶时间 12 月 30 日 17:30。关注制造业新订单、出口订单和非制造业活动是否同步变化。",
+        "citations": [
+          {
+            "source_id": "china-nbs-release-calendar",
+            "title": "Regular Press Release Calendar of NBS in 2026",
+            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+            "publisher": "中国国家统计局",
+            "published_at": null,
+            "retrieved_at": "2026-12-26T14:31:45.186Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置源中 8 个抓取成功、8 个返回未更新（HTTP 304），Flashbots Collective 抓取失败。ChatGPT Discovery 已导入，复查时两条记录均已存在。",
+        "Solana MEV：Jito 治理与 Jito-Solana 发布源在窗口内无新文档。公开补查未找到新的 BAM 部署、已落地 bundle、私有订单流或可比执行质量证据。",
+        "Solana DeFi：Jupiter 的 ASR 仍在投票，Syndica 在窗口内无新文档。未找到可核实的新参数执行、协议事故或可归因资金流。",
+        "Solana 网络和客户端：官方状态页 12 月 25 日及截稿时的 26 日无事故通报。Agave、Firedancer 和 Jito-Solana 发布源均返回未更新，近期已报道的版本未重复收录，主网采用率和激活情况仍缺新证据。",
+        "黑天鹅：本次 GDACS RSS 有 151 条绿色、5 条橙色及 0 条红色。新增橙色为四川泸县地震，其余四条为持续干旱。"
+      ]
+    }
+  }
+}

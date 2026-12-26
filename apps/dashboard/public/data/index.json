@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-25T14:33:46.536Z",
+  "generatedAt": "2026-12-26T14:32:33.262Z",
   "editions": [
+    {
+      "editionId": "2026-12-26-daniel-default-v1",
+      "editionDate": "2026-12-26",
+      "profileVersion": 3,
+      "status": "published",
+      "generatedAt": "2026-12-26T14:31:45.186Z",
+      "publishedAt": "2026-12-26T14:32:33.262Z",
+      "revisionNumber": 1
+    },
     {
       "editionId": "2026-12-25-daniel-default-v1",
       "editionDate": "2026-12-25",
