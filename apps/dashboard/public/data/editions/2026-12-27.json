@@ -1,0 +1,213 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-27-daniel-default-v1",
+    "edition_date": "2026-12-27",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-26T15:00:00.000Z",
+      "end": "2026-12-27T15:00:00.000Z",
+      "catchup_start": "2026-12-20T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-27T14:36:37.915Z",
+    "published_at": "2026-12-27T14:37:17.926Z",
+    "run_id": "candidates-2026-12-27-5c07ab55-9f17-48f0-99a8-188f8fe20950",
+    "executive_summary": "Curve 披露旧版 FPI/FRAX 池在防护生效前损失约 5.5 万美元，其他受影响池的防护效果仍待独立核验。今天未找到足以确认 Solana MEV 执行或 DeFi 参数变化的新证据。中国规模以上工业企业累计利润增速从 16.0% 放缓至 14.8%，电子设备制造与汽车制造的利润走势继续分化。",
+    "risk_alerts": [
+      {
+        "id": "curve-legacy-fpi-frax-loss",
+        "event_id": "event-17548f61ba505c8e21d77a9f",
+        "topic": "crypto_security",
+        "headline": "Curve 称旧版 FPI/FRAX 池损失约 5.5 万美元",
+        "what_happened": "Curve 12 月 26 日披露，少数采用 2023 年以前代码的交易池存在安全问题，FPI/FRAX 池在防护生效前损失约 5.5 万美元。Curve 称其他受影响的池已获保护，其余资金安全，后续尝试未造成更多损失。这些处置结果仍待独立核实。",
+        "why_it_matters": "同一套旧代码可能仍用于多个交易池。受影响池的完整清单、各池的当前配置和永久修复进度，会影响流动性提供者判断自己的敞口。",
+        "new_since_last_summary": "本期新增 Curve 对 FPI/FRAX 损失的披露。同次公告中的 33 ETH 来自 2023 年受影响的另一个 CRV/ETH 池，已转入 DAO 金库。FPI/FRAX 的损失处置仍待披露。",
+        "what_to_watch": "关注 Curve 是否公布受影响池地址、长期修复方案以及对 FPI/FRAX 流动性提供者的赔付安排。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-26T19:34:00-05:00",
+        "last_updated_at": "2026-12-26T19:34:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-tokenpost-com",
+            "title": "Curve Fixes Pool Security Flaws After Exploit Drains About $55,000",
+            "url": "https://www.tokenpost.com/news/technology/82553",
+            "publisher": "TokenPost",
+            "published_at": "2026-12-26T19:34:00-05:00",
+            "retrieved_at": "2026-12-27T13:58:39.813Z",
+            "tier": 2
+          },
+          {
+            "source_id": "curve-finance-incident-announcement",
+            "title": "Curve Finance disclosure on legacy pools and FPI/FRAX",
+            "url": "https://x.com/CurveFinance/status/2136850512896995725",
+            "publisher": "Curve Finance",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          },
+          {
+            "source_id": "curve-finance-announcement-mirror",
+            "title": "Curve Finance announcement mirror, post 1338",
+            "url": "https://telemoon.app/channel/curvefiann/posts",
+            "publisher": "Telemoon",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 3
+          },
+          {
+            "source_id": "the-defiant-curve-legacy",
+            "title": "Curve Says Attack Drained About $55,000 From Legacy Pool",
+            "url": "https://thedefiant.io/news/hacks/curve-says-attack-drained-about-55-000-from-legacy-pool",
+            "publisher": "The Defiant",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 2
+          }
+        ],
+        "severity": "high"
+      }
+    ],
+    "must_read": [],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "中国规模以上工业企业利润",
+        "direction": "mixed",
+        "explanation": "国家统计局公布，1–11 月全国规模以上工业企业利润按可比口径同比增长 14.8%，低于 1–10 月的 16.0%。计算机、通信和其他电子设备制造业利润同比翻倍，汽车制造业下降 28.5%。12 月 PMI 的新订单分项将为观察需求变化提供另一组数据。",
+        "citations": [
+          {
+            "source_id": "nbs-industrial-profits-2026-11",
+            "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html",
+            "publisher": "中国国家统计局",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          },
+          {
+            "source_id": "nbs-industrial-profits-2026-10",
+            "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+            "publisher": "中国国家统计局",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-27",
+        "title": "日本央行公布 12 月会议意见摘要",
+        "topic": "macro",
+        "why_watch": "日本时间 12 月 28 日 08:50，洛杉矶时间 12 月 27 日 15:50。关注委员如何判断工资、服务通胀与进一步加息的条件。",
+        "citations": [
+          {
+            "source_id": "boj-release-calendar",
+            "title": "Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "title": "美国人口普查局发布 11 月先行经济指标",
+        "topic": "macro",
+        "why_watch": "洛杉矶时间 05:30。商品贸易差额和批发、零售库存将为第四季度 GDP 估算提供新数据。",
+        "citations": [
+          {
+            "source_id": "census-advance-indicators-calendar",
+            "title": "Advance Economic Indicators Release Schedule",
+            "url": "https://www.census.gov/econ/indicators/release_schedule.html",
+            "publisher": "U.S. Census Bureau",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "美联储公布 12 月 FOMC 会议纪要",
+        "topic": "macro",
+        "why_watch": "洛杉矶时间 11:00。关注委员对通胀和就业风险的权衡，以及什么数据会改变政策判断。",
+        "citations": [
+          {
+            "source_id": "fed-december-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "中国国家统计局发布 12 月 PMI",
+        "topic": "macro",
+        "why_watch": "北京时间 12 月 31 日 09:30，洛杉矶时间 12 月 30 日 17:30。关注制造业新订单、出口订单与非制造业活动是否同步改善。",
+        "citations": [
+          {
+            "source_id": "nbs-release-calendar-2026",
+            "title": "Regular Press Release Calendar of NBS in 2026",
+            "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+            "publisher": "中国国家统计局",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "银企直联遭攻击，部分支付机构确认近期遇袭",
+        "evidence": "每日经济新闻采访多家支付机构，部分机构确认近期遇到攻击，其中一家称其风控措施保障了资金和信息安全。该报核对的金蝶客户通知建议增加银行端独立复核、设置收款白名单及交易限额。财新此前报道个别企业出现盗划损失。",
+        "uncertainty": "受影响机构数量、损失总额及 AI 在事件中的具体作用均缺独立核验。各机构遭遇的攻击与损失情况可能不同。",
+        "what_would_confirm": "关注监管机构、银行或受影响企业披露的核定损失、影响范围与事件复盘，以及银行端独立复核的落地情况。",
+        "citations": [
+          {
+            "source_id": "nbd-bank-erp-payments",
+            "title": "多家支付机构银企直联端口遭入侵？有机构回应：近期确实受到攻击",
+            "url": "https://www.nbd.com.cn/articles/2026-12-27/4688388.html",
+            "publisher": "每日经济新闻",
+            "published_at": "2026-12-27T19:05:32+08:00",
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 2
+          },
+          {
+            "source_id": "caixin-bank-erp-payments",
+            "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
+            "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+            "publisher": "财新",
+            "published_at": null,
+            "retrieved_at": "2026-12-27T14:36:37.915Z",
+            "tier": 2
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置源中，8 个抓取成功、8 个返回未更新（HTTP 304）。Flashbots Collective 抓取失败。ChatGPT Discovery 的两条记录此前已导入，本次复查均为重复。",
+        "Solana MEV 方面，Jito 治理源可访问，窗口内无新文档。补查未发现新的 BAM 部署、已落地 bundle 或可比的执行质量数据。",
+        "Solana DeFi 方面，Jupiter Research 在窗口内无新文档，Syndica 返回未更新。Jupiter ASR 表决已到截止时间，所查页面尚未显示最终结果。未找到新的链上参数执行证据。",
+        "Solana 网络与客户端方面，官方状态页截至截稿未列出 12 月 26 日和 27 日事故。Agave、Firedancer 与 Jito-Solana 发布源均返回未更新，未发现新的主网激活或采用率证据。",
+        "GDACS RSS 有 135 条绿色、5 条橙色、0 条红色。橙色记录为上一期已报道的四川泸县地震和四项持续干旱。"
+      ]
+    }
+  }
+}
