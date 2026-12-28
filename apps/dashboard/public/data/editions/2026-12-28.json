@@ -1,0 +1,306 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-28-daniel-default-v1",
+    "edition_date": "2026-12-28",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-27T15:00:00.000Z",
+      "end": "2026-12-28T15:00:00.000Z",
+      "catchup_start": "2026-12-21T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-28T14:35:35.123Z",
+    "published_at": "2026-12-28T14:36:14.223Z",
+    "run_id": "candidates-2026-12-28-77b69a84-b6f6-4034-aff8-95a9f30ac0dc",
+    "executive_summary": "Jupiter DAO 据报道通过延续 ASR 的方案，2027 年每季 JUP 奖励减半，首期拨付仍待确认。韩国金融委员会公布金融业与数字资产服务商的抗量子密码迁移计划，接下来要看行业细则如何落地。日本央行会议摘要显示，部分委员支持继续加息，后续节奏仍取决于数据。",
+    "risk_alerts": [],
+    "must_read": [
+      {
+        "id": "jupiter-asr-2027-vote",
+        "event_id": "event-366cd97a90fa7e4c9701872a",
+        "topic": "defi",
+        "headline": "Jupiter DAO 据报通过 2027 年 ASR 续期，季度奖励减半",
+        "what_happened": "Solana Compass 引述 Jupiter DAO 称，约 4.507 亿票参与，约 83% 支持续期。2027 年每季度分配 2500 万 JUP，全年共 1 亿枚，从 DAO 热钱包内已有流通代币拨付。2026 年第四季度奖励仍按原安排发放。",
+        "why_it_matters": "季度拨付从 5000 万降至 2500 万 JUP，减少了从 DAO 金库流向质押者的奖励，也可能降低质押同时做空 JUP 的收益。仓位变化仍取决于实际质押量和永续资金费率。",
+        "new_since_last_summary": "上一期关注投票截止。本期新增通过结果的报道，官方论坛可核对方案条款。票数和支持率沿用媒体归因。",
+        "what_to_watch": "关注首期拨付交易、申领时间，以及奖励调整后质押余额和永续资金费率的变化。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-27T15:25:00Z",
+        "last_updated_at": "2026-12-27T15:25:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Jupiter DAO Approves JUP Staking Rewards Through 2027 at 25M a Quarter",
+            "url": "https://solanacompass.com/news/jupiter-dao-approves-jup-staking-rewards-through-2027-at-25m-a-quarter",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-27T15:25:00Z",
+            "retrieved_at": "2026-12-28T14:03:43.169Z",
+            "tier": 2
+          },
+          {
+            "source_id": "jupiter-research",
+            "title": "Proposal: Extend ASR Through 2027",
+            "url": "https://discuss.jup.ag/t/proposal-extend-asr-through-2027/40242",
+            "publisher": "Jupiter Research",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          },
+          {
+            "source_id": "techflowpost",
+            "title": "Jupiter DAO Votes to Pass Proposal to Extend ASR to 2027",
+            "url": "https://techflowpost.com/en-US/newsletter/151420/jupiter-dao-extends-asr-through-2027",
+            "publisher": "TechFlow",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "id": "korea-fsc-pqc-transition",
+        "event_id": "event-76592d2b022cfc522769e058",
+        "topic": "regulation",
+        "headline": "韩国公布金融业抗量子密码迁移计划，交易所审查拟纳入安全要求",
+        "what_happened": "韩国金融委员会拟于 2027 年 1 月成立公私协作机构，制定抗量子密码（PQC）路线图和指引，优先推进金融共同基础设施及大型机构核心系统。数字资产领域拟在 2027 年下半年把相关安全因素纳入交易支持审查，并从第四季度起逐步迁移与用户资产保护直接相关的系统。",
+        "why_it_matters": "如果行业准则按计划修订，安全准备情况将进入交易所的资产审查，服务商也要为认证、通信与托管系统安排兼容性测试。",
+        "new_since_last_summary": "本次公开了金融业与数字资产服务商的推进顺序和拟议时间。执行仍取决于实施指南及行业自律准则。",
+        "what_to_watch": "关注 1 月协作机构的工作范围、行业协会 DAXA 的规则文本，以及首批服务商的迁移和测试计划。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-28T09:51:00Z",
+        "last_updated_at": "2026-12-28T09:51:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+            "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+            "publisher": "The Block",
+            "published_at": "2026-12-28T09:51:00Z",
+            "retrieved_at": "2026-12-28T14:03:43.169Z",
+            "tier": 2
+          },
+          {
+            "source_id": "korea-fsc",
+            "title": "Financial sector post-quantum cryptography transition plan",
+            "url": "https://www.fsc.go.kr/no010101/88474",
+            "publisher": "韩国金融委员会",
+            "published_at": "2026-12-28T15:00:00+09:00",
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "kyobo-stablecoin-payout-controls",
+        "event_id": "event-082e8725f544e1518982c43f",
+        "topic": "defi",
+        "headline": "教保生命在 Solana 和 Ethereum 钱包模拟测试稳定币保险给付",
+        "what_happened": "韩国教保生命披露，与 ANAM145、Node Infra 和 Solana 基金会合作，在测试环境模拟年金给付。公司称已测试重复、未授权及超限付款的拦截，并复核收款地址与给付信息，对照内部记录和链上交易。",
+        "why_it_matters": "对保险机构而言，钱包付款能否进入业务流程，取决于付款授权、异常暂停与账实核对能否配合现有内控。",
+        "new_since_last_summary": "6 月试验检验收付功能是否可行。本次公开的是 12 月初完成的内控试验，披露的给付均为模拟。",
+        "what_to_watch": "关注是否公布真实客户试点、采用的网络与稳定币，以及可独立核对的测试或审计结果。",
+        "impact_label": "uncertain",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-28T07:28:00Z",
+        "last_updated_at": "2026-12-28T07:28:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-solanacompass-com",
+            "title": "Kyobo Life Tests Stablecoin Insurance Payout Controls Using Solana and Ethereum Wallets",
+            "url": "https://solanacompass.com/news/kyobo-life-tests-stablecoin-insurance-payout-controls-using-solana-and-ethereum-wallets",
+            "publisher": "Solana Compass",
+            "published_at": "2026-12-28T07:28:00Z",
+            "retrieved_at": "2026-12-28T14:03:43.169Z",
+            "tier": 2
+          },
+          {
+            "source_id": "kyobo-newsroom",
+            "title": "Kyobo Life tests security and controls for stablecoin insurance payouts",
+            "url": "https://news.kyobo.com/%EA%B5%90%EB%B3%B4%EC%83%9D%EB%AA%85-%EC%8A%A4%ED%85%8C%EC%9D%B4%EB%B8%94%EC%BD%94%EC%9D%B8-%ED%99%9C%EC%9A%A9-%EB%B3%B4%ED%97%98%EA%B8%88-%EC%A7%80%EA%B8%89/",
+            "publisher": "Kyobo Life",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "catch_up": [],
+    "market_macro_pulse": [
+      {
+        "name": "日本央行 12 月会议意见摘要",
+        "direction": "mixed",
+        "explanation": "12 月 17–18 日会议的摘要显示，部分意见认为金融条件仍宽松，支持继续加息。后续逐次会议评估工资、消费与物价表现，加息时点和步伐未预设。对日元融资而言，后续数据将影响利差和套息头寸的敏感度。",
+        "citations": [
+          {
+            "source_id": "discovery-boj-or-jp",
+            "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+            "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+            "publisher": "Bank of Japan",
+            "published_at": "2026-12-28T08:50:00+09:00",
+            "retrieved_at": "2026-12-28T14:03:43.169Z",
+            "tier": 1
+          },
+          {
+            "source_id": "boj-release-calendar",
+            "title": "Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar/",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-28",
+        "title": "日本央行发布 11 月贷款平均合同利率",
+        "topic": "macro",
+        "why_watch": "洛杉矶时间 15:50，对应日本时间 12 月 29 日 08:50。观察银行贷款定价对政策利率调整的传导。",
+        "citations": [
+          {
+            "source_id": "boj-release-calendar",
+            "title": "Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar/",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "美联储公布 12 月 FOMC 会议纪要",
+        "topic": "macro",
+        "why_watch": "洛杉矶时间 11:00。关注政策委员怎样权衡通胀和就业风险，以及哪些数据可能改变利率判断。",
+        "citations": [
+          {
+            "source_id": "fed-december-calendar",
+            "title": "Federal Reserve Board Calendar: December 2026",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "中国国家统计局发布 12 月 PMI",
+        "topic": "macro",
+        "why_watch": "洛杉矶时间 17:30，对应北京时间 12 月 31 日 09:30。关注制造业订单与非制造业活动是否同步改善。",
+        "citations": [
+          {
+            "source_id": "nbs-release-calendar-2026",
+            "title": "2026 年国家统计局主要统计信息发布日程表",
+            "url": "https://www.stats.gov.cn/sj/fbrc/ljxxfb/202512/t20251224_1962137.html",
+            "publisher": "中国国家统计局",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-03",
+        "title": "日本央行发布 12 月账户余额变动及市场操作",
+        "topic": "macro",
+        "why_watch": "洛杉矶时间 20:00，对应日本时间 1 月 4 日 13:00。关注年末日元流动性变化的来源及央行操作。",
+        "citations": [
+          {
+            "source_id": "boj-release-calendar",
+            "title": "Release Schedule",
+            "url": "https://www.boj.or.jp/en/about/calendar/",
+            "publisher": "Bank of Japan",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "Aave V3 风险团队建议调整 cbBTC 与 USD₮0 供应上限",
+        "evidence": "LlamaRisk 建议把 Ethereum Core 的 cbBTC 上限由 30,000 提至 32,500，把 Arbitrum 的 USD₮0 上限由 1 亿降至 7500 万。论坛所列 cbBTC 当前上限使用率为 95.7%。",
+        "uncertainty": "论坛描述的是 Risk Steward 拟执行的调整，尚未核对到对应链上执行记录。",
+        "what_would_confirm": "两个市场各自的执行交易及储备配置显示目标上限。",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply Cap Changes on Aave V3 / 2026.12.28",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-28/26859",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-28T09:42:28.000Z",
+            "retrieved_at": "2026-12-28T14:32:54.619Z",
+            "tier": 3
+          },
+          {
+            "source_id": "llamarisk-dashboard",
+            "title": "Aave V3 Risk Parameter Updates",
+            "url": "https://dashboard.llamarisk.com/protocols/aave/risk-parameter-updates/v3",
+            "publisher": "LlamaRisk",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "title": "厄瓜多尔 Esmeraldas 洪灾启动 Copernicus 应急制图",
+        "evidence": "GDACS 于 12 月 28 日通报 Copernicus EMSR943 制图启动。厄瓜多尔风险管理部门的情况报告记录了 Esmeraldas 多处临时安置点。该洪灾在 GDACS 仍为绿色。",
+        "uncertainty": "道路、港口和炼厂的持续运营影响仍待当地机构公布。",
+        "what_would_confirm": "当地政府、港口或炼厂运营方发布明确的关闭范围、影响量或复工时间。",
+        "citations": [
+          {
+            "source_id": "gdacs-alerts",
+            "title": "Overall Green Flood in Ecuador, event 1104167",
+            "url": "https://www.gdacs.org/report.aspx?episodeid=47&eventid=1104167&eventtype=FL",
+            "publisher": "GDACS",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          },
+          {
+            "source_id": "gdacs-news",
+            "title": "Flood in Ecuador: Copernicus EMS activation",
+            "url": "https://www.gdacs.org/",
+            "publisher": "GDACS",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          },
+          {
+            "source_id": "ecuador-sngr",
+            "title": "SitRep 170: Lluvias con incidencia del Evento El Niño",
+            "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_170_Lluvias_29082026_al_27122026_19h30.pdf",
+            "publisher": "Ecuador SNGR",
+            "published_at": null,
+            "retrieved_at": "2026-12-28T14:35:35.123Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置来源中 9 个抓取成功，7 个返回 HTTP 304。Flashbots Collective（flashbots-collective）抓取失败。ChatGPT Discovery 的 4 条当日线索均已入库。",
+        "Solana MEV：检查了 Jito/BAM 更新与公开执行资料，未发现时段内可独立核对的新 bundle 执行、私有订单流或排序质量数据。Jito 治理与 Syndica 来源在窗口内无文档。",
+        "Solana DeFi：找到 Jupiter ASR 续期表决结果的报道及教保生命支付内控试验披露，首期奖励拨付、真实保单付款及其他重点协议的新参数执行均缺少可核对记录。Jupiter Research 定时源窗口内无文档，已补查官方论坛提案。",
+        "Solana 网络与客户端：Solana Status 成功抓取，窗口内无新增事件文档。Agave、Jito-Solana 和 Firedancer 发布源均返回 304，未找到合格的新主网激活或验证者采用证据。",
+        "GDACS 官方订阅源有 119 条绿色、5 条橙色和 0 条红色。橙色为此前已报道的四川泸县地震和 4 条持续性干旱。厄瓜多尔洪灾补查了制图启动及当地灾情通报。"
+      ]
+    }
+  }
+}
