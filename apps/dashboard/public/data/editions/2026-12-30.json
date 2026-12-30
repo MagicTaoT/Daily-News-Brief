@@ -1,0 +1,364 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-30-daniel-default-v1",
+    "edition_date": "2026-12-30",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-29T15:00:00.000Z",
+      "end": "2026-12-30T15:00:00.000Z",
+      "catchup_start": "2026-12-23T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-30T14:36:53Z",
+    "published_at": "2026-12-30T14:37:41.505Z",
+    "run_id": "candidates-2026-12-30-6ef60d49-860c-4601-ac78-e26f0f2e4219",
+    "executive_summary": "今天最紧迫的是 Bittensor 停出块引发的 TAO 服务限制，恢复结算和兑现赔付承诺各有时间表。Solana 方面，Firedancer 主网就绪版变更了验证者启用 bundle 的配置要求，部署规模和实际执行影响仍待验证。美国法院对三项单股永续合约批准的暂缓令，为此类产品能否沿用期货监管路径增加了不确定性。",
+    "risk_alerts": [
+      {
+        "id": "bittensor-tao-mainnet-interruption",
+        "event_id": "event-b1fdc19fd5b6b44df5647a0b",
+        "topic": "crypto_security",
+        "headline": "Bittensor 一度停止出块，多家交易所限制 TAO 服务",
+        "what_happened": "Bittensor 主网在疑似安全事件后停止出块。Coinbase 状态页显示 TAO 交易和质押暂停、代币收发延迟，法币出入金正常。Bithumb 另行暂停 TAO 充提。",
+        "why_it_matters": "出块暂停会延迟原生 TAO 转账和质押结算。即使链恢复出块，交易所也可能需要单独核验网络稳定性后才恢复服务。",
+        "new_since_last_summary": "据媒体引述，事件约涉及 23 万 TAO。联合创始人称约 9.1 万 TAO 已追回，并承诺在未来数周以 TAO 补偿未追回部分。损失、追回量和赔付进度仍待独立核实。",
+        "what_to_watch": "关注连续出块、交易所恢复公告、项目方公布的事件复盘及实际赔付记录。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-30T08:01:00-05:00",
+        "last_updated_at": "2026-12-30T08:01:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-coindesk-com",
+            "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+            "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+            "publisher": "CoinDesk",
+            "published_at": "2026-12-30T08:01:00-05:00",
+            "retrieved_at": "2026-12-30T14:01:22Z",
+            "tier": 2
+          },
+          {
+            "source_id": "coinbase-exchange-status",
+            "title": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
+            "url": "https://status.exchange.coinbase.com/incidents/sv64qk513q5t",
+            "publisher": "Coinbase Exchange",
+            "published_at": "2026-12-29T23:26:00-08:00",
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          },
+          {
+            "source_id": "bithumb-notices",
+            "title": "비트텐서(TAO) 입출금 일시 중단 안내",
+            "url": "https://m-feed.bithumb.com/notice/1656506",
+            "publisher": "Bithumb",
+            "published_at": "2026-12-30T15:05:00+09:00",
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          },
+          {
+            "source_id": "the-defiant",
+            "title": "Bittensor Co-Founder Reports 91,000 TAO Recovered",
+            "url": "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered",
+            "publisher": "The Defiant",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 2
+          },
+          {
+            "source_id": "bittensor-explorer",
+            "title": "Extrinsic 9833943-0",
+            "url": "https://bittensor.ai/explorer/extrinsic/9833943-0",
+            "publisher": "Bittensor.ai",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ],
+        "severity": "high"
+      },
+      {
+        "id": "velo-finance-admin-review",
+        "event_id": "event-71fd38c07f06f49a93ef3560",
+        "topic": "crypto_security",
+        "headline": "Velo Finance 将早前异常划转与管理员权限失陷联系起来",
+        "what_happened": "据 EconoTimes 转述，Velo Finance 初步调查指向管理员钱包权限失陷。团队称已撤销该钱包的管理权限，并恢复由 timelock 和多签控制特权操作。",
+        "why_it_matters": "团队报告约 733 个钱包涉及合计约 2.2 亿 VELO 的异常划转。历史授权可能持续有效，旧合约的权限管理仍关系到此前与协议交互过的钱包。",
+        "new_since_last_summary": "本次更新补充了团队对早前划转的初步解释和已采取的控制措施。受影响范围和修复效果仍待核实，补偿仍在评估。",
+        "what_to_watch": "关注项目方公布的受影响范围、权限变更记录和补偿安排。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-29T15:18:00Z",
+        "last_updated_at": "2026-12-29T15:18:00Z",
+        "citations": [
+          {
+            "source_id": "discovery-econotimes-com",
+            "title": "Velo Finance Traces Unauthorized Transfers to Administrator Wallet",
+            "url": "https://econotimes.com/Velo-Finance-Traces-Unauthorized-Transfers-to-Administrator-Wallet-1790499",
+            "publisher": "EconoTimes",
+            "published_at": "2026-12-29T15:18:00Z",
+            "retrieved_at": "2026-12-30T14:01:22Z",
+            "tier": 2
+          },
+          {
+            "source_id": "itokenly",
+            "title": "Velo Finance token approvals (December 2026)",
+            "url": "https://itokenly.com/hacks/velo-finance-token-approvals-december-2026",
+            "publisher": "iTokenly",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 3
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [
+      {
+        "id": "firedancer-mainnet-26-12-2",
+        "event_id": "event-1bef81b037cd23750d4c0952",
+        "topic": "market_structure",
+        "headline": "Firedancer v26.12.2 标为主网就绪，更新 bundle 配置要求",
+        "what_happened": "Firedancer 发布主网就绪版 v26.12.2，修复网络服务器错误处理，改进快照下载和区块回放，并允许无需重启即新增 shred 转发目的地。",
+        "why_it_matters": "验证者启用 bundle 时需配置 use_consumed_cus=true。升级后要核对 bundle 服务配置、转发和监控，才能判断日常运行是否改善。",
+        "new_since_last_summary": "部分能力此前已在测试网版出现，此次进入主网就绪版本。版本说明列出的 Solana 2.0 客户端支持与链上 feature gate 的实际激活各有时间表。",
+        "what_to_watch": "关注主网节点实际升级比例、feature gate 状态，以及升级前后可比的交易落地和执行表现。",
+        "impact_label": "positive",
+        "verification_status": "confirmed",
+        "first_seen_at": "2026-12-29T20:23:49Z",
+        "last_updated_at": "2026-12-29T20:23:49Z",
+        "citations": [
+          {
+            "source_id": "discovery-github-com",
+            "title": "Firedancer Mainnet Release v26.12.2",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.2",
+            "publisher": "Firedancer",
+            "published_at": "2026-12-29T20:23:49Z",
+            "retrieved_at": "2026-12-30T14:01:22Z",
+            "tier": 1
+          },
+          {
+            "source_id": "firedancer-networking",
+            "title": "Networking",
+            "url": "https://docs.firedancer.io/guide/networking.html",
+            "publisher": "Firedancer",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          },
+          {
+            "source_id": "firedancer-testnet",
+            "title": "Firedancer Testnet Release v26.12.1",
+            "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.1",
+            "publisher": "Firedancer",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          },
+          {
+            "source_id": "solana-status",
+            "title": "Solana Status",
+            "url": "https://status.solana.com/",
+            "publisher": "Solana",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "id": "aave-v3-four-supply-cap-proposals",
+        "event_id": "event-110cdeca3ff6909bdcac8e21",
+        "topic": "defi",
+        "headline": "LlamaRisk 建议调整 Aave V3 三个市场的四项供给上限",
+        "what_happened": "论坛建议将 Monad 的 USDe 上限从 1 亿调至 1.2 亿、syrupUSDC 从 7,500 万调至 9,500 万；将 Ethereum Core 的 DAI 从 1.5 亿降至 1.25 亿、Base 的 weETH 从 17,500 降至 16,000。",
+        "why_it_matters": "LlamaRisk 报告 Monad 两项供给上限均已用满，且部分大额循环借贷仓位接近清算阈值。扩容可增加存款空间，后续风险取决于新增仓位是否进一步集中。",
+        "new_since_last_summary": "新增的是四项建议和相应仓位数据。DelayFi 在美东时间 07:25 查到四项上限仍为原值。",
+        "what_to_watch": "关注对应市场的链上参数变更记录，以及扩容后存款集中度和仓位健康因子的变化。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-30T12:08:40.000Z",
+        "last_updated_at": "2026-12-30T12:08:40.000Z",
+        "citations": [
+          {
+            "source_id": "aave-governance",
+            "title": "Risk Stewards: Supply Cap Changes on Aave V3 / 2026.12.30",
+            "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+            "publisher": "Aave Governance",
+            "published_at": "2026-12-30T12:08:40.000Z",
+            "retrieved_at": "2026-12-30T14:33:56.447Z",
+            "tier": 3
+          },
+          {
+            "source_id": "delayfi",
+            "title": "Aave risk steward proposes more room for USDe and syrupUSDC on Monad",
+            "url": "https://delayfi.com/promise/aave-v3-risk-steward-supply-caps-2026-12-30",
+            "publisher": "DelayFi",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 3
+          }
+        ]
+      }
+    ],
+    "catch_up": [
+      {
+        "id": "us-single-stock-perps-approval-stay",
+        "event_id": "event-3132aa6c84b387e79d27156a",
+        "topic": "regulation",
+        "headline": "美国联邦法院暂缓三家交易所的单股永续合约批准",
+        "what_happened": "纽约南区联邦地区法院暂缓 CFTC 于 11 月 3 日对 Kalshi、Coinbase Derivatives 和 Bitnomial 的单股衍生品批准，并要求被告七天内遵守临时命令。",
+        "why_it_matters": "法院在诉讼的临时阶段认为，原告很可能证明相关合约属于证券型掉期。归类结果将影响产品适用的监管机构和上架程序。",
+        "new_since_last_summary": "补录 12 月 29 日的法院命令。临时限制适用于命令列出的三项批准，仍可由法院修改，案件实体裁判未定。",
+        "what_to_watch": "关注 CFTC 的上诉或暂缓执行申请，以及三家平台公布的产品处置方式。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-29T14:11:00-05:00",
+        "last_updated_at": "2026-12-29T14:11:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-coindesk-com",
+            "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+            "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+            "publisher": "CoinDesk",
+            "published_at": "2026-12-29T14:11:00-05:00",
+            "retrieved_at": "2026-12-30T14:01:22Z",
+            "tier": 2
+          },
+          {
+            "source_id": "sdny-court-order",
+            "title": "Opinion and Order, Capital Markets Alliance Association v. CFTC, Document 110",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+            "publisher": "U.S. District Court, Southern District of New York",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-29",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "美国 10 月房价环比回落",
+        "direction": "falling",
+        "explanation": "FHFA 全国房价指数 10 月经季调环比降 0.6%，同比仍升 1.5%；9 月环比从持平修订为升 0.1%。月度回落反映房价动能减弱，是否持续需看后续数据。",
+        "citations": [
+          {
+            "source_id": "fhfa-hpi",
+            "title": "FHFA House Price Index Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
+            "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+            "publisher": "FHFA",
+            "published_at": "2026-12-29T09:00:00-05:00",
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2026-12-30",
+        "title": "美联储 12 月议息会议纪要",
+        "topic": "macro",
+        "why_watch": "美东 14:00 发布。关注委员对通胀持续性、就业风险及后续利率路径的讨论。",
+        "citations": [
+          {
+            "source_id": "fed-calendar-december",
+            "title": "December 2026 Federal Reserve Board Calendar",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "publisher": "Federal Reserve Board",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "title": "中国 12 月官方 PMI",
+        "topic": "macro",
+        "why_watch": "北京时间 09:30 发布，即美西 12 月 30 日 17:30。关注制造业新订单和非制造业活动是否同步改善。",
+        "citations": [
+          {
+            "source_id": "nbs-china-calendar",
+            "title": "国家数据发布日历",
+            "url": "https://data.stats.gov.cn/dg/website/page.html",
+            "publisher": "国家统计局",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "title": "美国 12 月 ISM 制造业 PMI",
+        "topic": "macro",
+        "why_watch": "美东 10:00 发布。关注新订单和投入价格，看需求和成本压力是否同向。",
+        "citations": [
+          {
+            "source_id": "ism-pmi-calendar",
+            "title": "Report Release Date Calendar",
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+            "publisher": "Institute for Supply Management",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "title": "美国 11 月职位空缺和劳动力流动调查",
+        "topic": "macro",
+        "why_watch": "美东 10:00 发布。关注职位空缺、招聘与离职是否共同反映劳动力需求变化。",
+        "citations": [
+          {
+            "source_id": "bls-january-calendar",
+            "title": "Schedule of Selected Releases for January 2027",
+            "url": "https://www.bls.gov/schedule/2027/01_sched.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "沙特吉赞炼厂一艘油轮遇袭，供应影响待核实",
+        "evidence": "英国海事贸易行动办公室（UKMTO）通告称，获核实的消息来源报告吉赞炼厂一艘油轮被不明物体击中，船员安全，通告发布时未发现环境影响。",
+        "uncertainty": "船体受损程度、装船进度和后续航次仍待确认。",
+        "what_would_confirm": "关注港务机构或运营方是否发布停装、关闭泊位或航次调整通告。",
+        "citations": [
+          {
+            "source_id": "ukmto-warning",
+            "title": "UKMTO Warning 280-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf?rev=113a79557d40429bab2ea0499e90c432",
+            "publisher": "UK Maritime Trade Operations",
+            "published_at": null,
+            "retrieved_at": "2026-12-30T14:36:53Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置来源中，11 个采集成功，5 个返回 HTTP 304。flashbots-collective 返回的内容无法按 RSS、RDF 或 Atom 解析，为唯一采集失败。ChatGPT Discovery 的 5 条记录已在库中。",
+        "Solana MEV：检查了 Jito 发布与治理来源。候选包内无可用于本期的新增 bundle、tip、私有订单流或交易执行统计。",
+        "Solana DeFi：Jupiter Research 已检查，窗口内无新稿；Syndica Research 返回 304。对 Jupiter、Kamino、Drift、Raydium 等的补查未找到足够证据支持新增主网执行条目。",
+        "Solana 网络与客户端：Firedancer 主网就绪版由 Discovery 提供并核对了原始发布。Solana Status 未列出 12 月 29 日或 30 日的新事故，Agave 与 Jito-Solana 发布源返回 304。缺少主网采用率与实际 feature gate 激活证据。",
+        "安全与监管：Bittensor 服务中断有交易所公告；损失及赔付仍待核实。Velo 的修复声明及损失仍主要来自媒体转述。单股永续合约补录按候选包分区，补查了法院命令。",
+        "GDACS 采集结果为 118 条绿、5 条橙、0 条红。橙色为此前覆盖的四川泸县地震及四项持续干旱。另核对了 UKMTO 航运警报与 USGS 地震记录。"
+      ]
+    }
+  }
+}
