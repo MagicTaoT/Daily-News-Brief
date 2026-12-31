@@ -1,0 +1,221 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2026-12-31-daniel-default-v1",
+    "edition_date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-30T15:00:00.000Z",
+      "end": "2026-12-31T15:00:00.000Z",
+      "catchup_start": "2026-12-24T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2026-12-31T14:37:10.623Z",
+    "published_at": "2026-12-31T14:37:49.562Z",
+    "run_id": "candidates-2026-12-31-7908fd8f-8de1-49ee-8d5d-ec0490b6d033",
+    "executive_summary": "纽约州已采纳与 GENIUS Act 衔接的支付稳定币规则，新增单一托管机构集中度限制，并明确符合条件的稳定币可由获批平台自证上架。接下来要看联邦委员会何时受理和审查纽约州的监管框架。宏观上，美联储纪要显示几乎所有与会者在基准情景下认为可能还需加息，中国制造业 PMI 小幅回升至 49.5%，新订单继续收缩。",
+    "risk_alerts": [],
+    "must_read": [],
+    "catch_up": [
+      {
+        "id": "nydfs-stablecoin-genius-act",
+        "event_id": "event-b04e13b11535a3bfabed2a30",
+        "topic": "regulation",
+        "headline": "纽约州采纳稳定币新规，联邦认证仍待提交",
+        "what_happened": "纽约州金融服务局（DFS）12 月 30 日宣布采纳 23 NYCRR Part 202，规则于 2027 年 1 月 18 日生效。DFS 公告列出单一托管机构的储备集中度限制和正式风险管理要求。同步更新的上币指引明确，拥有获批上币政策的虚拟货币机构可自证上架合格联邦、州及部分境外发行人发行的合规支付稳定币。",
+        "why_it_matters": "托管集中度限制约束储备对单一机构的依赖。符合条件的平台可用既有的合规流程处理上架，发行人继续依赖州监管则取决于联邦委员会对州框架的审查及适用的过渡安排。",
+        "new_since_last_summary": "此前已报道美国财政部确立州监管框架的联邦审查标准。本次补录纽约州正式采纳的条文、上币指引和 1 月 18 日生效日期。",
+        "what_to_watch": "关注联邦委员会何时开放受理、DFS 何时提交州框架认证，以及合格发行人的过渡安排和平台首批自证上架公告。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-30T12:22:00-05:00",
+        "last_updated_at": "2026-12-30T12:22:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-theblock-co",
+            "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+            "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+            "publisher": "The Block",
+            "published_at": "2026-12-30T12:22:00-05:00",
+            "retrieved_at": "2026-12-31T14:05:55Z",
+            "tier": 2
+          },
+          {
+            "source_id": "nydfs-stablecoin-regulation",
+            "title": "New York State Department of Financial Services Adopts Regulations Building on Nation-Leading Stablecoin Regulatory Framework",
+            "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230",
+            "publisher": "New York State Department of Financial Services",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          },
+          {
+            "source_id": "nydfs-stablecoin-listing",
+            "title": "Updated Guidance Regarding Listing of Virtual Currencies",
+            "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261230-Updated-Guidance-Regarding-Listing-of-Virtual-Currencies",
+            "publisher": "New York State Department of Financial Services",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          },
+          {
+            "source_id": "us-treasury-state-similarity",
+            "title": "Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26548.pdf",
+            "publisher": "U.S. Department of the Treasury",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-30",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "美联储 12 月会议纪要",
+        "direction": "tightening",
+        "explanation": "12 月 30 日公布的纪要记录了 12 月 9 日一致通过的 25 个基点加息，联邦基金利率目标区间升至 4.00%–4.25%。几乎所有与会者在基准情景下认为可能还需进一步加息，后续决定取决于新数据。纽约联储交易台当时计划进行 100 亿美元准备金管理购买，以维持准备金充足并缓冲潜在的年末融资压力。",
+        "citations": [
+          {
+            "source_id": "federal-reserve-december-minutes",
+            "title": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+            "publisher": "Federal Reserve",
+            "published_at": "2026-12-30T14:00:00-05:00",
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "name": "中国 12 月制造业需求",
+        "direction": "mixed",
+        "explanation": "国家统计局公布制造业 PMI 为 49.5%，较上月回升 0.1 个百分点。生产指数升至 51.2%，新订单指数降至 49.3%，显示生产扩张与需求收缩并存。非制造业商务活动指数回到 50.0%。",
+        "citations": [
+          {
+            "source_id": "nbs-china-pmi-december",
+            "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数",
+            "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+            "publisher": "中国国家统计局",
+            "published_at": "2026-12-31T09:30:00+08:00",
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2027-01-05",
+        "title": "美国 11 月 JOLTS 职位空缺",
+        "topic": "macro",
+        "why_watch": "美东 10:00 发布，观察空缺、招聘和离职是否同步走弱，判断企业用工需求。",
+        "citations": [
+          {
+            "source_id": "bls-jolts-calendar",
+            "title": "Schedule of Releases for the Job Openings and Labor Turnover Survey",
+            "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "title": "美国 12 月 ISM 制造业 PMI",
+        "topic": "macro",
+        "why_watch": "美东 10:00 发布，关注新订单能否跟上生产，以及投入价格压力是否延续。",
+        "citations": [
+          {
+            "source_id": "ism-manufacturing-november",
+            "title": "November 2026 ISM Manufacturing PMI Report",
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+            "publisher": "Institute for Supply Management",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "title": "欧元区 12 月通胀初值",
+        "topic": "macro",
+        "why_watch": "关注总体通胀变化由能源还是服务价格驱动，并观察核心通胀是否继续回落。",
+        "citations": [
+          {
+            "source_id": "eurostat-hicp-schedule",
+            "title": "Annual inflation down to 3.7% in the euro area",
+            "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "title": "美国 12 月 ISM 服务业 PMI",
+        "topic": "macro",
+        "why_watch": "美东 10:00 发布，观察服务业订单、就业与价格分项，检验需求和价格压力是否同步变化。",
+        "citations": [
+          {
+            "source_id": "ism-services-november",
+            "title": "November 2026 ISM Services PMI Report",
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+            "publisher": "Institute for Supply Management",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [
+      {
+        "title": "印尼东爪哇外海地震，实际损失仍待核实",
+        "evidence": "印尼气象、气候与地球物理局（BMKG）将当地 12 月 31 日上午的地震更新为 M6.4、深度 71 公里，其模型评估无海啸风险。GDACS 以 M6.0 将同一事件列为绿色。",
+        "uncertainty": "两家机构的震级估计有差异，现有官方地震通报尚无法确定人员伤亡、基础设施或物流影响。",
+        "what_would_confirm": "关注地方灾害管理部门的损失评估、港口与交通运营通告，以及 GDACS 是否上调警级。",
+        "citations": [
+          {
+            "source_id": "bmkg-east-java-earthquake",
+            "title": "BMKG earthquake bulletin, 31 December 2026",
+            "url": "https://www.bmkg.go.id/gempabumi/20261231091931",
+            "publisher": "BMKG",
+            "published_at": null,
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          },
+          {
+            "source_id": "gdacs-java-earthquake",
+            "title": "Green earthquake in South Of Java, Indonesia",
+            "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305",
+            "publisher": "GDACS",
+            "published_at": "2026-12-31T02:32:30Z",
+            "retrieved_at": "2026-12-31T14:37:10.623Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置来源中 10 个成功抓取、6 个返回 HTTP 304。flashbots-collective 返回内容无法解析为 RSS、RDF 或 Atom，是唯一抓取失败的来源。ChatGPT Discovery 已导入并核对，1 条记录已在库。",
+        "Solana MEV：Jito 治理源在窗口内无新文档，补查未见可核验的新 BAM 或私有订单流执行数据，也缺少全天 bundle tip 与交易落地率的可比样本。",
+        "Solana DeFi：Jupiter Research 窗口内无新文档，Syndica 源未更新。补查未见符合收录条件的治理执行或流动性变化。",
+        "Solana 网络与客户端：Solana Status 窗口内无新文档，Agave 和 Firedancer 发布源未更新。未取得新主网激活或全网采用率证据。",
+        "GDACS 本轮采集有 118 条绿色、4 条橙色、0 条红色，橙色均为持续干旱。东爪哇外海地震维持绿色。"
+      ]
+    }
+  }
+}
