@@ -1,0 +1,293 @@
+{
+  "edition": {
+    "schema_version": "1.0",
+    "edition_id": "2027-01-01-daniel-default-v1",
+    "edition_date": "2027-01-01",
+    "timezone": "America/Los_Angeles",
+    "coverage": {
+      "start": "2026-12-31T15:00:00.000Z",
+      "end": "2027-01-01T15:00:00.000Z",
+      "catchup_start": "2026-12-25T15:00:00.000Z"
+    },
+    "profile_version": 3,
+    "status": "published",
+    "generated_at": "2027-01-01T14:28:18Z",
+    "published_at": "2027-01-01T14:29:01.924Z",
+    "run_id": "candidates-2027-01-01-ac0dbec2-ba66-4464-adb0-8fc9a6884426",
+    "executive_summary": "Relay 暂停跨链服务，影响包括 Solana 在内的接入路由。服务恢复时间、损失范围和既有授权的处置仍待确认。美元融资方面，纽约联储常备回购的跨年需求集中在上午，1 月 4 日到期后的利率与工具用量将帮助判断压力是否延续。",
+    "risk_alerts": [
+      {
+        "id": "relay-cross-chain-service-suspension",
+        "event_id": "event-6c92666e36f256942366a841",
+        "topic": "crypto_security",
+        "headline": "Relay 暂停跨链服务，Binance Wallet 停用相关路由",
+        "what_happened": "Relay 遇到安全事件后暂停所有支持链上的新兑换和跨链转账，受影响路由包括 Solana。Binance Wallet 停用 Relay 路由并阻止对受影响合约的新授权。Solana 官方状态页显示主网正常运行。",
+        "why_it_matters": "钱包聚合的跨链路由会共享第三方服务依赖，Relay 停摆可影响多个接入应用。Binance Wallet 称损失涉及 Relay 托管合约，暂未发现其跨链桥用户资产损失。Relay 表示用户资金无风险并称无需撤销授权，Binance Wallet 则建议既有用户检查并撤销相关授权。用户资产影响和损失总额仍待独立核实。",
+        "new_since_last_summary": "本期首次收录这次服务中断。Relay 已称定位到问题源头并在修复，恢复时间仍未确认。",
+        "what_to_watch": "关注各链恢复的顺序、未完成转账和退款的处理、既有授权的核对指引，以及事故复盘对受影响合约和损失范围的披露。",
+        "impact_label": "negative",
+        "verification_status": "unverified",
+        "first_seen_at": "2027-01-01T06:53:00-05:00",
+        "last_updated_at": "2027-01-01T06:53:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-streetinsider-com",
+            "title": "Binance Wallet suspends crypto relay services after security incident",
+            "url": "https://www.streetinsider.com/Reuters/Binance%2BWallet%2Bsuspends%2Bcrypto%2Brelay%2Bservices%2Bafter%2Bsecurity%2Bincident/27531930.html",
+            "publisher": "Reuters (via StreetInsider)",
+            "published_at": "2027-01-01T06:53:00-05:00",
+            "retrieved_at": "2027-01-01T14:01:29Z",
+            "tier": 2
+          },
+          {
+            "source_id": "relay-status",
+            "title": "Relay service paused across all supported chains",
+            "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6",
+            "publisher": "Relay",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "relay-status",
+            "title": "Solana is currently degraded",
+            "url": "https://status.relay.link/incidents/01MB83HGHN5QK3ZYHSS47YKV9G",
+            "publisher": "Relay",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "binance-wallet",
+            "title": "[Security Advisory] Relay Protocol Security Incident",
+            "url": "https://www.binance.com/en/square/post/405131840721979",
+            "publisher": "Binance Wallet",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "solana-status",
+            "title": "Solana Status",
+            "url": "https://status.solana.com/",
+            "publisher": "Solana",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "reuters-investing",
+            "title": "Binance Wallet suspends crypto relay services after security incident",
+            "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+            "publisher": "Reuters (via Investing.com)",
+            "published_at": "2027-01-01T06:53:00-05:00",
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 2
+          }
+        ],
+        "severity": "watch"
+      }
+    ],
+    "must_read": [],
+    "catch_up": [
+      {
+        "id": "ny-fed-year-end-standing-repo",
+        "event_id": "event-cc9fc20fcf814b5b0c5ce0f1",
+        "topic": "macro",
+        "headline": "纽约联储常备回购投放 205 亿美元跨年资金",
+        "what_happened": "纽约联储操作结果显示，12 月 31 日上午常备回购成交 205 亿美元，其中 200 亿美元以美国国债为抵押，5 亿美元以抵押贷款支持证券（MBS）为抵押，成交利率为 4.25%。当天下午成交为零，上午操作于 1 月 4 日到期。",
+        "why_it_matters": "跨年融资需求集中在上午。常备回购提供短期抵押融资，使用量能反映工具在年末的需求，判断资金压力是否持续还需观察跨年后的市场利率和工具使用量。",
+        "new_since_last_summary": "上一期跟踪了 FOMC 会议纪要。本期补录跨年回购的实际成交，并用纽约联储结果核对金额、抵押品和到期日。",
+        "what_to_watch": "关注 1 月 4 日到期后工具使用量是否回落，以及 SOFR 相对常备回购利率的变化。",
+        "impact_label": "mixed",
+        "verification_status": "unverified",
+        "first_seen_at": "2026-12-31T11:11:00-05:00",
+        "last_updated_at": "2026-12-31T11:11:00-05:00",
+        "citations": [
+          {
+            "source_id": "discovery-streetinsider-com",
+            "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
+            "url": "https://www.streetinsider.com/Reuters/Fed%2Binjects%2B%2420.5%2Bbillion%2Bin%2Brepo%2Bfacility%2Bahead%2Bof%2Byear-end/27529983.html",
+            "publisher": "Reuters (via StreetInsider)",
+            "published_at": "2026-12-31T11:11:00-05:00",
+            "retrieved_at": "2027-01-01T14:01:29Z",
+            "tier": 2
+          },
+          {
+            "source_id": "nyfed-repo",
+            "title": "Repo Operations",
+            "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "nyfed-repo-faq",
+            "title": "FAQs: Standing Repurchase Agreement Operations",
+            "url": "https://www.newyorkfed.org/markets/repo-agreement-ops-faq",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "nyfed-sofr",
+            "title": "Secured Overnight Financing Rate Data",
+            "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ],
+        "original_event_date": "2026-12-31",
+        "catchup_reason": "previously_missed"
+      }
+    ],
+    "market_macro_pulse": [
+      {
+        "name": "美元短期融资",
+        "direction": "mixed",
+        "explanation": "12 月 31 日上午有常备回购成交，下午零申报。假期后的 SOFR 和常备回购用量可检验这次需求是否主要来自跨年结算。",
+        "citations": [
+          {
+            "source_id": "nyfed-repo",
+            "title": "Repo Operations",
+            "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          },
+          {
+            "source_id": "nyfed-sofr",
+            "title": "Secured Overnight Financing Rate Data",
+            "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "next_7_days": [
+      {
+        "date": "2027-01-04",
+        "title": "纽约联储跨年常备回购到期",
+        "topic": "macro",
+        "why_watch": "观察到期后是否仍有较高用量，以及市场融资利率是否回落。",
+        "citations": [
+          {
+            "source_id": "nyfed-repo",
+            "title": "Repo Operations",
+            "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+            "publisher": "Federal Reserve Bank of New York",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "title": "美国 11 月 JOLTS",
+        "topic": "macro",
+        "why_watch": "对照职位空缺、招聘与离职，观察用工需求的降温幅度。",
+        "citations": [
+          {
+            "source_id": "bls-calendar",
+            "title": "Schedule of Selected Releases for January 2027",
+            "url": "https://www.bls.gov/schedule/2027/01_sched.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "title": "美国 12 月 ISM 制造业 PMI",
+        "topic": "macro",
+        "why_watch": "假日调整后于 1 月 5 日发布，关注新订单和投入价格能否验证需求与成本变化。",
+        "citations": [
+          {
+            "source_id": "ism-pmi-calendar",
+            "title": "Release Dates for the ISM Manufacturing and Services PMI Reports",
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+            "publisher": "Institute for Supply Management",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "title": "欧元区 12 月通胀初值",
+        "topic": "macro",
+        "why_watch": "观察服务通胀与能源贡献，判断价格压力是否扩大。",
+        "citations": [
+          {
+            "source_id": "eurostat-hicp",
+            "title": "Annual inflation down to 3.7% in the euro area",
+            "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+            "publisher": "Eurostat",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "title": "美国 12 月 ISM 服务业 PMI",
+        "topic": "macro",
+        "why_watch": "关注服务业活动、就业和投入价格，与制造业指标相互参照。",
+        "citations": [
+          {
+            "source_id": "ism-pmi-calendar",
+            "title": "Release Dates for the ISM Manufacturing and Services PMI Reports",
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+            "publisher": "Institute for Supply Management",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "title": "美国 12 月就业报告",
+        "topic": "macro",
+        "why_watch": "美东 08:30 发布。关注非农、失业率和工资增速是否指向一致的劳动力市场变化。",
+        "citations": [
+          {
+            "source_id": "bls-calendar",
+            "title": "Schedule of Selected Releases for January 2027",
+            "url": "https://www.bls.gov/schedule/2027/01_sched.htm",
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T14:28:18Z",
+            "tier": 1
+          }
+        ]
+      }
+    ],
+    "weak_signals": [],
+    "coverage_health": {
+      "status": "partial",
+      "sources_checked": 17,
+      "sources_failed": 1,
+      "notes": [
+        "17 个配置来源中，9 个成功抓取、7 个返回 HTTP 304、1 个失败。flashbots-collective 返回内容无法按 RSS、RDF 或 Atom 解析。ChatGPT Discovery 两条记录均已导入，本次复核为重复项。",
+        "Solana MEV：核对 Jito 发布和治理来源，未发现符合收录条件的新 bundle、tip、私有订单流或交易落地证据。缺少可比较的执行数据。",
+        "Solana DeFi：Jupiter 论坛新增抵押品快照和第三方工具帖，未见官方链上参数执行或可核实采用数据。补查发现 Meteora 更新了文档，未获得同期协议执行变化的证据。",
+        "Solana 网络与客户端：Agave、Jito-Solana、Firedancer 发布订阅均返回 HTTP 304，本期未获得新的主网激活或采用证据。Solana 主网状态页正常，Relay 公告涉及其跨链服务。",
+        "GDACS 当次 RSS 有 107 条绿色、4 条橙色持续干旱记录，零条红色记录。独立 AI 金融执行证据有限。"
+      ]
+    }
+  }
+}
